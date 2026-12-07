@@ -5,8 +5,8 @@
   "does_not_prove": null,
   "doi": "10.5281/zenodo.PENDING",
   "publishing_source_sha256": "91ec83c2e2717354292502fd2f47dad56b865542d0cdb2519e77e05d873aaa2e",
-  "bundle_sha256": "0da520e3f04b9512b6fbc9dbf222cd5512d330a01453f153b160d8fc63f03df9",
-  "ipfs_cid_v1": "bafkreianuuqoh4clsujln66j3pzcftkvcljtbiaukpyvhmla3d6gh4b57e",
+  "bundle_sha256": "71b72ba8849e0cde4e2d0f1a05dd3a93ce15da262c2f6410fdd248823fb94d7a",
+  "ipfs_cid_v1": "bafkreidrw4v2rbe6btpe4lipdic52outzyk5ujrmf5sbb7osjcbd7oknpi",
   "ipfs_pinning": "not done; a pinning token would be required",
   "pdf": {
     "status": "wrote main.pdf",
@@ -22,12 +22,12 @@
   "swh_save": {
     "status": "submitted",
     "http": 200,
-    "body": "{\"id\":2736710,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-07T06:39:09.432820+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"pending\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422801427,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-07T06:39:09.408440Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2736710/\"}"
+    "body": "{\"id\":2736716,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-07T06:44:25.369462+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"pending\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422801436,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-07T06:44:25.340386Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2736716/\"}"
   },
   "swhid": {
     "status": "candidate",
-    "anchor": "swh:1:rev:4941ec1c4503bfddfd996fb45a61999b1ac677f9",
-    "contextual": "swh:1:rev:4941ec1c4503bfddfd996fb45a61999b1ac677f9;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
+    "anchor": "swh:1:rev:e4983327f087c85d5aec1eaf4eacdbcb5e32d86d",
+    "contextual": "swh:1:rev:e4983327f087c85d5aec1eaf4eacdbcb5e32d86d;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
     "note": "The anchor uses the git commit id, which Software Heritage adopts as swh:1:rev after ingestion. visit is pending. This is not an archive confirmation."
   },
   "wayback": {
@@ -38,9 +38,10 @@
     },
     "archive_today": {
       "http": 200,
-      "status": "submitted",
-      "detail": "no-account request; a capture is claimed only if an archive URL is in the body",
-      "excerpt": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta content=\"width=device-width, initial-scale=1, minimal-ui\" name=\"viewport\" />\n<title>archive.ph</title>\n</head>\n<!-- 172.174.126.196 @ AS8075 -->\n<!-- archive.ph -->\n<!-- sni1 -->\n<!-- sni1 -->\n<"
+      "status": "pending",
+      "snapshot": null,
+      "detail": "A capture is claimed only when the body contains a dated archive.ph snapshot URL. The site homepage does not count.",
+      "excerpt": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta content=\"width=device-width, initial-scale=1, minimal-ui\" name=\"viewport\" />\n<title>archive.ph</title>\n</head>\n<!-- 52.7.11.124 @ AS14"
     }
   },
   "perma_cc": "requires-Alex; not requested",
@@ -90,8 +91,8 @@
     },
     {
       "service": "GitHub code search",
-      "http": 401,
-      "excerpt": "{\r\n  \"message\": \"Requires authentication\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}"
+      "http": 403,
+      "excerpt": "{\"message\":\"API rate limit exceeded for 52.7.11.124. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n"
     }
   ],
   "email": "draft written; not sent",
