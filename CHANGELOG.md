@@ -2,6 +2,10 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07 (top 25)
+
+Typechecked 359 of the 1,155 LTS-confirmed rows in `audits/lts/targets/top25_clean_solvers_2026-12-07.csv`: every non-OEIS or non-routine row, then a per-claimant sample to 20 with seed `20261207`. Results are `audits/lts/2026-12-07/top25_results.csv` and `top25_scorecard.md`. A row survives only when `tools/check.sh` accepted it. That is not a claim the problem is proved.
+
 ## 2026-12-07 (faddat kernel)
 
 The check that was frozen at 98 files in `typecheck.jsonl` was run to the end of its queue. `tools/check.sh` on Lean v4.33.1 accepted 737 of 739 files, with axioms `propext`, `Classical.choice`, and `Quot.sound`. One run was killed (exit 137) and one faulted. The per-file table and writeup are `audits/lts/2026-12-07/faddat/findings.csv` and `report.md`. Six files survive every check that was applied (274 points). 324 fail (2,606 points). The rest are inconclusive. A seeded comparison of 60 Erdős files to Wayback snapshots of erdosproblems.com found none faithful. Of 40 MathOverflow files, 6 were faithful, and the kernel then accepted those six. `lake env leanchecker` exited 0 on `OMAStatements.S_mo_218929`, whose `theorem main` is `sorry` (issue #3). `nanoda` and `lean4lean` are not in the v4.33.1 toolchain.
