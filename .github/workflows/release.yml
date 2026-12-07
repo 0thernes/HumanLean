@@ -1,0 +1,102 @@
+name: release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+  pages: write
+
+concurrency:
+  group: release-main
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Lean
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.35.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Install TeX
+        run: sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y texlive-latex-base texlive-latex-recommended texlive-latex-extra ghostscript
+
+      - name: lake build, axiom audit, tests
+        run: |
+          lake build
+          ( cd bounty && lake build )
+          ( cd vendor/collatz-contfrac/atlas-lean && lake build FormalAtlas Solution NonVacuity Adversarial FormalAtlas.CollatzContFracTests )
+          python3 -m humanlean check-banned
+          python3 -m unittest discover -s tests -q
+
+      - name: Release every claim
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          ZENODO_SANDBOX_TOKEN: ${{ secrets.ZENODO_SANDBOX_TOKEN }}
+          IA_S3_ACCESS: ${{ secrets.IA_S3_ACCESS }}
+          IA_S3_SECRET: ${{ secrets.IA_S3_SECRET }}
+        run: python3 -m humanlean ci-release
+
+      - uses: sigstore/cosign-installer@v3
+      - name: Sign bundles
+        run: |
+          shopt -s nullglob
+          for f in dist/releases/*/bundle.tar.gz; do
+            cosign sign-blob --yes "$f" --output-signature "$f.sig" --output-certificate "$f.pem"
+          done
+
+      - name: Commit stamps and manifests
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "Record release stamps and manifests [skip ci]"
+            git push origin HEAD:main
+          fi
+
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: |
+            dist/releases/arith-double/bundle.tar.gz
+            dist/releases/comb-pigeon/bundle.tar.gz
+            dist/releases/cond-checked/bundle.tar.gz
+            dist/releases/collatz-cycle-bound/bundle.tar.gz
+
+      - name: GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag="v$(tr -d '[:space:]' < VERSION)"
+          git tag "$tag"
+          git push origin "$tag"
+          gh release create "$tag" dist/releases/*/bundle.tar.gz \
+            --title "HumanLean $tag" \
+            --notes-file docs/HOW_TO_CITE.md
+
+      - name: Enable GitHub Pages
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api --method POST "/repos/${GITHUB_REPOSITORY}/pages" -f build_type=workflow \
+            || gh api --method PUT "/repos/${GITHUB_REPOSITORY}/pages" -f build_type=workflow
+
+      - uses: actions/upload-pages-artifact@v3
+        continue-on-error: true
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        continue-on-error: true

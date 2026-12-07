@@ -240,3 +240,56 @@ def _write_submit_packages(doi: str) -> None:
 
 def write_static_pipeline_doc() -> None:
     _write(ROOT / "docs" / "PUBLISHING_PIPELINE.md", render_pipeline_md())
+
+
+def bump_patch() -> str:
+    path = ROOT / "VERSION"
+    current = path.read_text().strip()
+    major, minor, patch = current.split(".")
+    new = f"{major}.{minor}.{int(patch) + 1}"
+    path.write_text(new + "\n")
+    for rel in ("CITATION.cff", ".zenodo.json"):
+        file = ROOT / rel
+        if file.exists():
+            file.write_text(file.read_text().replace(current, new, 1))
+    return new
+
+
+def claim_ids() -> list[str]:
+    root = ROOT / "claims"
+    return sorted(p.name for p in root.iterdir() if (p / "claim.json").exists())
+
+
+def ci_release() -> dict:
+    """Bump the patch version, release every claim, stamp, and mint a DOI only with a token.
+
+    Called from GitHub Actions. A missing token skips DOI and does not fail.
+    """
+    from .provenance import stamp, write_manifest
+    from .zenodo_api import finish, prereserve
+
+    version = bump_patch()
+    reserved = prereserve()
+    use_doi = ""
+    if reserved.get("status") == "prereserved" and not reserved.get("sandbox") and reserved.get("doi"):
+        use_doi = str(reserved["doi"])
+    reports = []
+    for claim_id in claim_ids():
+        reports.append(release(claim_id, doi=use_doi or DOI_PENDING, network=True))
+    bundles = sorted((ROOT / "dist" / "releases").glob("*/bundle.tar.gz"))
+    zenodo = finish(reserved, bundles)
+    if zenodo.get("status") != "published" and use_doi:
+        for claim_id in claim_ids():
+            release(claim_id, doi=DOI_PENDING, network=False)
+        zenodo["doi_reverted"] = True
+    summary = {
+        "version": version,
+        "claims": [row.get("claim") for row in reports],
+        "zenodo": {k: v for k, v in zenodo.items() if k not in {"body", "bucket"}},
+        "doi_written": zenodo.get("status") == "published",
+    }
+    _write(ROOT / "dist" / "ci-release.json", json.dumps(summary, indent=2) + "\n")
+    write_manifest()
+    write_manifest()
+    summary["stamps"] = stamp()
+    return summary

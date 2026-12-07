@@ -132,19 +132,21 @@ def verify_tsr(target: Path, tsr_path: Path) -> tuple[str, str]:
     return "verified", "RFC 3161 reply is Granted and the digest matches"
 
 
-def stamp(root: Path = ROOT, target: Path | None = None, tsa: str = FREETSA) -> dict[str, str]:
+def stamp(root: Path = ROOT, target: Path | None = None, tsa: str = DIGICERT) -> dict[str, str]:
     """Create stamps if the public timestamp services answer. Failures stay pending.
 
-    RFC 3161 defaults to FreeTSA. DigiCert is the fallback if FreeTSA does not answer.
+    RFC 3161 tries DigiCert first. FreeTSA is the fallback. A short or error body is pending.
     """
     target = target or (root / "MANIFEST.sha256")
     out_dir = root / "stamps"
     out_dir.mkdir(exist_ok=True)
     stem = target.name
-    result = {}
+    result = {"tsa_primary": tsa}
     result["tsr"] = _stamp_tsr(target, out_dir / f"{stem}.tsr", tsa)
-    if result["tsr"].startswith("pending") and tsa != DIGICERT:
-        result["tsr_fallback"] = _stamp_tsr(target, out_dir / f"{stem}.tsr", DIGICERT)
+    if result["tsr"].startswith("pending"):
+        fallback = FREETSA if tsa != FREETSA else DIGICERT
+        result["tsr_fallback_tsa"] = fallback
+        result["tsr_fallback"] = _stamp_tsr(target, out_dir / f"{stem}.tsr", fallback)
     result["ots"] = _stamp_ots(target, out_dir / f"{stem}.ots")
     return result
 

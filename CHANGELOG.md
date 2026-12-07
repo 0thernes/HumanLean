@@ -2,6 +2,10 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-06 (automation)
+
+The push-to-main workflow builds, tests, releases every claim, stamps, requests a Software Heritage save, signs with Sigstore, and opens the GitHub Release. Personal signing keys, did:web, DNSSEC, Keybase, Arweave, Perma.cc, ROR, Wikidata, and Code Ocean are optional. A DOI is minted only when Zenodo's GitHub switch is on or `ZENODO_TOKEN` is set, and it is written back only when the API returns one.
+
 ## 2026-12-06 (later)
 
 v0.2.0. `python3 -m humanlean release <claim>` builds the local release bundle, the PDF, the HTML mirror, FreeTSA and OpenTimestamps requests, a Software Heritage save request, a Wayback save request, and read-only index checks. It does not submit a paper, send email, or mint a DOI.

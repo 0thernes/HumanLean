@@ -1,7 +1,6 @@
 #!/bin/sh
-# One command for Alex, after he enables this repository in Zenodo.
-# This script does not run unless HUMANLEAN_PUBLISH=1.
-# The agent that prepared the bundle does not set that variable.
+# The push workflow already creates the GitHub Release.
+# This script is only a manual fallback. It does not run unless HUMANLEAN_PUBLISH=1.
 set -eu
 if [ "${HUMANLEAN_PUBLISH:-}" != "1" ]; then
   echo "Refusing to create a GitHub Release."

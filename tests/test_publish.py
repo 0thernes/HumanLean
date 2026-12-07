@@ -5,7 +5,7 @@ from pathlib import Path
 from humanlean.publish import LAYERS, SOURCE_SHA256, ipfs_cid_v1
 
 ROOT = Path(__file__).resolve().parents[1]
-ALLOWED = {"automated", "automated-after-one-time-setup", "requires-Alex", "N/A"}
+ALLOWED = {"automated", "automated-after-one-time-setup", "requires-Alex", "optional", "N/A"}
 
 
 class Publish(unittest.TestCase):
@@ -27,6 +27,17 @@ class Publish(unittest.TestCase):
         first = ipfs_cid_v1(b"humanlean")
         self.assertEqual(first, ipfs_cid_v1(b"humanlean"))
         self.assertTrue(first.startswith("b"))
+
+    def test_required_list_is_short(self):
+        from humanlean.publish import render_pipeline_md
+        text = render_pipeline_md()
+        required = text.split("## Required")[1].split("## When you want")[0]
+        self.assertNotIn("YubiKey", required)
+        self.assertNotIn("Perma", required)
+        self.assertNotIn("did:web", required)
+        self.assertIn("https://zenodo.org/account/settings/github/", required)
+        self.assertIn("https://orcid.org/account", required)
+        self.assertIn("## Optional hardening, not required", text)
 
     def test_spelling(self):
         notice = (ROOT / "NOTICE").read_text()

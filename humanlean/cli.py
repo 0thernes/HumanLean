@@ -210,6 +210,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--offline", action="store_true")
     sub.add_parser("citations")
     sub.add_parser("pipeline-doc")
+    sub.add_parser("ci-release")
     args = parser.parse_args(argv)
     if args.cmd == "verify":
         return cmd_verify(run_lake=not args.skip_lake)
@@ -267,6 +268,10 @@ def main(argv: list[str] | None = None) -> int:
         from .release import write_static_pipeline_doc
         write_static_pipeline_doc()
         print("wrote docs/PUBLISHING_PIPELINE.md")
+        return 0
+    if args.cmd == "ci-release":
+        from .release import ci_release
+        print(json.dumps(ci_release(), indent=2, default=str)[:4000])
         return 0
     return 2
 

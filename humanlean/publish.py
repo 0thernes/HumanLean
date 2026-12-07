@@ -12,6 +12,7 @@ from __future__ import annotations
 import base64
 import hashlib
 import json
+import os
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -23,36 +24,36 @@ LEGAL_NAME = "Alexander Stephen Donahue"
 REPO = "https://github.com/0thernes/HumanLean"
 DOI_PENDING = "10.5281/zenodo.PENDING"
 
-# status is one of: automated, automated-after-one-time-setup, requires-Alex, N/A
+# status is one of: automated, automated-after-one-time-setup, requires-Alex, optional, N/A
 LAYERS = [
-    ("1.1", 1, "Identity-bound Git commit signing (SSH or GPG)", "requires-Alex",
-     "No signing key is in this environment. Hardware and software keys stay on Alex's machine. scripts/sign-if-key.sh signs only when a key is already available."),
-    ("1.2", 1, "List the signing-key fingerprint on ORCID, Keybase, and GitHub", "requires-Alex",
-     "Those profiles are his accounts. The fingerprint file is a template until he creates the key."),
+    ("1.1", 1, "Identity-bound Git commit signing (SSH or GPG)", "optional",
+     "GitHub already marks the commits pushed by this token as Verified. A personal GPG key, SSH key, or YubiKey is not required."),
+    ("1.2", 1, "List the signing-key fingerprint on ORCID, Keybase, and GitHub", "optional",
+     "Keybase and a personal signing-key advertisement are optional. They are not part of the release."),
     ("1.3", 1, "OpenTimestamps over the manifest and the release bundle", "automated",
      "humanlean release posts the SHA-256 digest to the public OpenTimestamps calendars. A missing calendar stays pending, not verified."),
-    ("1.4", 1, "RFC 3161 timestamp via FreeTSA", "automated",
-     "The release requests a FreeTSA token and falls back to DigiCert if that body is missing or shorter than 128 bytes. On the v0.2.0 run FreeTSA returned 55 bytes beginning 'Error during serial number'. DigiCert issued the token that was kept. Local digest match is checked. A full PKI chain check is not claimed."),
+    ("1.4", 1, "RFC 3161 timestamp, DigiCert then FreeTSA", "automated",
+     "DigiCert is tried first. FreeTSA is the fallback. On 2026-12-07 FreeTSA returned a 55-byte body starting 'Error during serial number', so a FreeTSA token is not claimed. A token is claimed only after the local digest check says verified."),
     ("1.5", 1, "IPFS CID of the release bundle", "automated",
      "The CID is computed locally from the bundle bytes. Pinning to a service needs a token and is not done."),
-    ("1.6", 1, "Arweave permanent storage", "requires-Alex",
-     "Arweave needs a funded wallet. No wallet is created here."),
-    ("2.1", 2, "arXiv submission", "requires-Alex",
-     "First-time submission needs his endorsement and his click on arxiv.org. dist/submit/arxiv/ is the tarball and the checklist, not an upload."),
-    ("2.2", 2, "viXra", "requires-Alex",
-     "Not submitted. A folder is not generated: viXra is not treated as equivalent to arXiv."),
-    ("2.3", 2, "OSF Preprints", "requires-Alex",
-     "Account and submission are his. dist/submit/osf/ holds the README and the PDF path."),
-    ("2.4", 2, "TechRxiv (IEEE)", "requires-Alex",
-     "IEEE login and submission are his. dist/submit/techrxiv/ is the package."),
-    ("2.5", 2, "HAL", "requires-Alex",
-     "HAL account and deposit are his. dist/submit/hal/ is the package. The note's claim that HAL syncs to Software Heritage is agent-asserted."),
-    ("2.6", 2, "Hugging Face Papers", "requires-Alex",
-     "Linking a paper on Hugging Face is his account. No weights are in this repo. dist/submit/huggingface/ is a card template."),
-    ("2.7", 2, "SSRN", "requires-Alex",
-     "SSRN account and submission are his. dist/submit/ssrn/ is the package."),
-    ("2.8", 2, "OpenReview", "requires-Alex",
-     "A workshop submission is his. dist/submit/openreview/ is the checklist, not a submission."),
+    ("1.6", 1, "Arweave permanent storage", "optional",
+     "Arweave needs a funded wallet. It is not part of the release."),
+    ("2.1", 2, "arXiv submission", "optional",
+     "When you want, not required. The package is dist/submit/arxiv/. Nothing is uploaded. Endorsement is a human step at https://arxiv.org/submit."),
+    ("2.2", 2, "viXra", "optional",
+     "When you want, not required. Not treated as equivalent to arXiv, and nothing is uploaded."),
+    ("2.3", 2, "OSF Preprints", "optional",
+     "When you want, not required. dist/submit/osf/. Nothing is uploaded."),
+    ("2.4", 2, "TechRxiv (IEEE)", "optional",
+     "When you want, not required. dist/submit/techrxiv/. Nothing is uploaded."),
+    ("2.5", 2, "HAL", "optional",
+     "When you want, not required. dist/submit/hal/. The note's claim that HAL syncs to Software Heritage is agent-asserted."),
+    ("2.6", 2, "Hugging Face Papers", "optional",
+     "When you want, not required. No weights are in this repo. dist/submit/huggingface/ is a card template, not an upload."),
+    ("2.7", 2, "SSRN", "optional",
+     "When you want, not required. dist/submit/ssrn/. Nothing is uploaded."),
+    ("2.8", 2, "OpenReview", "optional",
+     "When you want, not required. dist/submit/openreview/. Nothing is submitted."),
     ("3.1", 3, "CITATION.cff", "automated",
      "Root CITATION.cff. The DOI field stays pending until humanlean release --doi rewrites it."),
     ("3.2", 3, ".zenodo.json", "automated",
@@ -63,12 +64,12 @@ LAYERS = [
      "paper/main.tex loads hyperxmp. The release command runs pdflatex when it is installed."),
     ("3.5", 3, "ORCID auto-update from DataCite", "requires-Alex",
      "The switch is in his ORCID account settings. It cannot be flipped from this repo."),
-    ("3.6", 3, "Semantic Scholar author claim", "requires-Alex",
-     "Claiming the author page is his login. The release command only queries the public API and reports a gap."),
+    ("3.6", 3, "Semantic Scholar author claim", "optional",
+     "The public API is queried and gaps are reported. Claiming the author page is optional, not part of the release."),
     ("3.7", 3, "OpenAlex ORCID link check", "automated",
      "A public OpenAlex read by ORCID. A miss is reported as a gap, not as a failure of the claim."),
-    ("3.8", 3, "Wikidata item for a coined term", "requires-Alex",
-     "Creating a Wikidata item needs his account. No coined method name is asserted for these claims."),
+    ("3.8", 3, "Wikidata item for a coined term", "optional",
+     "No coined method name is asserted. A Wikidata item is not required."),
     ("4.1", 4, "CC BY 4.0 for text and docs, spelled exactly", "automated",
      "docs/LICENSE. The string is CC BY 4.0. CCNY 4.0 is not a license and is not used."),
     ("4.2", 4, "Apache-2.0 for code", "automated",
@@ -95,56 +96,56 @@ LAYERS = [
      "fancyhdr in paper/main.tex. The DOI is the pending placeholder until a real one is written back."),
     ("6.4", 6, "Do not block AI crawlers; HTML mirror with ScholarlyArticle JSON-LD", "automated",
      "site/index.html is the mirror. robots.txt allows the paths. GitHub Pages still has to be switched on for the public URL."),
-    ("6.5", 6, "GitHub Pages", "automated-after-one-time-setup",
-     "site/ and .github/workflows/pages.yml are in the repo. Alex turns Pages on, once, from the repository settings."),
-    ("7.1", 7, "in-toto / SLSA provenance attestation", "automated-after-one-time-setup",
-     ".github/workflows/release-provenance.yml attests the release when GitHub Actions runs on a published Release. No attestation is forged locally."),
-    ("7.2", 7, "Sigstore/cosign keyless signing", "automated-after-one-time-setup",
-     "The same workflow uses GitHub OIDC. Keyless signing cannot be performed as Alex from this machine."),
+    ("6.5", 6, "GitHub Pages", "automated",
+     "The push workflow calls the Pages API and deploys site/. If GitHub refuses, the one remaining click is https://github.com/0thernes/HumanLean/settings/pages . A deployment is not claimed until that run says it deployed."),
+    ("7.1", 7, "in-toto / SLSA provenance attestation", "automated",
+     "The push workflow runs actions/attest-build-provenance on the bundle archives. An attestation exists only after that step succeeds on GitHub."),
+    ("7.2", 7, "Sigstore/cosign keyless signing", "automated",
+     "The same workflow runs cosign sign-blob with GitHub OIDC. A signature exists only after that step succeeds. No local key is used."),
     ("7.3", 7, "Merkle tree for large weights", "N/A",
      "This repository has no model weights and no multi-gigabyte dataset."),
     ("7.4", 7, "SWHID with origin, visit, anchor, and lines", "automated",
      "The release writes a contextual identifier whose anchor is the git commit. It is labeled a candidate until Software Heritage returns a visit. A git SHA is not an archive confirmation."),
     ("8.1", 8, "Enabling appendix", "automated",
      "The paper states the hypotheses, the commands, and the open gaps. It does not claim patent enablement."),
-    ("8.2", 8, "TDCommons or IP.com", "requires-Alex",
-     "Both are accounts. dist/submit/tdcommons/ is a summary he can paste. Nothing is submitted."),
-    ("8.3", 8, "Internet Archive Wayback Save Page Now", "requires-Alex",
-     "The save endpoint was called and returned HTTP 401: Save Page Now now requires a logged-in Internet Archive account. The request is not retried anonymously. He can capture https://github.com/0thernes/HumanLean while logged in."),
-    ("8.4", 8, "Perma.cc", "requires-Alex",
-     "Perma.cc requires his account. No capture is requested."),
-    ("9.1", 9, "PCI (Peer Community In)", "requires-Alex",
-     "A PCI submission is his. dist/submit/pci/ is the checklist."),
-    ("9.2", 9, "PREreview", "requires-Alex",
-     "Account required. Not contacted."),
-    ("9.3", 9, "Qeios", "requires-Alex",
-     "Account required. Not contacted."),
-    ("9.4", 9, "ScienceOpen", "requires-Alex",
-     "Account required. Not contacted."),
+    ("8.2", 8, "TDCommons or IP.com", "optional",
+     "When you want, not required. dist/submit/tdcommons/ is a summary. Nothing is submitted."),
+    ("8.3", 8, "Internet Archive Wayback Save Page Now", "automated",
+     "If IA_S3_ACCESS and IA_S3_SECRET are set, the workflow uses authenticated Save Page Now. If they are absent, that call is skipped. Anonymous Save Page Now returned HTTP 401 on 2026-12-07 and is not retried. archive.today is tried only as a no-account request, and a capture is claimed only if a snapshot URL comes back."),
+    ("8.4", 8, "Perma.cc", "optional",
+     "Perma.cc needs an account. It is not part of the release."),
+    ("9.1", 9, "PCI (Peer Community In)", "optional",
+     "When you want, not required. dist/submit/pci/. Nothing is submitted."),
+    ("9.2", 9, "PREreview", "optional",
+     "When you want, not required. Not contacted."),
+    ("9.3", 9, "Qeios", "optional",
+     "When you want, not required. Not contacted."),
+    ("9.4", 9, "ScienceOpen", "optional",
+     "When you want, not required. Not contacted."),
     ("9.5", 9, "External leaderboards (FrontierMath and others)", "N/A",
      "HumanLean is not a benchmark submission. The note's list is not a claim that those boards accept this work."),
-    ("10.1", 10, "Persistent account email", "requires-Alex",
-     "ORCID and GitHub recovery addresses are his. They are not changed from here."),
+    ("10.1", 10, "Persistent account email", "optional",
+     "ORCID and GitHub recovery addresses are not changed from here."),
     ("10.2", 10, "LOCKSS / CLOCKSS membership", "N/A",
      "Those are archive networks a publisher joins. Zenodo's own retention is not something this repo enrolls in."),
     ("10.3", 10, "Software Heritage Save Code Now", "automated",
      "The public save API is called. The response is stored. Ingestion is not claimed until a visit identifier comes back."),
-    ("11.1", 11, "YubiKey or other hardware signing key", "requires-Alex",
-     "The private key cannot be created or touched from this machine."),
-    ("11.2", 11, "did:web document", "automated-after-one-time-setup",
-     "docs/identity/did.json is the document. Hosting it at a domain he controls is his step. did:web is not live until then."),
-    ("11.3", 11, "DNSSEC and a DNS TXT record for the ORCID", "requires-Alex",
-     "docs/identity/dns-txt.txt is the record text. Publishing it at a registrar, and turning on DNSSEC, is his."),
+    ("11.1", 11, "YubiKey or other hardware signing key", "optional",
+     "Not required. GitHub's verified commits are the signature on this pipeline."),
+    ("11.2", 11, "did:web document", "optional",
+     "docs/identity/did.json is a template. It is not hosted and not required."),
+    ("11.3", 11, "DNSSEC and a DNS TXT record for the ORCID", "optional",
+     "docs/identity/dns-txt.txt is text only. Publishing DNS is not required."),
     ("12.1", 12, "Nix flake or OCI image digest", "automated-after-one-time-setup",
      "The Dockerfile pins leanprover/lean4:v4.35.0. No image was built here, so no sha256 digest is claimed. A Nix flake is not in this revision."),
-    ("12.2", 12, "Code Ocean, Whole Tale, or ReproZip capsule", "requires-Alex",
-     "Code Ocean and Whole Tale are accounts. A ReproZip trace was not recorded."),
+    ("12.2", 12, "Code Ocean, Whole Tale, or ReproZip capsule", "optional",
+     "Not required. No capsule is built."),
     ("12.3", 12, "safetensors metadata", "N/A",
      "No neural-network weights are shipped."),
     ("13.1", 13, "related_identifiers across paper, code, and data DOIs", "automated",
      ".zenodo.json links the GitHub repository and the ORCID. Paper and data DOIs are pending, so those links are omitted rather than invented."),
-    ("13.2", 13, "CiteSeerX and DBLP listing", "requires-Alex",
-     "Those indexes harvest from publishers. There is no public write API used here, and nothing is submitted."),
+    ("13.2", 13, "CiteSeerX and DBLP listing", "optional",
+     "Those indexes harvest from publishers. Nothing is submitted, and a listing is not required."),
     ("13.3", 13, "Crossref Event Data", "automated",
      "There is no Crossref DOI for this work yet. The check reports that gap. Event Data is not asserted."),
     ("13.4", 13, "Hugging Face dataset card", "N/A",
@@ -157,22 +158,22 @@ LAYERS = [
      "NOTICE has the legal name, ORCID, title, and the pending DOI."),
     ("14.3", 14, "Missing-citation email", "automated",
      "humanlean release writes a draft under dist/drafts/. It is never sent."),
-    ("15.1", 15, "ROR identifier for a lab", "requires-Alex",
-     "ROR registration is an application. docs/identity/ror-zenodo-community.md says what he would submit. No application is filed."),
-    ("15.2", 15, "Zenodo Community", "requires-Alex",
-     "Creating a community is his Zenodo account. The note in that same file is the description he can paste."),
-    ("15.3", 15, "Compute-grant applications", "requires-Alex",
-     "Grant forms are his. They are not started."),
-    ("15.4", 15, "GitHub Release that Zenodo's integration watches", "automated-after-one-time-setup",
-     "scripts/github_release.sh is the one command. This environment's GitHub CLI cannot create Releases, so the release object is not opened here. Zenodo will not mint a DOI until Alex also enables the repository in Zenodo, once."),
-    ("15.5", 15, "Write a minted DOI back and re-stamp", "automated-after-one-time-setup",
-     "humanlean release <claim> --doi 10.5281/zenodo.NNNN updates CITATION.cff, NOTICE, the paper footer, and asks for a new stamp. It does nothing until he passes a real DOI."),
+    ("15.1", 15, "ROR identifier for a lab", "optional",
+     "Not required. No ROR application is filed."),
+    ("15.2", 15, "Zenodo Community", "optional",
+     "Not required. docs/identity/ror-zenodo-community.md is a paste he can ignore."),
+    ("15.3", 15, "Compute-grant applications", "optional",
+     "Not required. No grant form is started."),
+    ("15.4", 15, "GitHub Release that Zenodo's integration watches", "automated",
+     "The push workflow creates the Release with GITHUB_TOKEN and tags vX.Y.Z from VERSION, bumping the patch. A DOI is minted by Zenodo only if the repo is enabled there, or if ZENODO_TOKEN is set and the API publish call succeeds. Neither is claimed before that."),
+    ("15.5", 15, "Write a minted DOI back and re-stamp", "automated",
+     "If ZENODO_TOKEN is present, the workflow publishes the deposition and writes the returned DOI into CITATION.cff, NOTICE, and the paper footer, then stamps again. If the token is absent, this step is skipped and the DOI stays the pending placeholder. A sandbox token, if present, is used only for a sandbox deposition and is not written into CITATION.cff."),
     ("16.1", 16, "IPOPHL and a Philippines-specific filing", "N/A",
      "The note conditions this on publishing from the Philippines. The GitHub profile for 0thernes lists location SF. That is not a tax-residence finding. No Philippines filing is prepared."),
     ("16.2", 16, "Berne Convention copyright arising on fixation", "N/A",
      "The note states a legal conclusion. This repository does not give legal advice and does not register a copyright."),
-    ("16.3", 16, "Match legal name across ORCID and payout accounts", "requires-Alex",
-     "Bank and KYC records are his. The name used in NOTICE and CITATION.cff is Alexander Stephen Donahue."),
+    ("16.3", 16, "Match legal name across ORCID and payout accounts", "optional",
+     "Bank and KYC records are outside this repo. The name in NOTICE and CITATION.cff is Alexander Stephen Donahue."),
     ("C.1", 0, "CCNY 4.0", "N/A",
      "Not a license. The note tells the reader to avoid that spelling. The text license is CC BY 4.0."),
     ("C.2", 0, "Palomar as PhilPapers or PhilArchive", "N/A",
@@ -188,12 +189,13 @@ def render_pipeline_md() -> str:
         "Sentences in that note are agent-asserted unless a row below says they were checked. "
         "Two guesses in it are rejected: there is no license named CCNY 4.0, and Palomar is not PhilPapers.",
         "",
-        "Statuses: `automated` (this command does it with no account), "
-        "`automated-after-one-time-setup` (the files exist; one switch or one command of his remains), "
-        "`requires-Alex` (an account, a key, or a legal identity only he can use), "
+        "Statuses: `automated` (the push workflow does it), "
+        "`automated-after-one-time-setup` (one switch, then every later push does it), "
+        "`requires-Alex` (only the ORCID toggle remains in this class), "
+        "`optional` (not required), "
         "`N/A` (does not apply, or the note was wrong).",
         "",
-        "Nothing in this pipeline submits a paper, sends email, creates an account, or mints a DOI.",
+        "Nothing in this pipeline submits a paper, sends email, creates an account, or mints a DOI unless ZENODO_TOKEN is set.",
         "",
         "| Id | Layer | Item | Status | Why |",
         "| --- | --- | --- | --- | --- |",
@@ -201,15 +203,20 @@ def render_pipeline_md() -> str:
     for eid, layer, item, status, why in LAYERS:
         lines.append(f"| {eid} | {layer} | {item} | {status} | {why} |")
     lines.append("")
-    lines.append("## One-time setup that is still his")
+    lines.append("## Required")
     lines.append("")
-    seen = set()
+    lines.append("- Zenodo, one of the two, not both: enable https://zenodo.org/account/settings/github/ or add a `ZENODO_TOKEN` Actions secret. A DOI is claimed only after Zenodo returns one.")
+    lines.append("- GitHub Pages, only if the workflow's Pages API call fails: https://github.com/0thernes/HumanLean/settings/pages")
+    lines.append("- ORCID auto-update, one toggle: https://orcid.org/account")
+    lines.append("")
+    lines.append("## When you want, not required")
+    lines.append("")
+    lines.append("Preprint and review uploads stay in `dist/submit/`. Nothing there is sent.")
+    lines.append("")
+    lines.append("## Optional hardening, not required")
+    lines.append("")
     for _eid, _layer, item, status, why in LAYERS:
-        if status == "requires-Alex" and item not in seen:
-            seen.add(item)
-            lines.append(f"- {item}. {why}")
-        elif status == "automated-after-one-time-setup" and item not in seen:
-            seen.add(item)
+        if status == "optional":
             lines.append(f"- {item}. {why}")
     lines.append("")
     return "\n".join(lines) + "\n"
@@ -288,9 +295,54 @@ def citation_search() -> list[dict]:
 
 
 def wayback_save(url: str) -> dict:
-    endpoint = "https://web.archive.org/save/" + url
-    status, body = _get(endpoint, timeout=60)
-    return {"requested": url, "http": status, "excerpt": body[:500], "status": "submitted" if status in (200, 302) else "pending"}
+    """Authenticated Save Page Now only when both IA secrets are set. Otherwise skip.
+
+    archive.today is attempted with no account. A snapshot is claimed only when the
+    response contains an archive URL.
+    """
+    access = os.environ.get("IA_S3_ACCESS", "").strip()
+    secret = os.environ.get("IA_S3_SECRET", "").strip()
+    result: dict = {"requested": url}
+    if access and secret:
+        data = urllib.parse.urlencode({"url": url}).encode()
+        req = urllib.request.Request(
+            "https://web.archive.org/save",
+            data=data,
+            headers={
+                "Accept": "application/json",
+                "Authorization": f"LOW {access}:{secret}",
+                "Content-Type": "application/x-www-form-urlencoded",
+                "User-Agent": "HumanLean/0.2.0",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                body = resp.read().decode("utf-8", "replace")[:1500]
+                result["wayback"] = {"http": resp.status, "excerpt": body, "status": "submitted" if resp.status in (200, 302) else "pending"}
+        except urllib.error.HTTPError as exc:
+            result["wayback"] = {"http": exc.code, "excerpt": exc.read().decode("utf-8", "replace")[:500], "status": "pending"}
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            result["wayback"] = {"status": "pending", "detail": str(exc)}
+    else:
+        result["wayback"] = {
+            "status": "skipped",
+            "detail": "IA_S3_ACCESS and IA_S3_SECRET are not set. Anonymous Save Page Now is not called.",
+        }
+    result["archive_today"] = _archive_today(url)
+    return result
+
+
+def _archive_today(url: str) -> dict:
+    endpoint = "https://archive.ph/submit/?url=" + urllib.parse.quote(url, safe="")
+    status, body = _get(endpoint, timeout=20)
+    captured = "http" in body and ("archive.ph" in body or "archive.today" in body or "archive.is" in body)
+    return {
+        "http": status,
+        "status": "submitted" if status in (200, 302) and captured else "pending",
+        "detail": "no-account request; a capture is claimed only if an archive URL is in the body",
+        "excerpt": body[:300],
+    }
 
 
 def missing_citation_draft(claim_id: str, doi: str = DOI_PENDING) -> str:
