@@ -1,6 +1,11 @@
 {
-  "status": "pending",
+  "status": "submitted",
   "origin": "https://github.com/0thernes/HumanLean",
   "swhid": null,
-  "note": "No Software Heritage identifier has been returned for this revision. A git commit SHA is not an swh:1: archive record."
+  "save_request_id": 2736600,
+  "save_request_status": "accepted",
+  "visit_status": null,
+  "snapshot_swhid": null,
+  "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2736600/",
+  "note": "Save Code Now accepted the request on 2026-12-07. No snapshot SWHID has been returned. A git commit id is not an archive confirmation."
 }

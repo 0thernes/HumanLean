@@ -204,6 +204,12 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("watch")
     p.add_argument("--init", action="store_true")
     sub.add_parser("swh-save")
+    p = sub.add_parser("release")
+    p.add_argument("claim")
+    p.add_argument("--doi", default=None)
+    p.add_argument("--offline", action="store_true")
+    sub.add_parser("citations")
+    sub.add_parser("pipeline-doc")
     args = parser.parse_args(argv)
     if args.cmd == "verify":
         return cmd_verify(run_lake=not args.skip_lake)
@@ -245,6 +251,22 @@ def main(argv: list[str] | None = None) -> int:
         return code
     if args.cmd == "swh-save":
         print(json.dumps(request_swh_save(), indent=2)[:2000])
+        return 0
+    if args.cmd == "release":
+        from .publish import DOI_PENDING
+        from .release import release
+        doi = args.doi or DOI_PENDING
+        report = release(args.claim, doi=doi, network=not args.offline)
+        print(json.dumps({k: report[k] for k in ("claim", "doi", "bundle_sha256", "ipfs_cid_v1", "pdf", "stamps_of_bundle", "swh_save", "wayback", "github_release")}, indent=2, default=str)[:4000])
+        return 0 if report.get("pdf", {}).get("status") != "failed" else 1
+    if args.cmd == "citations":
+        from .publish import citation_search
+        print(json.dumps(citation_search(), indent=2)[:4000])
+        return 0
+    if args.cmd == "pipeline-doc":
+        from .release import write_static_pipeline_doc
+        write_static_pipeline_doc()
+        print("wrote docs/PUBLISHING_PIPELINE.md")
         return 0
     return 2
 

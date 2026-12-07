@@ -1,0 +1,7 @@
+{
+  "@context": "http://mlcommons.org/croissant/1.0",
+  "@type": "sc:Dataset",
+  "name": "UNUSED TEMPLATE",
+  "description": "HumanLean v0.2.0 has no ML dataset. This file is the shape Croissant would take if a dataset were added. It is not a dataset record.",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0"
+}

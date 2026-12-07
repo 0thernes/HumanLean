@@ -1,4 +1,8 @@
 .lake/
+paper/build/*.aux
+paper/build/*.log
+paper/build/*.out
+paper/build/*.toc
 build/
 __pycache__/
 *.pyc

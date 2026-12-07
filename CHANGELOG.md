@@ -2,6 +2,12 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-06 (later)
+
+v0.2.0. `python3 -m humanlean release <claim>` builds the local release bundle, the PDF, the HTML mirror, FreeTSA and OpenTimestamps requests, a Software Heritage save request, a Wayback save request, and read-only index checks. It does not submit a paper, send email, or mint a DOI.
+
+Alex's publishing note is `docs/source/ALEX_PROVENANCE_PUBLISHING.txt`, sha256 `91ec83c2e2717354292502fd2f47dad56b865542d0cdb2519e77e05d873aaa2e`. CCNY 4.0 is not used. Palomar is not PhilPapers. The text license is CC BY 4.0.
+
 ## 2026-12-06
 
 v0.1.0. HumanLean: Lean 4.35.0 certificates for three small claims and the Collatz cycle bound from the supplied zero-Mathlib development, which `lake build` accepted without edits to its proofs.

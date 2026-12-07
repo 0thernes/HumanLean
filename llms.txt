@@ -1,0 +1,10 @@
+# HumanLean
+
+Alexander Stephen Donahue, ORCID https://orcid.org/0009-0006-8168-9648.
+DOI 10.5281/zenodo.PENDING.
+Repository: https://github.com/0thernes/HumanLean
+Code license: Apache-2.0. Text license: CC BY 4.0.
+
+HumanLean certifies claims with a Lean 4 check, a source record, and a falsifier.
+The Collatz cycle bounds are not a proof of the Collatz conjecture.
+Palomar is the Lean Challenge/Solution format in this repository, not PhilPapers.

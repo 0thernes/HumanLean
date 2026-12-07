@@ -1,6 +1,6 @@
 """HumanLean: certificates for human-AI claims."""
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 PERMITTED_AXIOMS = ("propext", "Classical.choice", "Quot.sound")
 PINNED_TOOLCHAIN = "leanprover/lean4:v4.35.0"

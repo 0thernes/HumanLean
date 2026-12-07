@@ -58,7 +58,12 @@ The lexicon says `2^5 + 1 = 33` disproves Fermat's claim about `2^(2^n) + 1`. Th
 
 ## Commands
 
+Text in `docs/` is CC BY 4.0. Code is Apache-2.0. `NOTICE` carries the legal name, ORCID, title, and the pending DOI.
+
+`python3 -m humanlean release <claim>` builds the release bundle, the PDF, stamps it can get without an account, and the read-only index checks. It does not submit a paper, send mail, or mint a DOI. `docs/PUBLISHING_PIPELINE.md` is the status of every layer in the publishing note.
+
 ```sh
+python3 -m humanlean release collatz-cycle-bound
 lake build
 ( cd bounty && lake build )
 ( cd vendor/collatz-contfrac/atlas-lean && lake build )

@@ -1,0 +1,15 @@
+HumanLean
+Copyright 2026 Alexander Stephen Donahue
+ORCID: https://orcid.org/0009-0006-8168-9648
+
+This product includes software developed by Alexander Stephen Donahue.
+
+Title: HumanLean
+DOI: 10.5281/zenodo.PENDING
+
+Code and scripts written for HumanLean are under the Apache License 2.0 (LICENSE).
+Documentation, the paper, and other prose without their own license notice are under CC BY 4.0 (docs/LICENSE).
+The spelling is CC BY 4.0. CCNY 4.0 is not a license.
+Files under vendor/collatz-contfrac/ keep the MIT notices in those files.
+
+Palomar, in this repository, is the Lean Challenge/Solution comparator format. It is not PhilPapers.

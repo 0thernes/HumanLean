@@ -28,6 +28,7 @@ OTS_CALENDARS = (
     "https://finney.calendar.eternitywall.com/digest",
 )
 DIGICERT = "http://timestamp.digicert.com"
+FREETSA = "https://freetsa.org/tsr"
 SWH_ORIGIN = "https://github.com/0thernes/HumanLean"
 
 
@@ -131,18 +132,24 @@ def verify_tsr(target: Path, tsr_path: Path) -> tuple[str, str]:
     return "verified", "RFC 3161 reply is Granted and the digest matches"
 
 
-def stamp(root: Path = ROOT) -> dict[str, str]:
-    """Create stamps if the public timestamp services answer. Failures stay pending."""
-    target = root / "MANIFEST.sha256"
+def stamp(root: Path = ROOT, target: Path | None = None, tsa: str = FREETSA) -> dict[str, str]:
+    """Create stamps if the public timestamp services answer. Failures stay pending.
+
+    RFC 3161 defaults to FreeTSA. DigiCert is the fallback if FreeTSA does not answer.
+    """
+    target = target or (root / "MANIFEST.sha256")
     out_dir = root / "stamps"
     out_dir.mkdir(exist_ok=True)
+    stem = target.name
     result = {}
-    result["tsr"] = _stamp_tsr(target, out_dir / "MANIFEST.sha256.tsr")
-    result["ots"] = _stamp_ots(target, out_dir / "MANIFEST.sha256.ots")
+    result["tsr"] = _stamp_tsr(target, out_dir / f"{stem}.tsr", tsa)
+    if result["tsr"].startswith("pending") and tsa != DIGICERT:
+        result["tsr_fallback"] = _stamp_tsr(target, out_dir / f"{stem}.tsr", DIGICERT)
+    result["ots"] = _stamp_ots(target, out_dir / f"{stem}.ots")
     return result
 
 
-def _stamp_tsr(target: Path, dest: Path) -> str:
+def _stamp_tsr(target: Path, dest: Path, tsa: str = FREETSA) -> str:
     openssl = shutil.which("openssl")
     if not openssl:
         return "pending: openssl missing"
@@ -155,9 +162,9 @@ def _stamp_tsr(target: Path, dest: Path) -> str:
                 capture_output=True,
             )
             req = urllib.request.Request(
-                DIGICERT,
+                tsa,
                 data=tsq.read_bytes(),
-                headers={"Content-Type": "application/timestamp-query", "User-Agent": "HumanLean/0.1.0"},
+                headers={"Content-Type": "application/timestamp-query", "User-Agent": "HumanLean/0.2.0"},
                 method="POST",
             )
             with urllib.request.urlopen(req, timeout=25) as resp:

@@ -1,0 +1,16 @@
+DRAFT. Do not send this file. humanlean does not send email.
+
+To: <first author and corresponding author>
+Subject: Citation for the HumanLean collatz-cycle-bound bound
+
+Hello,
+
+I read the preprint. The cycle-bound argument overlaps work archived at
+https://github.com/0thernes/HumanLean under the name Alexander Stephen Donahue, ORCID https://orcid.org/0009-0006-8168-9648.
+The DOI, once minted, will replace 10.5281/zenodo.PENDING. BibTeX is in docs/how-to-cite.bib.
+If the overlap is real, please add that reference in the next version.
+
+Alexander Stephen Donahue
+https://orcid.org/0009-0006-8168-9648
+
+This draft is a file. It was not sent.

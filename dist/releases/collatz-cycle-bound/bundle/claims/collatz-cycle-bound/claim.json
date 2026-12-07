@@ -1,0 +1,25 @@
+{
+  "id": "collatz-cycle-bound",
+  "claim_text": "Any nontrivial positive Collatz cycle has at least 971 odd steps and length at least 1539, from a kernel-checked verification bound of 2^18. Conditional on the named hypothesis hver, that every integer n with 1 ≤ n ≤ 2^71 reaches 1, the same method gives at least 72057431991 odd steps and length at least 114208327604. This does not prove the Collatz conjecture.",
+  "honesty": "proved",
+  "conditional_part": {
+    "honesty": "conditional",
+    "hypothesis": "hver",
+    "theorem": "FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_of_barina"
+  },
+  "status": "kernel-checked",
+  "hypotheses": [
+    {
+      "name": "hver",
+      "applies_to": "conditional part only",
+      "statement": "∀ n : Int, 1 ≤ n → n ≤ 2^71 → ∃ k, iter T k n = 1"
+    }
+  ],
+  "formal_unconditional": "∀ d x, 1 ≤ d → 0 < x → iter T d x = x → x ≠ 1 → x ≠ 2 → 971 ≤ oddCount T d x ∧ 1539 ≤ d",
+  "theorem": "FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_971_cf",
+  "falsifier": "python3 -m humanlean falsify collatz-cycle-bound",
+  "orcid": "https://orcid.org/0009-0006-8168-9648",
+  "doi": {"status": "pending", "metadata": ".zenodo.json"},
+  "swhid": {"status": "pending", "record": "provenance/swhid.json"},
+  "does_not_prove": "the Collatz conjecture"
+}

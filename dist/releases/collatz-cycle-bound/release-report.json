@@ -1,0 +1,101 @@
+{
+  "claim": "collatz-cycle-bound",
+  "honesty": "proved",
+  "conditional_part": {
+    "honesty": "conditional",
+    "hypothesis": "hver",
+    "theorem": "FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_of_barina"
+  },
+  "does_not_prove": "the Collatz conjecture",
+  "doi": "10.5281/zenodo.PENDING",
+  "publishing_source_sha256": "91ec83c2e2717354292502fd2f47dad56b865542d0cdb2519e77e05d873aaa2e",
+  "bundle_sha256": "1e3391b323c482bc1477c15cabdbf923cd16b039973d1973b0318065aa8ea3af",
+  "ipfs_cid_v1": "bafkreia6goi3gi6eqk6bi56blsv5x6jdzullaomxhumxhmbrqbs2vdvdv4",
+  "ipfs_pinning": "not done; a pinning token would be required",
+  "pdf": {
+    "status": "wrote main.pdf",
+    "pdf": "paper/build/main.pdf",
+    "pdfa": "wrote main-pdfa.pdf",
+    "log_tail": "amsfonts/\ncm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8\n.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb><\n/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/s\nhare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb>\nOutput written on main.pdf (1 page, 131404 bytes).\nTranscript written on main.log.\n"
+  },
+  "stamps_of_bundle": {
+    "tsr": "pending: short TSR",
+    "tsr_fallback": "wrote bundle.tar.gz.tsr (5995 bytes)",
+    "ots": "wrote bundle.tar.gz.ots (3 calendar(s))"
+  },
+  "swh_save": {
+    "status": "submitted",
+    "http": 200,
+    "body": "{\"id\":2736600,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-07T06:23:17.557876+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"pending\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422801299,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-07T06:23:17.520749Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2736600/\"}"
+  },
+  "swhid": {
+    "status": "candidate",
+    "anchor": "swh:1:rev:b9e80bc01ae0f752b84b2e7358a8edefefaa3198",
+    "contextual": "swh:1:rev:b9e80bc01ae0f752b84b2e7358a8edefefaa3198;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
+    "note": "The anchor uses the git commit id, which Software Heritage adopts as swh:1:rev after ingestion. visit is pending. This is not an archive confirmation."
+  },
+  "wayback": {
+    "requested": "https://github.com/0thernes/HumanLean",
+    "http": 401,
+    "excerpt": "{\"message\":\"You need to be logged in to use Save Page Now.\"}",
+    "status": "pending"
+  },
+  "perma_cc": "requires-Alex; not requested",
+  "indexing_gaps": [
+    {
+      "service": "DataCite",
+      "status": "gap",
+      "detail": "No DOI has been minted, so there is nothing to resolve."
+    },
+    {
+      "service": "OpenAlex work",
+      "status": "gap",
+      "detail": "No DOI to look up."
+    },
+    {
+      "service": "Semantic Scholar",
+      "status": "gap",
+      "detail": "No DOI to look up."
+    },
+    {
+      "service": "Crossref Event Data",
+      "status": "gap",
+      "detail": "No Crossref DOI."
+    },
+    {
+      "service": "OpenAlex author by ORCID",
+      "status": "found",
+      "http": 200,
+      "detail": "{\"id\":\"https://openalex.org/A5163970838\",\"orcid\":\"https://orcid.org/0009-0006-8168-9648\",\"observed_orcids\":[\"https://orcid.org/0009-0006-8168-9648\"],\"display_name\":\"Alexander Stephen Donahue\",\"type\":null,\"is_claimed\":false,\"raw_author_names\":[\"Alexander Stephen Donahue\",\"Donahue, Alexander S.\",\"Dona"
+    }
+  ],
+  "citation_search": [
+    {
+      "service": "OpenAlex search",
+      "http": 200,
+      "excerpt": "{\"meta\": {\"notice\": \"No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\\\"email\\\": \\\"<your user's email>\\\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt\", \"count\": "
+    },
+    {
+      "service": "Semantic Scholar search",
+      "http": 429,
+      "excerpt": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+    },
+    {
+      "service": "arXiv API",
+      "http": 429,
+      "excerpt": "Rate exceeded."
+    },
+    {
+      "service": "GitHub code search",
+      "http": 401,
+      "excerpt": "{\r\n  \"message\": \"Requires authentication\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}"
+    }
+  ],
+  "email": "draft written; not sent",
+  "github_release": "not created; scripts/github_release.sh is the one command, and this environment cannot open GitHub Releases",
+  "zenodo": "DOI not minted. Alex enables the GitHub integration once, then publishes a Release.",
+  "corrections": [
+    "CCNY 4.0 is not a license. Text is CC BY 4.0.",
+    "Palomar is the Lean Challenge/Solution format in this repo, not PhilPapers."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Template only. did:web is not live until this document is hosted at https://<domain>/.well-known/did.json on a domain Alex controls.",
+  "@context": ["https://www.w3.org/ns/did/v1"],
+  "id": "did:web:example.invalid",
+  "verificationMethod": [],
+  "service": [
+    {"id": "#orcid", "type": "ORCID", "serviceEndpoint": "https://orcid.org/0009-0006-8168-9648"},
+    {"id": "#github", "type": "GitHub", "serviceEndpoint": "https://github.com/0thernes/HumanLean"}
+  ]
+}
