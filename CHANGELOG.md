@@ -4,7 +4,7 @@ Dates are America/Los_Angeles.
 
 ## 2026-12-07 (faddat)
 
-Audit of `audits/lts/targets/faddat_2026-12-07.csv` (3,425 rows, commit `6de18bc`) and of the public GitHub account `faddat`. The writeup is `audits/lts/2026-12-07/faddat/`. Comment-stripped scan of the 3,424 located Lean files: no `sorry`, `admit`, `native_decide`, `ofReduceBool`, or custom `axiom`. `tools/check.sh` accepted two reduction steps, both with axioms `propext`, `Classical.choice`, and `Quot.sound`. `erdosproblems.com` returned Cloudflare 403 from this environment. `faddat/neon-lean` at `ae258388` built on Lean 4.36.0; its 81 `#print axioms` lines stay inside those three axioms. `nanoda_bin` 0.4.17 exited 0 on an export of `NeonLean.Encoding`.
+Audit of `audits/lts/targets/faddat_2026-12-07.csv` (3,425 rows, commit `6de18bc`) and of the public GitHub account `faddat`. The writeup is `audits/lts/2026-12-07/faddat/`. Comment-stripped scan of the 3,424 located Lean files: no `sorry`, `admit`, `native_decide`, `ofReduceBool`, or custom `axiom`. `tools/check.sh` accepted two reduction steps, both with axioms `propext`, `Classical.choice`, and `Quot.sound`. `erdosproblems.com` returned Cloudflare 403 from this environment. `faddat/neon-lean` at `ae258388` built on Lean 4.36.0; its 81 `#print axioms` lines stay inside those three axioms. `nanoda_bin` 0.4.17 exited 0 on an export of `NeonLean.Encoding`. Recorded as GitHub issue 11.
 
 ## 2026-12-07 (audit v2)
 
