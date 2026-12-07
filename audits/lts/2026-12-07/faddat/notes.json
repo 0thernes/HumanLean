@@ -1,0 +1,5 @@
+[
+  "lake env leanchecker OMAStatements.S_mo_218929 exited 0 under Lean v4.33.1. That module is copied from statements/mo-218929.lean, whose theorem main is by sorry. The same exit 0 is the limitation recorded in HumanLean issue #3: leanchecker replays an olean and does not reject sorry. nanoda_bin and lean4lean are not in the v4.33.1 toolchain, and the pinned formal-conjectures commit does not depend on them. No second kernel is claimed.",
+  "A sample of 17 merge-commit blobs, drawn with random.Random(20261207), matched the blob at HEAD 8b901f9df6ab8e7b48ac9020df4e3c5e61279e88. Three further GitHub content lookups returned HTTP 429.",
+  "After the seeded queue finished, the six MathOverflow files whose statements had been called faithful were passed to tools/check.sh as well. They were not part of the original 733."
+]

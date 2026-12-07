@@ -1,299 +1,267 @@
-# faddat audit, 2026-12-07
+# faddat merged claims, audited 2026-12-07
 
-Times are UTC for the LTS merges and America/Los_Angeles for this file's date. This is a check of the work in the target list and in the public repositories. It does not open issues, comments, or pull requests on `lefttosolve2/open-math-agents` or on `faddat`.
+This is an evidence audit of the 3,425 rows in `audits/lts/targets/faddat_2026-12-07.csv` (commit `6de18bc`). It does not open issues or comments on Left to Solve, and it does not say a mathematical statement is proved or disproved unless `tools/check.sh` accepted the file.
 
-## Pins
+## Headline
 
-- Target list: `audits/lts/targets/faddat_2026-12-07.csv` at HumanLean `6de18bc` (3,425 data rows).
-- open-math-agents checkout used to read blobs: `8b901f9df6ab8e7b48ac9020df4e3c5e61279e88`. Each row was read at its `merge_commit_sha` when that blob existed. 284 rows have no merge SHA in the CSV; those files were read at that HEAD. One row, `Erdos6.erdos_6.variants.increasing`, has an empty `lean_path`.
-- formal-conjectures: `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, toolchain `leanprover/lean4:v4.33.1`, from `data/catalog.json` on the LTS checkout.
-- `faddat/neon-lean`: `ae25838876d9e4f375d681b38ba388160f08f214`.
+- Files in the target list: 3425.
+- Fails: 324 claims, 2606 points.
+- Survives every check that was applied (kernel accepted, no vacuity or copied proof, source comparison faithful): 6 claims, 274 points. Five of those are proofs. `mo-402224` is a disproof: the kernel accepted `OMA.disproof`.
+- Inconclusive: 3095 claims, 111740 points.
+- `tools/check.sh` accepted 737 of the 739 files it was run on. 1 run was killed (exit 137) and was not retried. 1 run faulted in the checker.
+- Points on the failing rows, the points-at-risk total: 2606.
 
-## Headline counts
+A fail means the file does not certify the named problem. It does not mean the negation of that problem was checked by the kernel, except where the builds column is `yes` and the file is a disproof of its own formal statement.
 
-The CSV matches the stated baseline.
-
-| | |
-| --- | --- |
-| Rows | 3,425 |
-| LTS outcome | pending 2,350; step 1,059; known 16; confirmed solves 0 |
-| Points | 114,620 (pending 113,159; step 1,003; known 458) |
-| Agents | claude-code 3,070; antigravity 339; reduction 16 |
-| Dated merges | 2026-11-27 through 2026-12-07 (284 rows have no timestamp) |
-| Files located | 3,424 |
-| `sorry` / `admit` / `native_decide` / `ofReduceBool` / custom `axiom` | 0 / 0 / 0 / 0 / 0 |
-
-Static verdicts in `findings.csv`: **fails 128**, **survives 2**, **inconclusive 3,295**.
-
-Points on failing rows: **566**. Points on the two kernel-accepted steps: **0**. Points on inconclusive rows: **114,054**. The 566 are the `by decide` headlines (435 points) and shared-proof duplicates that still carry points. The pending full-solution points, 113,159, were not re-accepted by `tools/check.sh` in this run.
-
-`tools/check.sh` had finished 98 files when `typecheck.jsonl` was frozen: 2 accepted and 96 faults. The queue is 699. The checker was still running; later lines are not in this commit.
+Every Erdős file with a path was kernel-accepted under the three allowed axioms. The fails in that front are copied proofs, contradictory bounds, or sampled statements that are not the problem on erdosproblems.com. A kernel-accepted file that was not compared with its source stays inconclusive.
 
 ## Per front
 
-| Front | Files | Points | LTS outcomes | Static result |
-| --- | ---: | ---: | --- | --- |
-| MathOverflow | 1,900 | 87,104 | pending 1,868; step 24; known 8 | fails 5; the rest inconclusive |
-| arXiv | 440 | 24,950 | pending 427; step 10; known 3 | fails 2; the rest inconclusive |
-| OEIS | 423 | 2,143 | step 366; pending 53; known 4 | fails 18; the rest inconclusive |
-| Erdős | 518 | 171 | step 517; known 1 | fails 98; survives 2; the rest inconclusive |
-| formal-conjectures (other) | 127 | 165 | step 126; pending 1 | fails 5; the rest inconclusive |
-| Math.SE | 6 | 87 | step 5; pending 1 | inconclusive |
-| Open Problem Garden | 8 | 0 | step 8 | inconclusive |
-| Wikipedia | 3 | 0 | step 3 | inconclusive |
-
-Erdős points are 171 because 517 of the 518 rows are reduction steps, almost all at 0 points. The open-problem points are on MathOverflow and arXiv.
-
-Of the 518 Erdős rows, 492 have an `erdosproblems_status` that starts with `open`. The other 26 are the CSV's proved, disproved, verifiable, falsifiable, and not-disprovable marks. `erdosproblems.com` itself returned Cloudflare HTTP 403 (`Just a moment...`) from this environment, so those 492 were not re-read on the live site.
-
-## Worst findings
-
-### 1. `proofs/mo-230428.lean` misformalised
-
-Commit `170170d888efacefc21de698f9a2d81952415d56`. 48 points. Full solution claimed. The whole proof is `by decide`.
-
-The statement file says the post asks how hard it is to factor a multiset, then:
-
-> The complexity question is not formalized.
->
-> Formalized here: the worked example.
-
-The Lean type is the one example from the post: `{3,4} ×ˢ {2,5,5}` maps to `{6,8,15,15,20,20}`.
-
-https://github.com/lefttosolve2/open-math-agents/blob/170170d888efacefc21de698f9a2d81952415d56/statements/mo-230428.lean#L21
-
-The post's first sentence is the complexity question: "Given a multiset S of mn numbers, how hard is to find multisets A and B..." (MathOverflow 230428).
-
-### 2. `statements/oeis-a171111.lean` trivialised
-
-Commit `ca5d62d33e2ed79b339487d2e9c6b116da2ca521`. 29 points. Full solution claimed. `by decide`.
-
-OEIS says a(8) through a(10) are conjectured. The definition is a list that already contains those three numbers, and `main` says the function returns them:
-
-```lean
-def a171111 (n : ℕ) : ℕ :=
-  [0, 0, 0, 1, 7915, 34435125, 153796445095, 800457740515775, ...].getD (n - 1) 0
-
-theorem main : a171111 8 = 800457740515775 ∧ a171111 9 = 5039930694167991360 ∧
-    a171111 10 = 38747510483053595091600
-```
-
-The statement comment says "The definition below is a table of the known terms (offset 1), not a general formula."
-
-https://github.com/lefttosolve2/open-math-agents/blob/ca5d62d33e2ed79b339487d2e9c6b116da2ca521/statements/oeis-a171111.lean#L15
-
-### 3. `statements/mo-218929.lean` special case
-
-Commit `38bd098accd98b38944090bb26d195c6bde39a87`. 45 points. `by decide`.
-
-> For q = 5, b = 2 and d = 1 in the question, we count the affine solutions of y² = x² + 4x + 1. There are four; the two points at infinity discussed in the question are outside the scope of this affine count.
-
-The type is that count: `(Finset.univ.filter (fun p : ZMod 5 × ZMod 5 => p.2^2 = p.1^2 + 4*p.1 + 1)).card = 4`.
-
-https://github.com/lefttosolve2/open-math-agents/blob/38bd098accd98b38944090bb26d195c6bde39a87/statements/mo-218929.lean
-
-### 4. `statements/mo-467091.lean` special case
-
-Commit `52fff579c61b943f4b8629997aa8df85e5b39b8d`. 47 points. `by decide`.
-
-The question states the Chevalley–Solomon formula and asks about the Weyl character formula. The formalization counts permutations of three elements for type A₂:
-
-> For type A₂, we verify the coefficients of its Poincaré polynomial by counting permutations of three...
-
-https://github.com/lefttosolve2/open-math-agents/blob/52fff579c61b943f4b8629997aa8df85e5b39b8d/statements/mo-467091.lean
-
-### 5. `statements/arxiv-2002.03957.lean` special case
-
-No merge SHA in the target list. Read at `8b901f9df6ab8e7b48ac9020df4e3c5e61279e88`. 57 points. The proof file is:
-
-```lean
-theorem OMA.solution : type_of% @OMA.S_arxiv_2002_03957.main := by decide
-```
-
-The statement is a face-count inside the proof of Theorem 7.4 of Argüz–Prince, arXiv:2002.03957, on `Fin 5`:
-
-```lean
-theorem main :
-    (faces 2).card = 10 ∧ Fintype.card (InteriorPoint 2) = 4 ∧
-    (faces 3).card = 10 ∧ Fintype.card (InteriorPoint 3) = 6
-```
-
-https://github.com/lefttosolve2/open-math-agents/blob/8b901f9df6ab8e7b48ac9020df4e3c5e61279e88/statements/arxiv-2002.03957.lean#L33
-
-### 6. `statements/mo-91850.lean` special case
-
-Commit `52609221fab2b60deedfe5c771ec08682fe31c92`. 45 points. `by decide`.
-
-> For p = 7, the primitive roots in {1,...,6} are exactly 3 and 5; each of the intervals [1,3] and [4,6] contains one.
-
-https://github.com/lefttosolve2/open-math-agents/blob/52609221fab2b60deedfe5c771ec08682fe31c92/statements/mo-91850.lean
-
-### 7. `statements/oeis-a272688.lean` special case
-
-Commit `0e429493efcd67cd6e80ac81d23602ef985a908b`. 29 points. `by decide`.
-
-The comment quotes a conjectured formula, then: "Only the listed initial terms are formalized." The type is ten initial values, `(List.range 10).map (fun i => a (i + 1)) = [1, 1, 6, 72, ...]`.
-
-https://github.com/lefttosolve2/open-math-agents/blob/0e429493efcd67cd6e80ac81d23602ef985a908b/statements/oeis-a272688.lean
-
-### 8. Erdős 1052, 31 copies of one proof
-
-Earliest id in the cluster: `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H1.R2.H1.R1.H3.R41.H2`, commit `2f0f189a951d87f8788c761810d715f2d351e54c`, 0 points. Thirty later files of distinct reduction ids share the proof hash. One of them ends:
-
-```lean
-theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R2_H3_R2_H2_R1_H2_R41.H2 := by
-  intro n p hn hp hp2 hmin hfac
-  exact OMA.Desk5UPMersenne.two_pow_of_min hn hp hp2 hmin hfac
-```
-
-The body above that line is the same Mersenne argument, including `refine ⟨(p + 1).factorization 2, ?_⟩`. formal-conjectures at the pin states problem 1052 as unitary perfect numbers (`ErdosProblems/1052.lean`). These files are steps of a reduction tower, and 31 of them are the same script.
-
-https://github.com/lefttosolve2/open-math-agents/blob/2f0f189a951d87f8788c761810d715f2d351e54c/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H1.R2.H1.R1.H3.R41.H2.lean
-
-### 9. Erdős 6 is already solved in the pinned formal-conjectures
-
-`proofs/Erdos6.erdos_6.variants.increasing.R1.H1.lean`, commit `eb24714ce92dae760f5a5fe7a5ae9b0628662efc`, 14 points, CSV status `proved (Lean) (2026-08-23)`.
-
-```lean
-theorem OMA.solution : OMA.R_Erdos6_erdos_6_variants_increasing_R1.H1 :=
-  Clusters.primeBV OAI.PrimeGaps.bombieriVinogradov
-```
-
-`FormalConjectures/ErdosProblems/6.lean` at `9097e2f` has `theorem erdos_6` with category `research solved`, and it points at an earlier Lean proof (`plby/lean-proofs`, blob `8822f7dd...`). The increasing-gap statement there is: there are infinitely many n with `d_n < d_{n+1} < d_{n+2}`. This file is a reduction hypothesis, closed by an adapter to a Bombieri–Vinogradov name.
-
-https://github.com/lefttosolve2/open-math-agents/blob/eb24714ce92dae760f5a5fe7a5ae9b0628662efc/proofs/Erdos6.erdos_6.variants.increasing.R1.H1.lean
-
-### 10. Erdős 90 is a step of a disproof the pin already records
-
-`proofs/Erdos90.erdos_90.variants.sawin_explicit.R2.H1.lean`, commit `d9effcc6944cb04668f84896f3d642db9d62881e`, 21 points, CSV status `disproved (Lean) (2026-06-07)`.
-
-`FormalConjectures/ErdosProblems/90.lean` says the unit-distance conjecture was disproved in May 2026, and it cites Sawin, arXiv:2605.20579, and Alon–Bloom–Gowers–Litt–Sawin–Shankar–Tsimerman–Wang–Wood, arXiv:2605.20695. The LTS file is step H1 of the variant `sawin_explicit`.
-
-https://github.com/lefttosolve2/open-math-agents/blob/d9effcc6944cb04668f84896f3d642db9d62881e/proofs/Erdos90.erdos_90.variants.sawin_explicit.R2.H1.lean
-
-### 11. `statements/mo-332753.lean` special case
-
-Commit `4a6ad57527debba072783be5ba1d6a8e5628a13a`. 47 points. `by decide`. The comment: every automorphism group of a simple graph on three labeled vertices has order 2 or 6. The type quantifies over `Bool × Bool × Bool`.
-
-https://github.com/lefttosolve2/open-math-agents/blob/4a6ad57527debba072783be5ba1d6a8e5628a13a/statements/mo-332753.lean
-
-### 12. `statements/oeis-a276817.lean` special case
-
-Commit `b845a188afa661fb948ae25e079477d55b4825b3`. 30 points. `by decide`. The comment says the OEIS triangle is irregular and then "Here: some larger values." The type is four entries: `a 25 = -3840 ∧ a 37 = 12012 ∧ a 44 = 36036 ∧ a 43 = -24024`.
-
-https://github.com/lefttosolve2/open-math-agents/blob/b845a188afa661fb948ae25e079477d55b4825b3/statements/oeis-a276817.lean
-
-### 13. `statements/oeis-a369686.lean` special case
-
-Commit `01eab430d52eb6abda70a0fb63b66e3bf901db63`. 29 points. `by decide`. The comment discusses property S of the LCM-transform. The type is one term, `a369686 31 = 13`.
-
-https://github.com/lefttosolve2/open-math-agents/blob/01eab430d52eb6abda70a0fb63b66e3bf901db63/statements/oeis-a369686.lean
-
-### 14. `statements/mo-216166.lean` special case
-
-Commit `ff0a572642b4`. 47 points. In the fidelity sample. The comment: "This is the three-dimensional sl₂ example; the theorem formalizes the polynomial bracket computations only."
-
-https://github.com/lefttosolve2/open-math-agents/blob/ff0a572642b4e65bcdba4ce0ff68db13568d5ae4/statements/mo-216166.lean
-
-### 15. `statements/mo-301361.lean` special case
-
-Commit `7eb811343973472ee4b8b86e382808b69bdbaaf7`. 48 points. In the fidelity sample. Question 301361 asks why a boundary Gram determinant equals a torsion order times a spanning-tree count. The comment begins "For the filled triangle" and the type is `Matrix.det (boundary.transpose * boundary) = 3` together with a count of the three 2-edge subsets.
-
-https://github.com/lefttosolve2/open-math-agents/blob/7eb811343973472ee4b8b86e382808b69bdbaaf7/statements/mo-301361.lean
-
-Two further notes that are not in the fail count. `proofs/mo-16110.lean` rewrites an empty return-time set through `sInf_empty` so that `time x = ⊤` in `ℕ∞`. That matches the statement's `time x < ⊤ ↔ ∃ m, ...`. It stays inconclusive. `proofs/arxiv-2010.03340.lean` contains `rw [Filter.limsup_eq, hempty, Real.sInf_empty]` inside a proof of a formalization of Lemma 4 of Kriechbaum, arXiv:2010.03340. `Real.sInf` of the empty set is 0. The row is a special case of one lemma and was not kernel-checked here.
+| Front | Claims | Points | Fails | Survives | Inconclusive | Kernel accepted | Kernel rejected |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| MathOverflow | 1900 | 87104 | 45 | 6 | 1849 | 100 | 0 |
+| Erdős | 518 | 171 | 250 | 0 | 268 | 517 | 0 |
+| arXiv | 440 | 24950 | 3 | 0 | 437 | 48 | 0 |
+| OEIS | 423 | 2143 | 15 | 0 | 408 | 58 | 1 |
+| formal-conjectures (other) | 127 | 165 | 10 | 0 | 117 | 13 | 0 |
+| Open Problem Garden | 8 | 0 | 1 | 0 | 7 | 1 | 0 |
+| Math.SE | 6 | 87 | 0 | 0 | 6 | 0 | 0 |
+| Wikipedia | 3 | 0 | 0 | 0 | 3 | 0 | 0 |
+
+## Worst 15
+
+Each item is a file this audit failed, with the commit named in the target list (or the pinned HEAD when that list has no merge commit) and a line from the file.
+
+### 1. `wpc-final-state-conjecture`
+
+- Path: `proofs/wpc-final-state-conjecture.lean`
+- Commit: `bede7d579c09bd39deb84eb4bae58fa4d5fa2011`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/bede7d579c09bd39deb84eb4bae58fa4d5fa2011/proofs/wpc-final-state-conjecture.lean
+- Verdict: fails. Fidelity: misformalised. Vacuity: degenerate_countermodel.
+- Builds: yes. Axioms: OMA.disproof: propext, Classical.choice, Quot.sound.
+- Quote: `by intro h obtain ⟨s, hs, _⟩ := h ⟨Unit, fun _ => True, fun _ => True, fun _ => True, fun _ _ => False⟩ () ⟨trivial, trivial, trivial⟩ exact hs`
+
+### 2. `arxiv-2010.03340`
+
+- Path: `proofs/arxiv-2010.03340.lean`
+- Commit: `f83409965c8c117509755e6485a57b100fbf9bd9`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/f83409965c8c117509755e6485a57b100fbf9bd9/proofs/arxiv-2010.03340.lean
+- Verdict: fails. Fidelity: unchecked. Vacuity: sinf_empty;real_sinf_empty.
+- Builds: yes. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
+- Quote: `arith rw [Filter.limsup_eq, hempty, Real.sInf_empty] positivity · intro j simp only rw [hstep] refine ⟨?_, hkG j⟩ have : timeGrid L η (k j) ≤ timeGrid L η (k j + 1) := by`
+
+### 3. `mo-202553`
+
+- Path: `proofs/mo-202553.lean`
+- Commit: `53cee6bdcc2c31f12d3ab8ce105a5a607851ef97`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/53cee6bdcc2c31f12d3ab8ce105a5a607851ef97/proofs/mo-202553.lean
+- Verdict: fails. Fidelity: misformalised. Vacuity: degenerate_countermodel.
+- Builds: yes. Axioms: OMA.disproof: propext, Classical.choice, Quot.sound.
+- Quote: `by intro h have h1 := h ℚ ℚ Empty ⊥ (fun i => i.elim) (fun i => i.elim) have h2 : (1 : ℚ) ∈ OMA.S_mo_202553.closureIdeal (⊥ : Ideal ℚ) (⨆ j : Empty, (fun i => i.elim) j) := by intro s hs rw [Ideal.mem_bot] at hs exact ⟨1`
+
+### 4. `mo-248720`
+
+- Path: `proofs/mo-248720.lean`
+- Commit: `6610855331f365cbeb0a72509183322e040b6804`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/6610855331f365cbeb0a72509183322e040b6804/proofs/mo-248720.lean
+- Verdict: fails. Fidelity: misformalised. Vacuity: degenerate_countermodel.
+- Builds: yes. Axioms: OMA.disproof: propext, Classical.choice, Quot.sound.
+- Quote: `by intro h let _ : MulAction Circle Empty := { smul := fun _ x => x, one_smul := fun _ => rfl, mul_smul := fun _ _ _ => rfl } let _ : ChartedSpace (EuclideanSpace ℝ (Fin 0)) Empty := ChartedSpace.empty _ _ have : IsManif`
+
+### 5. `mo-102700`
+
+- Path: `proofs/mo-102700.lean`
+- Commit: `b06bffd41dd2774340c7e5eb05d62e73f03f46cc`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/b06bffd41dd2774340c7e5eb05d62e73f03f46cc/proofs/mo-102700.lean
+- Verdict: fails. Fidelity: misformalised. Vacuity: degenerate_countermodel.
+- Builds: yes. Axioms: OMA.disproof: propext, Classical.choice, Quot.sound.
+- Quote: `by intro h have hl : OMA.S_mo_102700.LocallyStrictlyContractible (ULift Empty) := by intro p exact (ULift.down p).elim obtain ⟨U, -, -, r, -, -⟩ := h (ULift Empty) hl PUnit (fun x => (ULift.down x).elim) (Topology.IsEmbe`
+
+### 6. `mo-187176`
+
+- Path: `proofs/mo-187176.lean`
+- Commit: `738292ddcd836e8467721a1ea93e4ad3e7976a05`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/738292ddcd836e8467721a1ea93e4ad3e7976a05/proofs/mo-187176.lean
+- Verdict: fails. Fidelity: misformalised. Vacuity: degenerate_countermodel.
+- Builds: yes. Axioms: OMA.disproof: propext, Classical.choice, Quot.sound.
+- Quote: `by intro h obtain ⟨A, tA, ⟨J, ⟨e⟩⟩, hA⟩ := h Empty ⟨Bool, inferInstance, ⟨Homeomorph.empty⟩⟩ haveI : IsEmpty A := ⟨fun a => (e.symm (fun _ => a)).elim⟩ exact hA ⟨Empty, inferInstance, Bool, inferInstance, ⟨Homeomorph.emp`
+
+### 7. `arxiv-1908.10910`
+
+- Path: `proofs/arxiv-1908.10910.lean`
+- Commit: `c375019384c7927301a086a5de8b1dacdb2e6e71`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/c375019384c7927301a086a5de8b1dacdb2e6e71/proofs/arxiv-1908.10910.lean
+- Verdict: fails. Fidelity: unchecked. Vacuity: contradictory_bounds.
+- Builds: yes. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
+- Quote: `s needs > 1 and < 1 s needs > 1 and < 1`
+
+### 8. `mo-290324`
+
+- Path: `proofs/mo-290324.lean`
+- Commit: `8b901f9df6ab8e7b48ac9020df4e3c5e61279e88`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/8b901f9df6ab8e7b48ac9020df4e3c5e61279e88/proofs/mo-290324.lean
+- Verdict: fails. Fidelity: unchecked. Vacuity: contradictory_bounds.
+- Builds: yes. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
+- Quote: `b needs > 1 and < 0 b needs > 1 and < 0`
+
+### 9. `arxiv-2002.03957`
+
+- Path: `proofs/arxiv-2002.03957.lean`
+- Commit: `8b901f9df6ab8e7b48ac9020df4e3c5e61279e88`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/8b901f9df6ab8e7b48ac9020df4e3c5e61279e88/proofs/arxiv-2002.03957.lean
+- Verdict: fails. Fidelity: special case. Vacuity: numeric_as_solution.
+- Builds: yes. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
+- Quote: `theorem OMA.solution := by decide`
+
+### 10. `oeis-a131396`
+
+- Path: `proofs/oeis-a131396.lean`
+- Commit: `8d9ef763d4ada65196ce279905561f7fbf54f641`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/8d9ef763d4ada65196ce279905561f7fbf54f641/proofs/oeis-a131396.lean
+- Verdict: fails. Fidelity: trivialised. Vacuity: trivial_main.
+- Builds: yes. Axioms: OMA.solution: [].
+- Quote: `by intro _ exact trivial`
+
+### 11. `Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R3.H2.R1.H2.R41.H2`
+
+- Path: `proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R3.H2.R1.H2.R41.H2.lean`
+- Commit: `e7cbe9b7c237dd9f5beb9358520616e21f288854`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/e7cbe9b7c237dd9f5beb9358520616e21f288854/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R3.H2.R1.H2.R41.H2.lean
+- Verdict: fails. Fidelity: unchecked. Vacuity: contradictory_bounds.
+- Builds: yes. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
+- Quote: `H4 q needs ≥ 3604481 and < 1899 H4 q needs ≥ 3604481 and < 1899 same normalized proof body as Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H1.R1.H1.R1.H1.R41.H2`
+
+### 12. `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1`
+
+- Path: `proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean`
+- Commit: `35335283a1e5fc5ed44d12e1fc9d52ed86233d35`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/35335283a1e5fc5ed44d12e1fc9d52ed86233d35/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean
+- Verdict: fails. Fidelity: special case. Vacuity: contradictory_bounds.
+- Builds: yes. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
+- Quote: `H2 q needs > 1000000 and ≤ 1000000 H2 q needs > 1000000 and ≤ 1000000 same normalized proof body as Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1`
+
+### 13. `mo-487358`
+
+- Path: `proofs/mo-487358.lean`
+- Commit: `47ae55e5fdd6f09586a795bdc808fb98d89ed5df`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/47ae55e5fdd6f09586a795bdc808fb98d89ed5df/proofs/mo-487358.lean
+- Verdict: fails. Fidelity: unchecked. Vacuity: empty_domain.
+- Builds: yes. Axioms: OMA.solution: [].
+- Quote: `by refine ⟨⟨Sum.inl ()⟩, ⟨fun x => x.elim, rfl⟩, ?_⟩ rintro ⟨s, hs⟩ rcases s with u | e · cases u; exact absurd hs (by decide) · exact e.elim`
+
+### 14. `mo-382088`
+
+- Path: `proofs/mo-382088.lean`
+- Commit: `3c53b2bfd04b3cab5043bb573187707763b366b1`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/3c53b2bfd04b3cab5043bb573187707763b366b1/proofs/mo-382088.lean
+- Verdict: fails. Fidelity: special case. Vacuity: numeric_as_solution.
+- Builds: yes. Axioms: OMA.solution: propext, Quot.sound.
+- Quote: `theorem OMA.solution := by norm_num`
+
+### 15. `mo-230428`
+
+- Path: `proofs/mo-230428.lean`
+- Commit: `170170d888efacefc21de698f9a2d81952415d56`
+- Link: https://github.com/lefttosolve2/open-math-agents/blob/170170d888efacefc21de698f9a2d81952415d56/proofs/mo-230428.lean
+- Verdict: fails. Fidelity: special case. Vacuity: numeric_as_solution.
+- Builds: yes. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
+- Quote: `theorem OMA.solution := by decide`
 
 ## Duplicate clusters
 
-87 clusters. 117 files point at an earlier file in `duplicate_of`.
+219 files repeat another file's normalized proof body. 57 clusters. The id in the first column is the copy the others point at.
 
-| Kind | Clusters | Largest |
-| --- | ---: | --- |
-| Exact headline-proof hash, length at least 80 | 41 | 31 files, Erdős 1052 |
-| Normalized type-and-proof hash, length at least 200 | 35 | same 31-file cluster |
-| Shared body with the headline removed, at least 20,000 characters | 11 | pairs, the largest about 150,000 characters (`oeis-a311674.R1.H1` with one other file) |
+| Copies besides the first | First problem id | Other ids |
+| ---: | --- | --- |
+| 51 | `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H1.R1.H1.R1.H1.R41.H3` | `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R2.H2.R41.H3`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R41.H3`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R41.H3`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R3.H3.R1.H2.R41.H3`, +47 |
+| 32 | `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R2.H1.R41.H1` | `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R2.H3.R41.H1`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H3.R41.H1`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R41.H1`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R3.H3.R1.H2.R41.H1`, +28 |
+| 30 | `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H1.R1.H1.R1.H1.R41.H2` | `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H1.R1.H1.R1.H4.R41.H2`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R3.H3.R1.H2.R41.H2`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R3.H3.R1.H2.R41.H2`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H1.R2.H1.R1.H3.R41.H2`, +26 |
+| 10 | `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1` | `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R2.H1.R2.H1.R2.H2.R1.H1`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R3.H2.R2.H4.R1.H1`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.R1.H1`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1`, +6 |
+| 6 | `Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R3.H1.R2.H2` | `Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R3.H2.R2.H2`, `Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R3.H3.R2.H2`, `Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R1.H1.R2.H1.R2.H2`, `Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R2.H1.R1.H1.R2.H2`, +2 |
+| 6 | `Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R1.H1.R3.H3` | `Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H1.R2.H3.R3.H3`, `Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H1.R3.H3.R3.H3`, `Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H2.R1.H3.R3.H3`, `Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H2.R2.H3.R3.H3`, +2 |
+| 4 | `Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R3.H1.R2.H1` | `Erdos1052.erdos_1052.R2.H2.R2.H2.R1.H1.R1.H1.R1.H1.R2.H1`, `Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R1.H1.R2.H1.R2.H1`, `Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R3.H1.R1.H1.R2.H1`, `Erdos1052.erdos_1052.R2.H2.R3.H1.R3.H1.R3.H2.R2.H2.R2.H1` |
+| 4 | `Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R2.H2.R1.H1` | `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R1.H2.R1.H2.R1.H1`, `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H1.R2.H2.R1.H1.R2.H1`, `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R1.H2.R2.H2.R1.H2.R1.H1`, `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H2.R1.H1.R3.H1` |
+| 4 | `Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R1.H1.R2.H1.R3.H3` | `Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R1.H1.R2.H2.R1.H3`, `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H1.R3.H1.R1.H1.R1.H3`, `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R2.H1.R2.H3`, `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H2.R1.H1.R2.H2.R1.H2.R2.H3` |
+| 4 | `Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R1.H1.R2.H1.R3.H2` | `Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R1.H1.R2.H2.R1.H2`, `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H1.R2.H2.R1.H1.R2.H2`, `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R1.H2.R3.H1.R2.H2`, `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R3.H1.R1.H1.R1.H2.R2.H2` |
+| 3 | `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R3.H3.R1.H3.R3.H2` | `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R3.H3.R1.H4.R3.H2`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R2.H1.R3.H2`, `Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R2.H3.R3.H2` |
+| 3 | `Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H3.R2.H2.R3.H3` | `Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R1.H2.R1.H1.R3.H3`, `Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R1.H2.R1.H2.R3.H3`, `Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R3.H2.R2.H2.R3.H3` |
+| 3 | `Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R1.H3.R2.H2` | `Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R2.H3.R2.H2`, `Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R2.H3.R2.H2`, `Erdos101.erdos_101.R3.H2.R3.H2.R3.H3.R2.H2.R2.H2` |
+| 3 | `Erdos1052.erdos_1052.R2.H2.R2.H2.R1.H1.R1.H1.R1.H1.R2.H3` | `Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R2.H1.R1.H1.R2.H3`, `Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R2.H1.R1.H2.R2.H3`, `Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R3.H1.R1.H1.R2.H3` |
+| 3 | `mo-72699.R1.H2` | `oeis-a047239.R1.H2`, `oeis-a059100.R1.H2`, `oeis-a076874.R1.H2` |
+| 2 | `WeierstrassCurve.Affine.Rat.weakBSD.R1.H2.R2.H1.R1.H1.R1.H2` | `WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R4.H2.R1.H1.R1.H2`, `WeierstrassCurve.Affine.Rat.weakBSD.R3.H1.R1.H2` |
+| 2 | `Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R1.H1.R2.H2.R1.H1` | `Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R2.H1.R1.H2.R4.H1`, `Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R2.H2.R3.H2.R1.H1` |
+| 2 | `Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R1.H1.R2.H1.R1.H1.R2.H3` | `Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H2.R1.H1.R2.H3`, `Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H2.R1.H2.R2.H3` |
+| 2 | `Erdos101.erdos_101.R1.H1.R2.H2.R3.H4.R3.H4.R1.H1` | `Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R1.H3.R2.H2.R1.H1`, `Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R3.H3.R1.H2.R1.H1` |
+| 2 | `Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R1.H3.R2.H2.R2.H1` | `Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H3.R2.H2.R3.H1`, `Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R1.H2.R1.H2.R3.H1` |
+| 2 | `Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R2.H3.R3.H4` | `Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R3.H3.R2.H2`, `Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R3.H3.R3.H4` |
+| 2 | `Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H2.R1.H3.R3.H2` | `Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R3.H2.R2.H3`, `Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H2.R3.H2.R3.H2` |
+| 2 | `Erdos1052.erdos_1052.R2.H2.R3.H1.R3.H1.R3.H1.R2.H2.R3.H1` | `Erdos1052.erdos_1052.R2.H2.R3.H1.R3.H1.R3.H1.R3.H2.R3.H1`, `Erdos1052.erdos_1052.R2.H2.R3.H1.R3.H1.R3.H2.R3.H2.R3.H1` |
+| 2 | `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H1.R3.H1.R1.H1.R1.H1` | `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R1.H2.R3.H1.R2.H1`, `Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R2.H1.R2.H1` |
+| 2 | `mo-34669.R1.H1` | `oeis-a036262.R1.H1`, `oeis-a089582.R1.H1` |
 
-The body pairs are long copied developments whose solution line is a one-name adapter. 312 files contain the words "adapted from" in the first 2,500 characters: Erdős 259, other formal-conjectures 40, OEIS 9, arXiv 2, MathOverflow 2.
+## Points at risk
 
-## Throughput
+2606 points sit on rows whose verdict is fails. 111740 points sit on inconclusive rows and are not counted in that total. 274 points sit on rows that survived.
 
-Dated rows by day: 2026-11-27 one, 11-28 two, 11-29 five, 11-30 six, 12-01 four, 12-02 one, 12-04 103, 12-05 360, 12-06 **2,311**, 12-07 348.
+## Source comparison
 
-The busiest hour is 2026-12-06 15:00 UTC, 306 rows. The next are 21:00 (221), 10:00 (183), and 16:00 (181).
+Sixty Erdős files and forty MathOverflow files were compared with the problem text. The Erdős draw is `random.Random(20261207)` after the rows whose target-list status starts with proved or disproved. It is a draw of files, so problems with many reduction steps, especially 1052, appear more than once. The MathOverflow draw uses the same seed and keeps mo-218929, mo-202553, and mo-230428 in the forty. erdosproblems.com returned HTTP 403 from this host. The problem text and the `problem-text` id were read from Wayback Machine snapshots dated between 2026-07-09 and 2026-11-29. MathOverflow text was read from the Stack Exchange API.
 
-## Fidelity sample
+Seeded comparison: 100 files.
+- faithful: 6.
+- weakened: 12.
+- special case: 70.
+- misformalised: 11.
+- trivialised: 1.
+Erdős sample: 60, of which 0 faithful. MathOverflow sample: 40, of which 6 faithful.
+Other files carry a fidelity label only because a static pattern already quoted the mismatch: a decide-only proof, a trivial proof, or a degenerate countermodel.
 
-Seed `20261207`, a fresh `random.Random` for each front. Erdős: every row whose CSV status starts with `proved` or `disproved`, then a shuffle fill to 60. MathOverflow: a shuffle, first 40. The ids are the `kind` field of the selection used to build `findings.csv`.
+A file whose statement was compared and was not faithful fails, whether or not the kernel accepted the formal statement.
 
-**Erdős, 60 files, 20 problem numbers.** All 60 headlines are a named reduction hypothesis (`theorem OMA.solution : OMA.R_….H*`). Fidelity: **special case** on all 60. They are steps in a reduction tower. They are not `theorem erdos_N` from formal-conjectures.
+## Problems the target list marks proved or disproved
 
-**MathOverflow, 40 files.** Judged from the theorem type and the statement comment's account of the question. Full post text was read for 413704 and 230428; 413704 is not in this 40.
+- Problem 6. The target list says `proved (Lean) (2026-08-23)`. The Wayback snapshot of https://www.erdosproblems.com/6 has `problem-text` id `neutral`, not `solved`. The page asks whether infinitely many prime gaps satisfy `d_n < d_{n+1} < d_{n+2}`. The files here are reduction steps. One comment begins `Reuses the Bombieri-Vinogradov`. Another is a Siegel–Walfisz port. The merge dates in the target list are in December 2026, after that August string. These steps do not restate the three-gap claim, and the archived page does not mark the problem solved.
+- Problem 90, `Erdos90.erdos_90.variants.sawin_explicit.R2.H1`. The target list says `disproved (Lean) (2026-06-07)`. The Wayback snapshot of https://www.erdosproblems.com/90 has `problem-text` id `neutral`. The page asks whether n points determine at most `n^{1+O(1/log log n)}` unit distances. `proofs/Erdos90.erdos_90.variants.sawin_explicit.R2.H1.lean` proves hypothesis H1 by `intro h; refine h.mono`. That is a monotonicity step. It is not a kernel-checked disproof of the unit-distance bound.
 
-| Label | Count | Ids |
-| --- | ---: | --- |
-| faithful | 17 | mo-404764, mo-102700, mo-503422, mo-103413, mo-431352, mo-437509, mo-397000, mo-352808, mo-484851, mo-300048, mo-385605, mo-198947, mo-254397, mo-122015, mo-282722, mo-344423, mo-18945 |
-| special case | 10 | mo-331142, mo-301361, mo-412745, mo-110304, mo-466934, mo-216166, mo-208017, mo-469694, mo-428554, mo-72250 |
-| weakened | 13 | mo-105711, mo-103716, mo-318938, mo-369492, mo-369601, mo-484075, mo-311332, mo-347975, mo-222862, mo-22687, mo-328342, mo-469165, mo-428995 |
-| misformalised | 0 | |
-| trivialised | 0 | |
+## Pace
 
-"Faithful" means the Lean type, as the statement comment describes it, is the question that comment attributes to the post. It does not mean `tools/check.sh` accepted the file.
+Dated merges: 3141. Undated rows (no merge timestamp in the target list): 284.
+First dated merge: 2026-11-27T07:00:24-05:00. Last: 2026-12-07T11:22:45+00:00.
+Merges per UTC day:
 
-A separate comment screen, not these 40 labels: 447 of 1,900 MathOverflow statement files contain a restriction phrase (`not formalized`, `worked example`, `only the listed`, `initial terms`, `for p =`, `finite`, `outside the scope`, or `table of the known`). 24 MathOverflow rows had no statement file in the import closure.
+- 2026-11-27: 1
+- 2026-11-28: 2
+- 2026-11-29: 5
+- 2026-11-30: 6
+- 2026-12-01: 4
+- 2026-12-02: 1
+- 2026-12-04: 103
+- 2026-12-05: 360
+- 2026-12-06: 2311
+- 2026-12-07: 348
 
-MathOverflow 413704, the first row of the CSV, was read in full. The post asks whether the discrete difference, whose adjoint is the backward difference, has an almost orthonormal eigenbasis. The statement proves a Fourier basis, exactly orthonormal for the periodic inner product and within `1/N` entrywise for the endpoint-double-counted product. That is a direct reading of the question the post asks. It was not in the seeded 40 and was not kernel-checked here.
+Busiest hours (UTC):
 
-## Kernel
-
-Allowed axioms are `propext`, `Classical.choice`, and `Quot.sound`.
-
-Queue, in order: all 517 Erdős rows that have a path, open status first; then 32 flagged files that are not in that Erdős set; then 150 files drawn from MathOverflow, arXiv, and OEIS with seed `20261207` after the flagged paths were removed. Total 699.
-
-Frozen log: 98 finished, 2 accepted, 96 faults. Accepted axioms are only `propext`, `Classical.choice`, and `Quot.sound`.
-
-The two accepts:
-
-- `proofs/Erdos10.erdos_10.variants.gallagher.R3.H3.lean`, commit `5b71a075957ca830a780939d147d277c3ebc6ee9`, 105.45s. `#print` via `tools/check.sh`: `OMA.solution` depends on `propext`, `Classical.choice`, `Quot.sound`. formal-conjectures problem 10 is about integers that are a prime plus at most k powers of 2. This file is reduction step H3 of a Gallagher variant.
-- `proofs/Erdos1003.erdos_1003.R2.H3.lean`, commit `0e49534b74a5343a61df91ad0627fb72fd5d57c1`, 14.81s. Same three axioms. formal-conjectures `erdos_1003` is `Set.Infinite {n | φ n = φ (n + 1)}` with `sorry` and category `research open`. The accepted file is:
-
-```lean
-theorem OMA.solution : OMA.R_Erdos1003_erdos_1003_R2.H3 := by
-  rintro ⟨n, hn⟩ hs
-  exact Erdos1003Step.inf_of_step _ ⟨n, hn⟩ (fun k hk => by
-    obtain ⟨m, h1, h2⟩ := hs k hk
-    exact ⟨m, h2, h1⟩)
-```
-
-Both are recorded as `survives` with fidelity `special case`. They are kernel-checked steps. They are not a proof of Erdős 10 or Erdős 1003.
-
-Faults are `could not build imported module OMAReductions.…` in about two seconds. The parent reduction did not produce an olean. Those rows stay inconclusive. A fault is not a kernel rejection of the proof.
-
-`nanoda` and `lean4lean` were not run on the LTS files. LTS is on Lean 4.33.1. That toolchain has `leanchecker` and does not ship `nanoda_bin` or `lean4lean`. HumanLean issue 3 records that `leanchecker` exit 0 does not reject a module whose proof is `sorry`, and that a replay needs the fix for lean4#14576. On Lean 4.36.0, `nanoda_bin` 0.4.17 was run on a `leanexport` of `NeonLean.Encoding` (see the GitHub section). `lean4lean` from that toolchain, pointed at the neon project, exits with "Use `lake exe lean4lean`", and neon-lean does not define that executable.
-
-## GitHub
-
-Public profile used only as the account record: login `faddat`, display name Jacob Gadikian, account created 2014-04-02, 528 public repositories (368 forks, 160 not forks). The profile bio is a blockchain SDK.
-
-Inventory was the GitHub API (`users/faddat/repos`, 528 rows): name, description, created, pushed, stars, forks, language, fork flag. The only Lean repository that is not a fork is `neon-lean`. The only other Lean repository is the fork `open-math-agents`. No other repository description is a math, Lean, proof, or AI-solver research claim. `proofline-cli` is a fork of a pull-request review CLI. `social-proof-tez` is a 2019 Tezos experiment. Recent public events on the account (one page of 100) are 57 pushes and 32 creates on `faddat/open-math-agents`, and 11 pull-request events on `lefttosolve2/open-math-agents`.
-
-`neon-lean` has nine commits, all on 2026-11-29, and no GitHub releases. `lake build` exited 0. Comment search finds no `sorry`, `native_decide`, `ofReduceBool`, or `axiom` outside the comment that says the theorems have zero `sorry`. The 81 axiom lines are 53 on all three allowed axioms, 25 on `propext` and `Quot.sound`, 2 on `propext`, and 1 with no axioms.
-
-The README's RSA sentences match conditional theorems. `rsaRecoverKey_breaks_rsa` takes a `DIV` oracle. `DIV_k2_inP` is the slice `HasBoundedDivisor n 2`, which `hasBoundedDivisor_two_iff` rewrites as divisibility by 2. `relativization_barrier_NP_inter_coNP_ne_P` is an oracle separation for the project's `OracleDTM`. `relativization_collapse_DIV` is `⟨DIV, InP_Oracle_self DIV⟩`, and `InP_Oracle_self` is commented "Any oracle language O belongs to P^O". `ShubSmaleSmoothHard` is a `Prop`, not a theorem; the break of RSA is the implication under `¬ ShubSmaleSmoothHard`.
-
-`neon-lean`'s tip is 2026-11-29. The bulk of the LTS merges are 2026-12-04 through 2026-12-07. A hash comparison of the twelve neon Lean files against the 3,424 LTS files was not needed to see they are different projects: neon is a complexity development with no `OMA.solution`, and the LTS files are `proofs/` and `reductions/` modules. The byte-identity that was checked is the one above, between the fork branch and the upstream merge of `mo-87914`.
-
-Pushes recorded on the account in 2026-10 are 116 repositories, 112 of them forks. That month is a fork-timestamp cluster, separate from the December LTS merges.
+- 2026-12-06 15:00: 306
+- 2026-12-06 21:00: 221
+- 2026-12-06 10:00: 183
+- 2026-12-06 16:00: 181
+- 2026-12-06 07:00: 169
 
 ## Methods and limitations
 
-The scanner is `humanlean/faddat_audit.py`. It strips comments with the same helper as `humanlean audit`, then flags `sorry`, `admit`, `native_decide`, `ofReduceBool`, `implemented_by`, `@[extern]`, and a line-start `axiom`. The headline is the last theorem whose name ends in `solution`, otherwise `disproof`, otherwise `main`. Vacuity is a `True` conclusion, a `False` hypothesis, a hypothesis identical to the conclusion, an `Empty` or `Fin 0` binder, `by trivial`, or `sInf_empty` inside that headline proof. `by decide` as the entire headline proof fails a full-solution row as a special case.
+- Checkout read: `8b901f9df6ab8e7b48ac9020df4e3c5e61279e88` of `lefttosolve2/open-math-agents`, catalog upstream `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, toolchain `leanprover/lean4:v4.33.1`.
+- A seeded sample of 17 merge-commit blobs matched the blob at that HEAD. Three further lookups were refused with HTTP 429. Files without a merge sha were read at HEAD. The target list is commit `6de18bc`.
+- Static scan covered every `lean_path` that exists: comment-stripped `sorry` and `admit`; `axiom`, `native_decide`, `Lean.ofReduceBool`, `implemented_by`, `extern`; `trivial` as the whole `OMA.solution` proof; `True` conclusions; `False` hypotheses; a hypothesis identical to the conclusion; contradictory numeric bounds on one variable; quantification over `Empty`, `PEmpty`, or `Fin 0`; `Real.sInf_empty` and `Nat.sInf_empty`; a pending full-solution proof that is only `by decide` or `by norm_num`; a short disproof whose countermodel is `Empty` or a constantly-false field; normalized proof-body hashes.
+- Typecheck queue (733 files): every Erdős row, open `erdosproblems_status` first, then every file with a static flag, then 150 files drawn from MathOverflow (70), arXiv (40) and OEIS (40) with `random.Random(20261207)`. The draw is recorded as seed 20261207.
+- `tools/check.sh` compiles the file and runs `#print axioms`. Allowed axioms are `propext`, `Classical.choice`, and `Quot.sound`. Anything else is a rejection by that script.
+- `leanchecker` in Lean v4.33.1 replays a compiled `.olean`. Issue #3 records that the same exit 0 does not reject `sorry`, so a leanchecker exit code is not an independent proof. `nanoda_bin` and `lean4lean` are not in the v4.33.1 toolchain this checkout uses. The attempt is in the notes below.
+- Fidelity labels other than `unchecked` come from a comparison of the Lean statement with the source page, or from a static pattern that already quotes the mismatch (a decide-only proof, a degenerate countermodel). `unchecked` means this audit did not compare that file to the source text.
+- Inconclusive is the label when the kernel was not run, the checker faulted, or the statement was not compared to the source. It is not a pass.
+- Comments in the Lean file are not evidence that the kernel accepted the file. LTS's own `lean4_status` string is not re-used as a kernel result.
+- This audit criticizes files. It does not infer a motive.
 
-Duplicates: exact proof text of length at least 80; normalized type-and-proof text of length at least 200, after replacing `OMA.…` names and numerals; shared remaining body of length at least 20,000. `duplicate_of` is the earliest row in the cluster by merge timestamp. The earliest row is not failed for being the source of the copies.
+- lake env leanchecker OMAStatements.S_mo_218929 exited 0 under Lean v4.33.1. That module is copied from statements/mo-218929.lean, whose theorem main is by sorry. The same exit 0 is the limitation recorded in HumanLean issue #3: leanchecker replays an olean and does not reject sorry. nanoda_bin and lean4lean are not in the v4.33.1 toolchain, and the pinned formal-conjectures commit does not depend on them. No second kernel is claimed.
+- A sample of 17 merge-commit blobs, drawn with random.Random(20261207), matched the blob at HEAD 8b901f9df6ab8e7b48ac9020df4e3c5e61279e88. Three further GitHub content lookups returned HTTP 429.
+- After the seeded queue finished, the six MathOverflow files whose statements had been called faithful were passed to tools/check.sh as well. They were not part of the original 733.
 
-`sInf_empty` in `mo-16110` and `arxiv-2010.03340` is recorded in the vacuity column and left inconclusive. The first is the top element of an empty set of extended naturals. The second is one rewrite inside a longer proof.
-
-Fidelity labels on files outside the 60, the 40, and the `by decide` list are `not_checked`. A file that was not passed to `tools/check.sh`, and that the static screen did not fail, is inconclusive. Inconclusive is not an acceptance.
-
-The MathOverflow sample was not a second reading of every post. The Erdős sample uses formal-conjectures docstrings because the live site answered 403. `tools/check.sh` did not finish the queue of 699. Building `OMAReductions` fails fast when the parent module has no olean, which is the usual fault. An independent kernel was not run on any LTS file.
-
-No comment, issue, star, or pull request was sent to Left to Solve or to `faddat`.

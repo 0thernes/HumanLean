@@ -2,6 +2,10 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07 (faddat kernel)
+
+The check that was frozen at 98 files in `typecheck.jsonl` was run to the end of its queue. `tools/check.sh` on Lean v4.33.1 accepted 737 of 739 files, with axioms `propext`, `Classical.choice`, and `Quot.sound`. One run was killed (exit 137) and one faulted. The per-file table and writeup are `audits/lts/2026-12-07/faddat/findings.csv` and `report.md`. Six files survive every check that was applied (274 points). 324 fail (2,606 points). The rest are inconclusive. A seeded comparison of 60 Erdős files to Wayback snapshots of erdosproblems.com found none faithful. Of 40 MathOverflow files, 6 were faithful, and the kernel then accepted those six. `lake env leanchecker` exited 0 on `OMAStatements.S_mo_218929`, whose `theorem main` is `sorry` (issue #3). `nanoda` and `lean4lean` are not in the v4.33.1 toolchain.
+
 ## 2026-12-07 (faddat forensics)
 
 Public-record pass in `audits/lts/2026-12-07/faddat/forensics.md`. The 6 December spike is 2,311 merges, 306 of them in the 15:00 UTC hour, and 2,115 successive gaps that day are 0 seconds. 113,159 of the 114,620 points are pending claims. Duplicate copies are 131 points and `by decide` headlines are 435. Sampled pull requests were merged by `github-actions[bot]` with an empty review list. `erdosproblems.com` was not fetched again.

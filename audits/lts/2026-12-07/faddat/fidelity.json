@@ -1,0 +1,802 @@
+[
+  {
+    "problem_id": "Erdos6.erdos_6.variants.increasing.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: infinitely many n with d_n < d_{n+1} < d_{n+2}. File: import OMAReductions.R_Erdos6_erdos_6_variants_increasing_R1 import Mathlib -- adapted from proofs/Erdos5.erdos_5.variants.pintz.R2.H1.lean by @bgross0 /- Reuses the Bombieri-Vinog",
+    "source_url": "https://www.erdosproblems.com/6",
+    "page_status": "neutral",
+    "snapshot": "20261123125231"
+  },
+  {
+    "problem_id": "Erdos6.erdos_6.variants.increasing.R1.H1.R1.H2.R1.H1.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: infinitely many n with d_n < d_{n+1} < d_{n+2}. File: import OMAReductions.R_Erdos6_erdos_6_variants_increasing_R1_H1_R1_H2_R1_H1_R1 -- adapted from proofs/Erdos5.erdos_5.variants.pintz.R2.H1.R1.H2.R1.H1.R1.H1.lean by @mattdorman -- S",
+    "source_url": "https://www.erdosproblems.com/6",
+    "page_status": "neutral",
+    "snapshot": "20261123125231"
+  },
+  {
+    "problem_id": "Erdos6.erdos_6.variants.increasing.R1.H1.R1.H2.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: infinitely many n with d_n < d_{n+1} < d_{n+2}. File: Siegel\u2013Walfisz from the prime number theorem with a possible exceptional real character zero and Siegel's ineffective lower bound on its distance from one. The decay exponent is un",
+    "source_url": "https://www.erdosproblems.com/6",
+    "page_status": "neutral",
+    "snapshot": "20261123125231"
+  },
+  {
+    "problem_id": "Erdos90.erdos_90.variants.sawin_explicit.R2.H1",
+    "fidelity": "special case",
+    "quote": "theorem OMA.solution : OMA.R_Erdos90_erdos_90_variants_sawin_explicit_R2.H1 := by intro h; refine h.mono. The page asks whether n points determine at most n^{1+O(1/log log n)} unit distances.",
+    "source_url": "https://www.erdosproblems.com/90",
+    "page_status": "neutral",
+    "snapshot": "20261123203058"
+  },
+  {
+    "problem_id": "Erdos704.erdos_704.parts.ii.R1.H2.R2.H1",
+    "fidelity": "special case",
+    "quote": "Page: Let $G_n$ be the unit distance graph in $\\mathbb{R}^n$, with two vertices joined by an edge if and only if the distance between them is $1$. File: import OMAReductions.R_Erdos704_erdos_704_parts_ii_R1_H2_R2 import Mathlib theorem OMA.solution : OMA.R_Erdos704_erdos_704_parts_ii_R1_H2_R2.H1 := by intro n r classical obtain \u27e8m, hm\u27e9 : \u2203 m : \u2115, m =",
+    "source_url": "https://www.erdosproblems.com/704",
+    "page_status": "neutral",
+    "snapshot": "20261010032609"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R1.H2.R3.H1.R3.H3.R3.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H2_R3_H1_R3_H3_R3 -- adapted from proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H3.lean by @CrimsonSithria open OMA.R_Erdos1052_erdos_1052",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R3.H3.R1.H4.R2.H2",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R3_H2_R3_H3_R1_H4_R2 import Mathlib theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R3_H2_R3_H3_R1_H4_R2.H",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R41.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H3_R1_H1_R1_H2_R1_H2_R1_H2_R1_H1_R41 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H1.R41.H3.lean by @aa",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R1.H1.R2.H1.R1.H1.R2.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: Step `H3` of reduction `Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H2.R1.H3.R2`. For a unitary perfect `n`, write `n = 2^a * c * s`, where `c` collects the full powers of the odd primes with expo",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos396.erdos_396.R3.H2.R1.H2.R3.H3.R2.H3.R3.H3",
+    "fidelity": "special case",
+    "quote": "Page: Is it true that for every $k$ there exists $n$ such that\\[\\prod_{0\\leq i\\leq k}(n-i) \\mid \\binom{2n}{n}?\\] File: import OMAReductions.R_Erdos396_erdos_396_R3_H2_R1_H2_R3_H3_R2_H3_R3 import Mathlib theorem OMA.solution : OMA.R_Erdos396_erdos_396_R3_H2_R1_H2_R3_H3_R2_H3_R3.H3 := by intro k n p m hp hkn hkp hv by_c",
+    "source_url": "https://www.erdosproblems.com/396",
+    "page_status": "open",
+    "snapshot": "20260824200317"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R2.H2.R2.H3.R3.H3.R41.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R2_H2_R2_H3_R3_H3_R41 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H1.R41.H3.lean by @aarnavpbhat theorem OMAup_",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H3.R3.H2.R41.H1",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H3_R1_H4_R1_H2_R1_H3_R3_H2_R41 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H1.R41.H1.lean by @i-kacba",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H1.R2.H4.R3.H1.R2.H1.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H1_R2_H4_R3_H1_R2_H1_R1 import Mathlib -- Step Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H1.R2.H4.R",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R2.H1.R41.H1",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H3_R1_H3_R2_H1_R41 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H1.R41.H1.lean by @i-kacba",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R1.H1.R1.H1.R41.H1",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R2_H2_R1_H1_R1_H1_R41 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H1.R41.H1.lean by @i-kacba -- Copied fr",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos535.erdos_535.variants.first_open_case.R2.H1",
+    "fidelity": "special case",
+    "quote": "Page: Let $r\\geq 3$, and let $f_r(N)$ denote the size of the largest subset of $\\{1,\\ldots,N\\}$ such that no subset of size $r$ has the same pairw File: import OMAReductions.R_Erdos535_erdos_535_variants_first_open_case_R2 import Mathlib open Filter Real theorem OMA.solution : OMA.R_Erdos535_erdos_535_variants_first_open_case_R2.H1 := by rintro \u27e8C, hC",
+    "source_url": "https://www.erdosproblems.com/535",
+    "page_status": "open",
+    "snapshot": "20260824203827"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H1.R2.H1.R1.H3.R41.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H3_R1_H1_R2_H1_R1_H3_R41 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H1.R41.H3.lean by @aarnavpb",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R2.H2.R3.H2.R2.H1",
+    "fidelity": "special case",
+    "quote": "Page: Is it true that for every $k$ there exists $n$ such that\\[\\prod_{0\\leq i\\leq k}(n-i) \\mid \\binom{2n}{n}?\\] File: import OMAReductions.R_Erdos396_erdos_396_R2_H2_R2_H2_R2_H2_R2_H2_R3_H2_R2 import Mathlib theorem OMA.solution : OMA.R_Erdos396_erdos_396_R2_H2_R2_H2_R2_H2_R2_H2_R3_H2_R2.H1 := by intro p n hp h rcase",
+    "source_url": "https://www.erdosproblems.com/396",
+    "page_status": "open",
+    "snapshot": "20260824200317"
+  },
+  {
+    "problem_id": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H3.R2.H2.R3.H2",
+    "fidelity": "special case",
+    "quote": "Page: Given $n$ points in $\\mathbb{R}^2$, no five of which are on a line, the number of lines containing four points is $o(n^2)$. File: # Proof of Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R2.H3.R1.H2 Steiner pair-packing bound for four-point lines: each four-point line contributes 12 ordered distinct pairs to `V.offDiag`, and distin",
+    "source_url": "https://www.erdosproblems.com/101",
+    "page_status": "open",
+    "snapshot": "20260923123853"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R1.H1.R2.H1.R1.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R1_H2_R1_H1_R2_H1_R1 import Mathlib -- Attribution: the helper lemmas in this file (mem_udiv through prod_eq_two_mul) are taken from -- reductions/Erd",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos677.erdos_677.R2.H2.R1.H2.R1.H2",
+    "fidelity": "special case",
+    "quote": "Page: Let $M(n,k)=[n+1,\\ldots,n+k]$ be the least common multiple of $\\{n+1,\\ldots,n+k\\}$. Is it true that for all $m\\geq n+k$\\[M(n,k) \\neq M(m,k)? File: import OMAReductions.R_Erdos677_erdos_677_R2_H2_R1_H2_R1 import Mathlib namespace E677R2H2R1H2R1H2 open Finset lemma L_dvd_prod (n k : \u2115) : (Ioc n (n+k)).lcm id \u2223 \u220f x \u2208 Ioc n (n+k), x := Finset.lcm_dv",
+    "source_url": "https://www.erdosproblems.com/677",
+    "page_status": "open",
+    "snapshot": "20260806081204"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H1.R1.H3.R2.H2",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R3_H1_R1_H3_R2 -- Reused from the merged proof file proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R2.H2.lean of this repository (Apache 2.",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos10.erdos_10.R1.H2.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: Is there some $k$ such that every large integer is the sum of a prime and at most $k$ powers of 2? File: import OMAReductions.R_Erdos10_erdos_10_R1_H2_R1 import Mathlib theorem OMA.solution : OMA.R_Erdos10_erdos_10_R1_H2_R1.H1 := by rintro \u27e8k, M, h\u27e9 refine \u27e8k, 2 * M + 1, fun n hn hodd => ?_\u27e9 obtain \u27e8m, r",
+    "source_url": "https://www.erdosproblems.com/10",
+    "page_status": "open",
+    "snapshot": "20260728092748"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R1.H1.R2.H1.R1.H1.R1.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R2_H2_R1_H1_R2_H1_R1_H1_R1 -- adapted from proofs/Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H2.R1.H1.R1.H3.lean by @parker-spec import Mat",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R2.H2.R1.H2.R41.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H3_R1_H1_R1_H2_R2_H2_R1_H2_R41 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H1.R41.H3.lean by @aarnavpb",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos5.erdos_5.variants.merikoski.R1.H1.R1.H2",
+    "fidelity": "special case",
+    "quote": "Page: Let $C\\geq 0$. Is there an infinite sequence of $n_i$ such that\\[\\lim_{i\\to \\infty}\\frac{p_{n_i+1}-p_{n_i}}{\\log n_i}=C?\\] File: -- adapted from proofs/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R2.H1.R1.H2.lean by @fullstackzach -- Port: identical statement ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_",
+    "source_url": "https://www.erdosproblems.com/5",
+    "page_status": "neutral",
+    "snapshot": "20261012165839"
+  },
+  {
+    "problem_id": "Erdos1191.erdos_1191.parts.i.R1.H2.R3.H2",
+    "fidelity": "special case",
+    "quote": "Page: Let $A\\subset\\mathbb{N}$ be an infinite Sidon set. Is it true that\\[\\liminf_{x\\to \\infty} \\frac{\\lvert A\\cap [1,x]\\rvert}{x^{1/2}}(\\log x)^{ File: # Erdos1191.erdos_1191.parts.i.R1.H2.R3.H2 The reduction file itself proves this hypothesis as `bridge`.",
+    "source_url": "https://www.erdosproblems.com/1191",
+    "page_status": "open",
+    "snapshot": "20260709212401"
+  },
+  {
+    "problem_id": "Erdos396.erdos_396.R2.H2.R2.H2.R3.H3.R3.H3.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: Is it true that for every $k$ there exists $n$ such that\\[\\prod_{0\\leq i\\leq k}(n-i) \\mid \\binom{2n}{n}?\\] File: import OMAReductions.R_Erdos396_erdos_396_R2_H2_R2_H2_R3_H3_R3_H3_R1 -- adapted from proofs/Erdos396.erdos_396.R1.H2.R3.H2.R3.H3.R2.H1.R3.H1.lean by @josusanmartin -- Step Erdos396.erdos_396.R1.H2.R3.",
+    "source_url": "https://www.erdosproblems.com/396",
+    "page_status": "open",
+    "snapshot": "20260824200317"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R2.H2",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R1_H3_R1_H1_R2_H2_R2 import Mathlib -- Attribution: the helper lemmas in this file (mem_udiv through prod_eq_two_mul) are taken from -- reductions/Erd",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos349.erdos_349.variants.floor_3_halves_even.R2.H1",
+    "fidelity": "trivialised",
+    "quote": "n = 2: the floor of 9/4 is 2, which is even. The page asks for which t, \u03b1 the sequence floor(t \u03b1^n) is complete.",
+    "source_url": "https://www.erdosproblems.com/349",
+    "page_status": "open",
+    "snapshot": "20260824195003"
+  },
+  {
+    "problem_id": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H3.R2.H2.R3.H1",
+    "fidelity": "special case",
+    "quote": "Page: Given $n$ points in $\\mathbb{R}^2$, no five of which are on a line, the number of lines containing four points is $o(n^2)$. File: Any two lines of the same fixed slope `m` are either disjoint or equal, since a line through distinct points `p, q` with `p 1 - m * p 0 = q 1 - m * q 0` is uniquely characterized by `z 1 - m * z 0 = p",
+    "source_url": "https://www.erdosproblems.com/101",
+    "page_status": "open",
+    "snapshot": "20260923123853"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R1.H1.R1.H2.R41.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R1_H1_R1_H1_R1_H2_R41 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H1.R41.H3.lean by @aarnavpbhat theorem",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos44.erdos_44.R1.H2.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: Let $N\\geq 1$ and $A\\subset \\{1,\\ldots,N\\}$ be a Sidon set. Is it true that, for any $\\epsilon>0$, there exist $M$ and $B\\subset \\{N+1,\\ldot File: # Erdos44.erdos_44.R1.H2.R1.H1: squared bounds give any real loss parameter Pick m with 1/m < \u03b4. From (m-1)^2 M \u2264 (m |S|)^2 get (m-1) \u221aM \u2264 m |S|, so (1 - \u03b4) \u221aM \u2264 (1 - 1/m) \u221aM \u2264 |S|.",
+    "source_url": "https://www.erdosproblems.com/44",
+    "page_status": "open",
+    "snapshot": "20260824212524"
+  },
+  {
+    "problem_id": "Erdos396.erdos_396.R2.H2.R1.H2.R1.H2.R2.H2.R2.H2.R3.H2",
+    "fidelity": "special case",
+    "quote": "Page: Is it true that for every $k$ there exists $n$ such that\\[\\prod_{0\\leq i\\leq k}(n-i) \\mid \\binom{2n}{n}?\\] File: import OMAReductions.R_Erdos396_erdos_396_R2_H2_R1_H2_R1_H2_R2_H2_R2_H2_R3 import Mathlib theorem aux (p : \u2115) (hp : 0 < p) : \u2200 j c : \u2115, (\u2200 r, 2 * ((c / p ^ r) % p) < p) \u2192 2 * (c % p ^ j) < p ^ j := by",
+    "source_url": "https://www.erdosproblems.com/396",
+    "page_status": "open",
+    "snapshot": "20260824200317"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R3.H3.R1.H4.R2.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R3_H2_R3_H3_R1_H4_R2 -- Reused from the merged proof file proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R3.H3.R1.H2.R2.H",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos933.erdos_933.R2.H2",
+    "fidelity": "special case",
+    "quote": "Page: If $n(n+1)=2^k3^lm$, where $(m,6)=1$, then is it true that\\[\\limsup_{n\\to \\infty} \\frac{2^k3^l}{n\\log n}=\\infty?\\] File: import OMAReductions.R_Erdos933_erdos_933_R2 -- Step Erdos933.erdos_933.R2.H2: hypothesis H2 of reduction Erdos933.erdos_933.R2 -- Credit: @sonyafarmer54-art -- H2 := (\u2200 C : \u211d, \u2203\u1da0 n : \u2115 in atTop, \u2203 a",
+    "source_url": "https://www.erdosproblems.com/933",
+    "page_status": "open",
+    "snapshot": "20260709214006"
+  },
+  {
+    "problem_id": "Erdos86.erdos_86.R2.H1.R1.H2",
+    "fidelity": "special case",
+    "quote": "Page: Let $Q_n$ be the $n$-dimensional hypercube graph (so that $Q_n$ has $2^n$ vertices and $n2^{n-1}$ edges). Is it true that every subgraph of File: # Erdos86.erdos_86.R2.H1.R1.H2 The reduction file itself proves this hypothesis as `density_bridge`.",
+    "source_url": "https://www.erdosproblems.com/86",
+    "page_status": "neutral",
+    "snapshot": "20261015090416"
+  },
+  {
+    "problem_id": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H1.R3.H1.R1.H1.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: Let $r_k(N)$ be the largest possible size of a subset of $\\{1,\\ldots,N\\}$ that does not contain any non-trivial $k$-term arithmetic progress File: import OMAReductions.R_Erdos142_erdos_142_variants_lower_R2_H1_R1_H2_R2_H1_R2_H1_R3_H1_R1_H1_R1 -- Reused from the merged proof file proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R1.H2.R1",
+    "source_url": "https://www.erdosproblems.com/142",
+    "page_status": "open",
+    "snapshot": "20260917050244"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H1.R3.H2.R3.H2",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R1_H2_R3_H1_R3_H2_R3 import Mathlib theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R2_H2_R1_H2_R3_H1_R3_H2_R3.H2 := by intro P e have hne : \u2200 p \u2208 P",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R2.H1.R2.H1.R2.H2.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H3_R1_H1_R1_H1_R2_H1_R2_H1_R2_H2_R1 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R1.H1.R2.H1.R1.H1.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R2_H2_R1_H1_R2_H1_R1_H1_R1 -- adapted from proofs/Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H2.R1.H1.R1.H1.lean by @CrimsonSithria namespa",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H3_R1_H1_R1_H1_R1_H1_R1_H1_R1 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H2.R",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R1.H1.R2.H1.R1.H1.R2.H1",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R2_H2_R1_H1_R2_H1_R1_H1_R2 import Mathlib open OMA.R_Erdos1052_erdos_1052_R2 open scoped BigOperators theorem OMA.solution : OMA.R_Erdos1052_erd",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R2.H3.R3.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H2_R1_H2_R2_H3_R3 -- Reused from the merged proof file proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R1.H1.R3.H3.lean of this repository (Apache 2.",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos396.erdos_396.R3.H2.R3.H2.R1.H2.R2.H2.R4.H2.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: Is it true that for every $k$ there exists $n$ such that\\[\\prod_{0\\leq i\\leq k}(n-i) \\mid \\binom{2n}{n}?\\] File: import OMAReductions.R_Erdos396_erdos_396_R3_H2_R3_H2_R1_H2_R2_H2_R4_H2_R1 -- Reused from the merged proof file proofs/Erdos396.erdos_396.R3.H2.R3.H2.R3.H3.R1.H2.R3.H2.R2.H1.lean of this repository (A",
+    "source_url": "https://www.erdosproblems.com/396",
+    "page_status": "open",
+    "snapshot": "20260824200317"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R3.H2.R2.H3",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R1_H2_R2_H1_R3_H2_R2 -- Reused from the merged proof file proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R2.H2.lean of this repository (Apache 2.0), ad",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos120.erdos_120.R1.H2.R1.H2",
+    "fidelity": "special case",
+    "quote": "Page: Let $A\\subseteq\\mathbb{R}$ be an infinite set. Must there be a set $E\\subset \\mathbb{R}$ of positive measure which does not contain any set File: # Step `Erdos120.erdos_120.R1.H2.R1.H2` Goodness is upward closed: this is the merged lemma `good_mono` of `reductions/Erdos120.erdos_120.R1.lean`.",
+    "source_url": "https://www.erdosproblems.com/120",
+    "page_status": "neutral",
+    "snapshot": "20261118163249"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H2.R2.H3.R1.H2.R41.H2",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H3_R1_H2_R2_H3_R1_H2_R41 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H1.R41.H2.lean by @i-kacba open O",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R3.H1.R1.H1.R2.H2",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R3_H1_R1_H1_R2 -- adapted from proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H1.R3.H2.lean by @parker-spec namespace OMA.SW",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R2.H2",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R3_H2_R3_H3_R1_H2_R2 -- Reused from the merged proof file proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R2.H2.lean of this repository (Apache 2.",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R3.H3.R3.H3",
+    "fidelity": "special case",
+    "quote": "Page: Given $n$ points in $\\mathbb{R}^2$, no five of which are on a line, the number of lines containing four points is $o(n^2)$. File: import OMAReductions.R_Erdos101_erdos_101_R3_H2_R3_H2_R2_H2_R3_H3_R3 import Mathlib theorem OMA.solution : OMA.R_Erdos101_erdos_101_R3_H2_R3_H2_R2_H2_R3_H3_R3.H3 := by intro F classical conv_lhs => rw",
+    "source_url": "https://www.erdosproblems.com/101",
+    "page_status": "open",
+    "snapshot": "20260923123853"
+  },
+  {
+    "problem_id": "Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R2.H3.R2.H2",
+    "fidelity": "special case",
+    "quote": "Page: Given $n$ points in $\\mathbb{R}^2$, no five of which are on a line, the number of lines containing four points is $o(n^2)$. File: import OMAReductions.R_Erdos101_erdos_101_R3_H2_R3_H2_R2_H2_R2_H3_R2 theorem OMA.solution : OMA.R_Erdos101_erdos_101_R3_H2_R3_H2_R2_H2_R2_H3_R2.H2 := by intro S X Y Z hX hY hZ exact \u27e8Finset.card_le_ca",
+    "source_url": "https://www.erdosproblems.com/101",
+    "page_status": "open",
+    "snapshot": "20260923123853"
+  },
+  {
+    "problem_id": "Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R1.H2.R1.H2.R3.H3",
+    "fidelity": "special case",
+    "quote": "Page: Given $n$ points in $\\mathbb{R}^2$, no five of which are on a line, the number of lines containing four points is $o(n^2)$. File: # Proof of Erdos101.erdos_101.R1.H1.R2.H2.R3.H4.R3.H4.R3.H3 Iterative low-degree peeling for four-point lines: deleting any vertex with degree `< c * |V|` and all incident lines preserves four-point s",
+    "source_url": "https://www.erdosproblems.com/101",
+    "page_status": "open",
+    "snapshot": "20260923123853"
+  },
+  {
+    "problem_id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R1.H1.R2.H2.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: A unitary divisor of $n$ is $d\\mid n$ such that $(d,n/d)=1$. A number $n\\geq 1$ is a unitary perfect number if it is the sum of its unitary File: import OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R2_H1_R2_H1_R1_H1_R2_H2_R1 import Mathlib -- adapted from proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R3.H3.R4.H1.lean by @weed1231 -- Step Erdos105",
+    "source_url": "https://www.erdosproblems.com/1052",
+    "page_status": "neutral",
+    "snapshot": "20261129071036"
+  },
+  {
+    "problem_id": "Erdos396.erdos_396.R2.H2.R3.H2.R1.H3.R1.H2.R1.H2.R3.H2",
+    "fidelity": "special case",
+    "quote": "Page: Is it true that for every $k$ there exists $n$ such that\\[\\prod_{0\\leq i\\leq k}(n-i) \\mid \\binom{2n}{n}?\\] File: import OMAReductions.R_Erdos396_erdos_396_R2_H2_R3_H2_R1_H3_R1_H2_R1_H2_R3 import Mathlib theorem OMA.solution : OMA.R_Erdos396_erdos_396_R2_H2_R3_H2_R1_H3_R1_H2_R1_H2_R3.H2 := by intro n p i h subst",
+    "source_url": "https://www.erdosproblems.com/396",
+    "page_status": "open",
+    "snapshot": "20260824200317"
+  },
+  {
+    "problem_id": "Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R2.H1.R1.H1.R2.H1",
+    "fidelity": "special case",
+    "quote": "Page: Is it true that for every $k$ there exists $n$ such that\\[\\prod_{0\\leq i\\leq k}(n-i) \\mid \\binom{2n}{n}?\\] File: import OMAReductions.R_Erdos396_erdos_396_R1_H2_R1_H2_R2_H2_R2_H1_R1_H1_R2 import Mathlib -- Reused from the merged proofs/Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R2.H1.R1.H2.R1.H1.lean (identical statem",
+    "source_url": "https://www.erdosproblems.com/396",
+    "page_status": "open",
+    "snapshot": "20260824200317"
+  },
+  {
+    "problem_id": "Erdos878.erdos_878.parts.vi.R1.H2.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: If $n=\\prod_{1\\leq i\\leq t} p_i^{k_i}$ is the factorisation of $n$ into distinct primes then let\\[f(n)=\\sum p_i^{\\ell_i},\\]where $\\ell_i$ is File: # Erdos878.erdos_878.parts.vi.R1.H2.R1.H1: iterated dyadic logs against iterated real logs Let a, b, c be the three iterated Nat.log 2 of k. For k \u2265 2^16, c \u2265 2, and with P = 2^c we have 2^(2^P) \u2264 k.",
+    "source_url": "https://www.erdosproblems.com/878",
+    "page_status": "open",
+    "snapshot": "20260709212202"
+  },
+  {
+    "problem_id": "Erdos979.erdos_979.R1.H2.R1.H1",
+    "fidelity": "special case",
+    "quote": "Page: Let $k\\geq 2$, and let $f_k(n)$ count the number of solutions to\\[n=p_1^k+\\cdots+p_k^k,\\]where the $p_i$ are prime numbers. Is it true that File: # Erdos979.erdos_979.R1.H2.R1.H1 Bridge: if for every `M` there are arbitrarily large `n` with at least `M` representations, then every tail supremum of `n \u21a6 (solutionSet n 3).encard` is `\u22a4`, so the l",
+    "source_url": "https://www.erdosproblems.com/979",
+    "page_status": "open",
+    "snapshot": "20260822212828"
+  },
+  {
+    "problem_id": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H2.R1.H1.R3.H1",
+    "fidelity": "special case",
+    "quote": "Page: Let $r_k(N)$ be the largest possible size of a subset of $\\{1,\\ldots,N\\}$ that does not contain any non-trivial $k$-term arithmetic progress File: import OMAReductions.R_Erdos142_erdos_142_variants_lower_R2_H1_R1_H2_R2_H1_R3_H1_R2_H2_R1_H1_R3 -- Reused from the merged proof file proofs/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R3",
+    "source_url": "https://www.erdosproblems.com/142",
+    "page_status": "open",
+    "snapshot": "20260917050244"
+  },
+  {
+    "problem_id": "Erdos1160.erdos_1160.variants.sum.R3.H1.R1.H3.R3.H2.R1.H2.R1.H3",
+    "fidelity": "special case",
+    "quote": "Page: Let $g(n)$ denote the number of groups of order $n$. If $n\\leq 2^m$ then $g(n)\\leq g(2^m)$. File: import OMAReductions.R_Erdos1160_erdos_1160_variants_sum_R3_H1_R1_H3_R3_H2_R1_H2_R1 import Mathlib.GroupTheory.GroupAction.Quotient import Mathlib.GroupTheory.GroupExtension.Basic import Mathlib.Algeb",
+    "source_url": "https://www.erdosproblems.com/1160",
+    "page_status": "neutral",
+    "snapshot": "20261129035658"
+  },
+  {
+    "problem_id": "mo-202553",
+    "fidelity": "misformalised",
+    "quote": "theorem OMA.disproof := by intro h have h1 := h \u211a \u211a Empty \u22a5 (fun i => i.elim)",
+    "source_url": "https://mathoverflow.net/questions/202553/are-schemes-which-agree-on-open-set-and-its-complement-equal-w-applications",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-218929",
+    "fidelity": "special case",
+    "quote": "For q = 5, b = 2 and d = 1 in the question, we count the affine solutions of y\u00b2 = x\u00b2 + 4x + 1. There are four; the two points at infinity discussed in the question are outside the scope of this affine count.",
+    "source_url": "https://mathoverflow.net/questions/218929/computations-of-some-character-sums-zeta-function",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-230428",
+    "fidelity": "special case",
+    "quote": "The post's example of a multiset that factors as a product of two multisets, proved by decide; the question asks how hard the general problem is.",
+    "source_url": "https://mathoverflow.net/questions/230428/factoring-a-multiset-into-a-product-of-two-multisets",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-462677",
+    "fidelity": "weakened",
+    "quote": "PositiveDefinite \u03c6 \u2194 \u2203 K, V : G \u2192 ..., the dilation form of the definition, where the post is still stating the definition.",
+    "source_url": "https://mathoverflow.net/questions/462677/what-are-alternative-or-equivalent-definitions-of-a-positive-definite-function-o",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-464445",
+    "fidelity": "weakened",
+    "quote": "The title in the file is the uniform subgraph of \u2124\u00b2; theorem main is IsEvenSub G \u2205 \u2227 symmetric difference, for a finite graph.",
+    "source_url": "https://mathoverflow.net/questions/464445/the-uniform-odd-and-even-subgraph-of-mathbbz2",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-485964",
+    "fidelity": "faithful",
+    "quote": "ridge X y lam = \u2211 S, weight X lam S \u2022 subsetOLS X y S, the weighted-average identity the question displays.",
+    "source_url": "https://mathoverflow.net/questions/485964/is-there-a-structural-way-to-show-that-ridge-regression-is-equal-to-a-weighted-a",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-322058",
+    "fidelity": "misformalised",
+    "quote": "The counterexample is typed as ContractibleSpace Prop, with Y a proposition rather than a space.",
+    "source_url": "https://mathoverflow.net/questions/322058/counter-example-to-lifting-contractibility-of-a-topological-space",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-402224",
+    "fidelity": "faithful",
+    "quote": "\u03c4 ^ 2 = 1 \u2192 ... Nonempty (fixedWeylGroup P \u03c4 \u2243* (foldedMatrix P b ...).Group), the folded Dynkin diagram the question sets up.",
+    "source_url": "https://mathoverflow.net/questions/402224/the-group-of-fixed-points-of-an-involution-of-a-weyl-group",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-322350",
+    "fidelity": "misformalised",
+    "quote": "projectiveBundleTransitive K \u03c6 \u2194 \u2200 v w : V, \u2203 k : K, \u03c6 k v = w, transitivity on all vectors, not homogeneity of the projectivization.",
+    "source_url": "https://mathoverflow.net/questions/322350/homogeneity-of-a-projective-vector-bundle",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-456823",
+    "fidelity": "weakened",
+    "quote": "\u00ac \u2203 J, webbModule k \u2245 directSumIntervals k J, one named module, not the general question on compact objects.",
+    "source_url": "https://mathoverflow.net/questions/456823/compact-objects-in-persistence-modules-and-interval-decomposition",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-27083",
+    "fidelity": "misformalised",
+    "quote": "theorem main : \u2200 G v, G.Connected \u2192 \u2203 w : G.Walk v v, \u2200 e \u2208 G.edgeSet, w.edges.count e = 2, against a question about a pearl truncated icosahedron.",
+    "source_url": "https://mathoverflow.net/questions/27083/threaded-truncated-icosahedon",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-424839",
+    "fidelity": "weakened",
+    "quote": "(\u2200 x, v (frobeniusEquiv K p x) = v x) \u2194 \u2200 x \u2260 0, v x = 1, one equivalence, not the existence question for invariant valuations.",
+    "source_url": "https://mathoverflow.net/questions/424839/existence-of-invariant-valuations",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-412889",
+    "fidelity": "special case",
+    "quote": "Not formalized: the partial derivative remark, and the actual question, which asks whether this viewpoint says anything new about the Navier-Stokes equations.",
+    "source_url": "https://mathoverflow.net/questions/412889/similarity-in-navier-stokes-equation-and-convolution-in-finite-abelian-groups",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-406790",
+    "fidelity": "special case",
+    "quote": "theorem greedy ... (B.filter (fun b => dist p b.1 \u2264 (b.2 : \u211d))).card \u2264 k, a packing bound, not the polynomial-growth question.",
+    "source_url": "https://mathoverflow.net/questions/406790/sufficient-conditions-for-the-besicovitch-covering-theorem-to-hold-on-groups-of",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-459343",
+    "fidelity": "weakened",
+    "quote": "The question restricts \u03b8 \u2208 (1/4, 1/3); theorem main drops \u03b8 and says \u2200 a b c, \u2203 N, k \u2264 (number of divisor solutions of a*x - b*y = c).",
+    "source_url": "https://mathoverflow.net/questions/459343/linear-equation-among-divisors-of-a-positive-integer",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-433348",
+    "fidelity": "misformalised",
+    "quote": "\u2203 \u03bc \u03bd, compound Poisson approximations tending to a law that is not compound Poisson, with no L\u00e9vy measure from the question.",
+    "source_url": "https://mathoverflow.net/questions/433348/is-the-limit-of-compound-poisson-random-variables-a-compound-poisson-r-v",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-404007",
+    "fidelity": "misformalised",
+    "quote": "The question is how Siu derives semi-continuity of plurigenera; theorem main is an abstract fact about surjective linear maps on a preconnected base.",
+    "source_url": "https://mathoverflow.net/questions/404007/how-can-siu-prove-the-lower-semi-continuity-of-plurigenera-by-extension-theorem",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-149874",
+    "fidelity": "weakened",
+    "quote": "The question asks for a necessary and/or sufficient condition to be an orbit space; the file's doc says only that every closed subspace of an orbit space is Baire.",
+    "source_url": "https://mathoverflow.net/questions/149874/definitive-noncommutative-space",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-406684",
+    "fidelity": "misformalised",
+    "quote": "The question asks whether Rademacher's theorem can be proved with the rising sun lemma. This file states Rademacher's theorem on \u211d and ends exact hf.ae_differentiableAt_real.",
+    "source_url": "https://mathoverflow.net/questions/406684/can-one-prove-rademacher-s-theorem-via-the-rising-sun-lemma",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-25052",
+    "fidelity": "weakened",
+    "quote": "The question asks about constructive aspects of Carath\u00e9odory's theorem; the file states convexHull \u211d s = \u22c3 t, convexHull \u211d t and cites convexHull_eq_union.",
+    "source_url": "https://mathoverflow.net/questions/25052/constructive-aspects-of-caratheodorys-theorem-in-convex-analysis",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-415193",
+    "fidelity": "faithful",
+    "quote": "G\u1d9c.IsTree \u2194 NoSpanningBiclique G \u2227 \u2200 H, G \u2264 H \u2192 NoSpanningBiclique H \u2192 G = H, a characterization of complements of trees.",
+    "source_url": "https://mathoverflow.net/questions/415193/what-classes-of-graphs-result-from-overlinet",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-86981",
+    "fidelity": "weakened",
+    "quote": "Victor Dods proposes the absolute top wedge of the paired vectors as the measure; the theorem proves determinant identities for that one proposal.",
+    "source_url": "https://mathoverflow.net/questions/86981/measuring-n-2-planes-in-mathbbr2n",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-225648",
+    "fidelity": "special case",
+    "quote": "refine \u27e8![![1, 0, 0], ![0, 1/2, 1/2]], ![1/2, 1/2, 0], ...\u27e9, a finite matrix, against a question about Polish spaces.",
+    "source_url": "https://mathoverflow.net/questions/225648/stochastic-equation",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-328622",
+    "fidelity": "weakened",
+    "quote": "wassersteinOne (normalizedLaw \u03bc) (gaussianReal 0 1) \u2264 (\u2211 i, wassersteinOne (\u03bc i) (gaussianReal 0 1)), a Wasserstein inequality in place of the Berry\u2013Esseen question.",
+    "source_url": "https://mathoverflow.net/questions/328622/quantitative-clt-bound",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-455380",
+    "fidelity": "special case",
+    "quote": "A negative answer, with source the real line and target the good orbifold \u2102/{\u00b11}.",
+    "source_url": "https://mathoverflow.net/questions/455380/smooth-map-from-manifold-to-good-orbifold",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-381772",
+    "fidelity": "misformalised",
+    "quote": "x^4 - 2*y^2 \u2208 Ideal.span ({p, q} : Set R), an ideal-membership check in place of the Gromov\u2013Witten count of four lines.",
+    "source_url": "https://mathoverflow.net/questions/381772/computing-gromov-witten-invariant-of-4-lines-in-mathbbcp3",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-413049",
+    "fidelity": "weakened",
+    "quote": "The question asks for a finer localization than Rouch\u00e9; theorem main concludes localization D f g \u2286 D under the classical strict inequality on the frontier.",
+    "source_url": "https://mathoverflow.net/questions/413049/it-is-possible-without-adding-further-hypotheses-to-refine-rouches-theorem-in",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-140147",
+    "fidelity": "misformalised",
+    "quote": "The post calls Gaussian factorization a well-known strategy and then says however; theorem main is the existence of a prime factorization of \u27e8a, b\u27e9.",
+    "source_url": "https://mathoverflow.net/questions/140147/difficulty-of-factoring-a-gaussian-integer-compared-to-factoring-its-norm",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-403540",
+    "fidelity": "misformalised",
+    "quote": "\u2200 (A : Type*) [CStarAlgebra A], unitary equivalence \u2194 Murray\u2013von Neumann equivalence, stated for every C*-algebra.",
+    "source_url": "https://mathoverflow.net/questions/403540/for-what-c-algebras-a-do-different-types-of-projection-equivalence-agree",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-279406",
+    "fidelity": "weakened",
+    "quote": "The post asks for the formula for x(nP); theorem main is \u2203 F G, W.\u03a6 n = F.map ... \u2227 W.\u03a8Sq n = G.map ..., existence rather than the coefficients.",
+    "source_url": "https://mathoverflow.net/questions/279406/formula-for-multiplication-by-n-on-an-elliptic-curve",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-377728",
+    "fidelity": "special case",
+    "quote": "The isolation assertion, already restricted to smooth isometrically parametrized minimal surfaces in Euclidean three-space.",
+    "source_url": "https://mathoverflow.net/questions/377728/umbilic-points-of-minimal-hypersurfaces-and-distributional-simons-inequality",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-300299",
+    "fidelity": "faithful",
+    "quote": "theorem main : \u2200 lam \u03b1, 0 < \u03b1 \u2192 \u03b1 \u2264 |lam.arg| \u2192 \u2200 t, 0 \u2264 t \u2192 \u00ac \u2203 z, Tendsto (\u222b s in a..0, integrand lam t s) atBot (\ud835\udcdd z).",
+    "source_url": "https://mathoverflow.net/questions/300299/complex-integral",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-462715",
+    "fidelity": "faithful",
+    "quote": "\u03b3 x y = b x + b y - b (x + y), the coboundary splitting the question asks for in cohomological terms.",
+    "source_url": "https://mathoverflow.net/questions/462715/splitting-of-mathbbz-p-to-e-to-mathbbz-pn-in-cohomological-terms",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-506109",
+    "fidelity": "misformalised",
+    "quote": "The question asks whether a heuristic differential equation has been studied; theorem main is -2 * u ^ 2 * deriv P (u ^ 2) = P u * P (u ^ 2).",
+    "source_url": "https://mathoverflow.net/questions/506109/i-derived-a-differential-equation-2n2-pn2-pn-pn2-based-on-a-heuri",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-324135",
+    "fidelity": "special case",
+    "quote": "A counterexample in standard symplectic real four-space. The planes are the images of (s,t) \u21a6 (s,t,0,0) and (s,t) \u21a6 (s,0,s,t).",
+    "source_url": "https://mathoverflow.net/questions/324135/pairs-of-j-holomorphic-curves",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-235777",
+    "fidelity": "faithful",
+    "quote": "\u2200 n m z, 0 < m \u2192 z ^ m = 1 \u2192 (Polynomial.bernoulli n).eval\u2082 (Rat.castHom \u2102) z = \u2211 r, ... the values at roots of unity the question asks for.",
+    "source_url": "https://mathoverflow.net/questions/235777/values-of-bernoulli-polynomials-at-roots-of-unity",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-172342",
+    "fidelity": "special case",
+    "quote": "iteratedDeriv 0 (fun z => (Complex.Gamma z)\u207b\u00b9) 0 / Nat.factorial 0 = 0 \u2227 iteratedDeriv 1 ... = 1, the first coefficients, not the series.",
+    "source_url": "https://mathoverflow.net/questions/172342/computing-reciprocal-gamma",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-463338",
+    "fidelity": "weakened",
+    "quote": "interior {x | \u2016x\u2016 \u2264 1 \u2227 x is a conic combination} = \u2205 \u2227 volume = 0 when n < d, an obstruction rather than a sampler.",
+    "source_url": "https://mathoverflow.net/questions/463338/sampling-uniformly-from-the-convex-cone",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-476199",
+    "fidelity": "special case",
+    "quote": "p % 24 = q % 24 \u2227 q % 24 = r % 24, a congruence, not the list of prime solutions.",
+    "source_url": "https://mathoverflow.net/questions/476199/solving-a-system-of-exponential-diophantine-equations",
+    "page_status": "",
+    "snapshot": ""
+  },
+  {
+    "problem_id": "mo-429722",
+    "fidelity": "special case",
+    "quote": "dualComp (dualComp f g) h = dualComp f (dualComp g h), associativity of one operation in a proposed definition.",
+    "source_url": "https://mathoverflow.net/questions/429722/an-alternative-approach-to-differential-ringoids",
+    "page_status": "",
+    "snapshot": ""
+  }
+]

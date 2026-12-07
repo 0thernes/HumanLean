@@ -222,6 +222,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--repo", required=True)
     p.add_argument("--history", default=None)
     p.add_argument("--out", required=True)
+    p = sub.add_parser("audit-faddat")
+    p.add_argument("action", choices=["scan", "typecheck", "report"])
+    p.add_argument("--repo", required=True)
+    p.add_argument("--targets", required=True)
+    p.add_argument("--out", required=True)
+    p.add_argument("--workers", type=int, default=2)
     p = sub.add_parser("typecheck-lts")
     p.add_argument("--map", required=True)
     p.add_argument("--repo", required=True)
@@ -306,6 +312,55 @@ def main(argv: list[str] | None = None) -> int:
         from .claimmap import write_map
         stats = write_map(Path(args.repo), Path(args.out), Path(args.history) if args.history else None)
         print(json.dumps(stats, indent=2)[:2000])
+        return 0
+    if args.cmd == "audit-faddat":
+        from .faddat_audit import (
+            HEAD_PIN,
+            build_queue,
+            load_results,
+            load_targets,
+            run_checks,
+            scan_corpus,
+            throughput,
+            write_findings,
+            write_report,
+        )
+
+        out = Path(args.out)
+        out.mkdir(parents=True, exist_ok=True)
+        rows = load_targets(Path(args.targets))
+        if args.action == "scan":
+            scanned = scan_corpus(Path(args.repo), rows)
+            queue = build_queue(rows, scanned)
+            (out / "static.json").write_text(json.dumps(scanned, indent=2) + "\n")
+            (out / "queue.json").write_text(json.dumps(queue) + "\n")
+            (out / "pace.json").write_text(json.dumps(throughput(rows)) + "\n")
+            from collections import Counter
+
+            tags = Counter(tag for record in scanned for tag in record.get("tags") or [])
+            print(json.dumps({"files": len(scanned), "queue": len(queue), "tags": tags.most_common(30), "head": HEAD_PIN}, indent=2))
+            return 0
+        if args.action == "typecheck":
+            queue = json.loads((out / "queue.json").read_text())
+            stats = run_checks(queue, Path(args.repo), out / "typecheck.jsonl", workers=args.workers)
+            print(json.dumps(stats))
+            return 0
+        scanned = json.loads((out / "static.json").read_text())
+        queue = json.loads((out / "queue.json").read_text())
+        pace = json.loads((out / "pace.json").read_text())
+        checks = load_results(out / "typecheck.jsonl") if (out / "typecheck.jsonl").exists() else {}
+        fidelity = {}
+        fid_path = out / "fidelity.json"
+        if fid_path.exists():
+            for item in json.loads(fid_path.read_text()):
+                fidelity[item["problem_id"]] = item
+        notes = []
+        notes_path = out / "notes.json"
+        if notes_path.exists():
+            notes = json.loads(notes_path.read_text())
+        findings = write_findings(scanned, checks, fidelity, out / "findings.csv")
+        write_report(findings, scanned, pace, queue, checks, out / "report.md", notes)
+        print(out / "findings.csv")
         return 0
     if args.cmd == "typecheck-lts":
         from .typecheck_lts import run_typecheck
