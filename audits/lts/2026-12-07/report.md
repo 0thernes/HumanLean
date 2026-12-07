@@ -4,14 +4,14 @@ Times are America/Los_Angeles. This file is a hostile-referee audit. It does not
 
 ## Pins
 
-- open-math-agents `14aa6c8578db4df935597e2ab40ffd789c559cdc`
+- open-math-agents `59bf4729349727c1a01a95658caef1240c2ba210`
 - formal-conjectures pin from catalog meta `9097e2f90e66d2f6244209cb1c07f7120d17ec53`
 - multinomial-tv-conjecture `e5c248d038e58f49859d27f7ae01bd05d65c4070`
-- HumanLean `e1196c0c731a843954e3df4ed438fade58395144`
+- HumanLean `1e5b56871a03a29d53273a85d56494fb8f7be8be`
 
 ## Counts
 
-- Lean files scanned under proofs/: 53382
+- Lean files scanned under proofs/: 54311
 - Typechecked with tools/check.sh in this report's older sample: 3
 
 ## Claim map and typecheck
@@ -30,7 +30,7 @@ Typecheck rows: 193. Bucket a is every Erdős proof whose outcome is open. Bucke
 reductions/ comment-stripped scan: 24272 files, hits `{"sinf_empty": 23}`.
 
 - Findings by severity: high 5, medium 3, low 0, info 406
-- Comment-stripped token hits: `{"sorry": 0, "admit": 0, "native_decide": 0, "implemented_by": 0, "extern": 0, "axiom": 0, "trivial_main": 3, "sinf_empty": 70}`
+- Comment-stripped token hits: `{"sorry": 0, "admit": 0, "native_decide": 0, "implemented_by": 0, "extern": 0, "axiom": 0, "trivial_main": 3, "sinf_empty": 72}`
 - Catalog rows with a proof file and erdosState open: 647 (77 headlines)
 - Catalog rows with a proof file and kind known: 1554
 
@@ -88,7 +88,7 @@ proofs/Erdos602.erdos_602.lean exists. data/catalog.json records kind open and e
 
 Evidence: https://www.erdosproblems.com/602
 
-Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 14aa6c8578db4df935597e2ab40ffd789c559cdc && git checkout 14aa6c8578db4df935597e2ab40ffd789c559cdc && tools/check.sh proofs/Erdos602.erdos_602.lean verdict.json`
+Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 59bf4729349727c1a01a95658caef1240c2ba210 && git checkout 59bf4729349727c1a01a95658caef1240c2ba210 && tools/check.sh proofs/Erdos602.erdos_602.lean verdict.json`
 
 ### LTS-erdos-708 (high, high)
 
@@ -98,7 +98,7 @@ statements/erdos-708.lean defines g as sInf of AdmissibleSize and its theorem ma
 
 Evidence: https://www.erdosproblems.com/708
 
-Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 14aa6c8578db4df935597e2ab40ffd789c559cdc && git checkout 14aa6c8578db4df935597e2ab40ffd789c559cdc && git clone https://github.com/google-deepmind/formal-conjectures .oma/formal-conjectures && git -C .oma/formal-conjectures checkout 9097e2f90e66d2f6244209cb1c07f7120d17ec53 && (cd .oma/formal-conjectures && lake exe cache get) && tools/check.sh proofs/erdos-708.lean verdict.json`
+Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 59bf4729349727c1a01a95658caef1240c2ba210 && git checkout 59bf4729349727c1a01a95658caef1240c2ba210 && git clone https://github.com/google-deepmind/formal-conjectures .oma/formal-conjectures && git -C .oma/formal-conjectures checkout 9097e2f90e66d2f6244209cb1c07f7120d17ec53 && (cd .oma/formal-conjectures && lake exe cache get) && tools/check.sh proofs/erdos-708.lean verdict.json`
 
 ### LTS-trivial-1 (high, high)
 
@@ -106,9 +106,9 @@ Main solution is trivial in proofs/oeis-a131396.lean
 
 statements/oeis-a131396.lean defines both A131394_is_permutation and A131396_is_complement_of_A131397 as True. The proof is intro _; exact trivial. The comment describes an OEIS complement conjecture. This file was not in the typecheck sample. Typechecked in 66.83s. Axioms: OMA.solution: [].
 
-Evidence: https://github.com/lefttosolve2/open-math-agents/blob/14aa6c8578db4df935597e2ab40ffd789c559cdc/proofs/oeis-a131396.lean
+Evidence: https://github.com/lefttosolve2/open-math-agents/blob/59bf4729349727c1a01a95658caef1240c2ba210/proofs/oeis-a131396.lean
 
-Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 14aa6c8578db4df935597e2ab40ffd789c559cdc && git checkout 14aa6c8578db4df935597e2ab40ffd789c559cdc`
+Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 59bf4729349727c1a01a95658caef1240c2ba210 && git checkout 59bf4729349727c1a01a95658caef1240c2ba210`
 
 ### LTS-trivial-2 (high, medium)
 
@@ -116,9 +116,9 @@ Main solution is trivial in proofs/Erdos373.erdos_373.variants.maximal_solution.
 
 The solution theorem is `:= by trivial` for reduction hypothesis H1. This file was not in the typecheck sample, so acceptance by tools/check.sh is not claimed here. Typechecked in 40.71s. Axioms: OMA.solution: [].
 
-Evidence: https://github.com/lefttosolve2/open-math-agents/blob/14aa6c8578db4df935597e2ab40ffd789c559cdc/proofs/Erdos373.erdos_373.variants.maximal_solution.R1.H1.lean
+Evidence: https://github.com/lefttosolve2/open-math-agents/blob/59bf4729349727c1a01a95658caef1240c2ba210/proofs/Erdos373.erdos_373.variants.maximal_solution.R1.H1.lean
 
-Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 14aa6c8578db4df935597e2ab40ffd789c559cdc && git checkout 14aa6c8578db4df935597e2ab40ffd789c559cdc`
+Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 59bf4729349727c1a01a95658caef1240c2ba210 && git checkout 59bf4729349727c1a01a95658caef1240c2ba210`
 
 ### LTS-trivial-3 (high, high)
 
@@ -126,9 +126,9 @@ Main solution is trivial in proofs/wpc-hilbert-twelfth-problem.lean
 
 statements/wpc-hilbert-twelfth-problem.lean says the general case is open and that isAnalyticOnDomain and specialValuesGenerateAllAbelianExtensions are Prop fields. The proof is exact ⟨⟨fun z => z, True, True⟩, True.intro, True.intro⟩. The statement file says the theorem body stays sorry. This file was not in the typecheck sample. Typechecked in 237.74s. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
 
-Evidence: https://github.com/lefttosolve2/open-math-agents/blob/14aa6c8578db4df935597e2ab40ffd789c559cdc/proofs/wpc-hilbert-twelfth-problem.lean
+Evidence: https://github.com/lefttosolve2/open-math-agents/blob/59bf4729349727c1a01a95658caef1240c2ba210/proofs/wpc-hilbert-twelfth-problem.lean
 
-Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 14aa6c8578db4df935597e2ab40ffd789c559cdc && git checkout 14aa6c8578db4df935597e2ab40ffd789c559cdc`
+Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 59bf4729349727c1a01a95658caef1240c2ba210 && git checkout 59bf4729349727c1a01a95658caef1240c2ba210`
 
 ### LTS-erdos-open-catalog (medium, high)
 
@@ -136,24 +136,24 @@ Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git
 
 647 catalog rows with a proof file have erdosState open, including variants and parts. 77 of those ids have no .variants or .parts. A file in proofs/ is not, by itself, a claim that erdosproblems.com has changed status. First ids: #142 (Erdos142.erdos_142), #40 (Erdos40.erdos_40), #500 (Erdos500.erdos_500), #593 (Erdos593.erdos_593), #18 (Erdos18.erdos_18a), #18 (Erdos18.erdos_18b), #18 (Erdos18.erdos_18c), #1063 (Erdos1063.erdos_1063.better_upper), #279 (Erdos279.erdos_279), #326 (Erdos326.erdos_326), #75 (Erdos75.erdos_75), #906 (Erdos906.erdos_906).
 
-Evidence: https://github.com/lefttosolve2/open-math-agents/blob/14aa6c8578db4df935597e2ab40ffd789c559cdc/data/catalog.json
+Evidence: https://github.com/lefttosolve2/open-math-agents/blob/59bf4729349727c1a01a95658caef1240c2ba210/data/catalog.json
 
-Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 14aa6c8578db4df935597e2ab40ffd789c559cdc && git checkout 14aa6c8578db4df935597e2ab40ffd789c559cdc && python3 -c "import json;print(json.load(open('data/catalog.json'))['meta'])"`
+Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 59bf4729349727c1a01a95658caef1240c2ba210 && git checkout 59bf4729349727c1a01a95658caef1240c2ba210 && python3 -c "import json;print(json.load(open('data/catalog.json'))['meta'])"`
 
 ### LTS-sinf-empty (medium, high)
 
-70 proof files use sInf_empty after comment stripping
+72 proof files use sInf_empty after comment stripping
 
 Nat.sInf of an empty set is 0. A bound that is true of 0 can hold because the admissible set was empty. Sample: proofs/Erdos787.erdos_787.variants.sanders.lean, proofs/PierceBirkhoff.pierce_birkhoff_conjecture.lean, proofs/oeis-a251719.lean, proofs/oeis-a298210.lean, proofs/oeis-a375089.lean, proofs/Erdos544.erdos_544.parts.ii.R1.H1.lean, proofs/Erdos393.erdos_393.variants.berend_osgood.R1.H2.lean, proofs/oeis-a370740.R1.H4.lean.
 
-Evidence: https://github.com/lefttosolve2/open-math-agents/blob/14aa6c8578db4df935597e2ab40ffd789c559cdc
+Evidence: https://github.com/lefttosolve2/open-math-agents/blob/59bf4729349727c1a01a95658caef1240c2ba210
 
-Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 14aa6c8578db4df935597e2ab40ffd789c559cdc && git checkout 14aa6c8578db4df935597e2ab40ffd789c559cdc && rg -n sInf_empty proofs`
+Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git oma && cd oma && git fetch --depth 1 origin 59bf4729349727c1a01a95658caef1240c2ba210 && git checkout 59bf4729349727c1a01a95658caef1240c2ba210 && rg -n sInf_empty proofs`
 
 ## Typecheck sample
 
 The sample was chosen before the verdicts: proofs/erdos-708.lean and proofs/Erdos602.erdos_602.lean because those problems were named in the audit brief, and proofs/erdos-1011.lean because it is the lexicographically first proofs/erdos-*.lean. Three files out of the proofs/ tree.
-These verdicts were produced at `4c8bf1e15683669538b3e6d175badaccc12b5a9d`, which is not the pinned checkout `14aa6c8578db4df935597e2ab40ffd789c559cdc`.
+These verdicts were produced at `4c8bf1e15683669538b3e6d175badaccc12b5a9d`, which is not the pinned checkout `59bf4729349727c1a01a95658caef1240c2ba210`.
 - `proofs/Erdos602.erdos_602.lean` verdict accepted kind open: kernel accepted; axioms within propext, Classical.choice, Quot.sound
 - `proofs/erdos-1011.lean` verdict accepted kind open: kernel accepted; axioms within propext, Classical.choice, Quot.sound
 - `proofs/erdos-708.lean` verdict accepted kind open: kernel accepted; axioms within propext, Classical.choice, Quot.sound
