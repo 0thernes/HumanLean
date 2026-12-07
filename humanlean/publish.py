@@ -336,12 +336,14 @@ def wayback_save(url: str) -> dict:
 def _archive_today(url: str) -> dict:
     endpoint = "https://archive.ph/submit/?url=" + urllib.parse.quote(url, safe="")
     status, body = _get(endpoint, timeout=20)
-    captured = "http" in body and ("archive.ph" in body or "archive.today" in body or "archive.is" in body)
+    import re
+    snapshot = re.search(r"https://archive\.(?:ph|today|is)/[0-9]{4,}", body)
     return {
         "http": status,
-        "status": "submitted" if status in (200, 302) and captured else "pending",
-        "detail": "no-account request; a capture is claimed only if an archive URL is in the body",
-        "excerpt": body[:300],
+        "status": "submitted" if snapshot else "pending",
+        "snapshot": snapshot.group(0) if snapshot else None,
+        "detail": "A capture is claimed only when the body contains a dated archive.ph snapshot URL. The site homepage does not count.",
+        "excerpt": body[:240],
     }
 
 
