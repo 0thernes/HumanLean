@@ -2,6 +2,10 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07 (faddat forensics)
+
+Public-record pass in `audits/lts/2026-12-07/faddat/forensics.md`. The 6 December spike is 2,311 merges, 306 of them in the 15:00 UTC hour, and 2,115 successive gaps that day are 0 seconds. 113,159 of the 114,620 points are pending claims. Duplicate copies are 131 points and `by decide` headlines are 435. Sampled pull requests were merged by `github-actions[bot]` with an empty review list. `erdosproblems.com` was not fetched again.
+
 ## 2026-12-07 (faddat)
 
 Audit of `audits/lts/targets/faddat_2026-12-07.csv` (3,425 rows, commit `6de18bc`) and of the public GitHub account `faddat`. The writeup is `audits/lts/2026-12-07/faddat/`. Comment-stripped scan of the 3,424 located Lean files: no `sorry`, `admit`, `native_decide`, `ofReduceBool`, or custom `axiom`. `tools/check.sh` accepted two reduction steps, both with axioms `propext`, `Classical.choice`, and `Quot.sound`. `erdosproblems.com` returned Cloudflare 403 from this environment. `faddat/neon-lean` at `ae258388` built on Lean 4.36.0; its 81 `#print axioms` lines stay inside those three axioms. `nanoda_bin` 0.4.17 exited 0 on an export of `NeonLean.Encoding`. Recorded as GitHub issue 11.
