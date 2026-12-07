@@ -82,12 +82,12 @@ jobs:
           tag="v$(tr -d '[:space:]' < VERSION)"
           git tag "$tag"
           git push origin "$tag"
-          assets=()
+          mkdir -p dist/assets
           for f in dist/releases/*/bundle.tar.gz; do
-            name="$(basename "$(dirname "$f")")-bundle.tar.gz"
-            assets+=("${f}#${name}")
+            claim="$(basename "$(dirname "$f")")"
+            cp "$f" "dist/assets/${claim}-bundle.tar.gz"
           done
-          gh release create "$tag" "${assets[@]}" \
+          gh release create "$tag" dist/assets/*-bundle.tar.gz \
             --title "HumanLean $tag" \
             --notes-file docs/HOW_TO_CITE.md
 
