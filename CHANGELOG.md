@@ -2,6 +2,10 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07 (LTS submissions)
+
+Twenty review branches are on `0thernes/open-math-agents`, each adding one `content/open_review.json` entry on top of LTS main `50a77f85`. Pull requests were not opened: `createPullRequest` returns 403 for the tokens in this environment. The AME(10, 6) step `OpenQuantumProblem35.ame_10_6_open.R1.H2` was not submitted. Open pull requests #224760 and #207154 already add that file, and `tools/check.sh` was not run. The ledger is `submissions/lts/2026-12-07/LEDGER.csv`.
+
 ## 2026-12-07 (top 25)
 
 Typechecked 359 of the 1,155 LTS-confirmed rows in `audits/lts/targets/top25_clean_solvers_2026-12-07.csv`: every non-OEIS or non-routine row, then a per-claimant sample to 20 with seed `20261207`. Results are `audits/lts/2026-12-07/top25_results.csv` and `top25_scorecard.md`. A row survives only when `tools/check.sh` accepted it. That is not a claim the problem is proved.

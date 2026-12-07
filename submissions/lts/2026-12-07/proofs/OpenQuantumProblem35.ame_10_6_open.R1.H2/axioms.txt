@@ -1,0 +1,3 @@
+tools/check.sh was not run.
+#print axioms was not run.
+No axiom list is claimed.
