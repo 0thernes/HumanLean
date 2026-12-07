@@ -1,0 +1,13 @@
+{
+  "id": "arith-double",
+  "claim_text": "For every natural number n, n + n = 2 * n. In particular, 2 + 2 = 4.",
+  "honesty": "proved",
+  "status": "kernel-checked",
+  "hypotheses": [],
+  "formal": "∀ n : Nat, n + n = 2 * n",
+  "theorem": "HumanLean.Challenge.double_add",
+  "falsifier": "python3 -m humanlean falsify arith-double",
+  "orcid": "https://orcid.org/0009-0006-8168-9648",
+  "doi": {"status": "pending", "metadata": ".zenodo.json"},
+  "swhid": {"status": "pending", "record": "provenance/swhid.json"}
+}

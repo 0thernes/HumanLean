@@ -1,0 +1,14 @@
+{
+  "version": "0.2.1",
+  "claims": [
+    "arith-double",
+    "collatz-cycle-bound",
+    "comb-pigeon",
+    "cond-checked"
+  ],
+  "zenodo": {
+    "status": "skipped",
+    "detail": "No ZENODO_TOKEN and no ZENODO_SANDBOX_TOKEN. DOI not minted."
+  },
+  "doi_written": false
+}

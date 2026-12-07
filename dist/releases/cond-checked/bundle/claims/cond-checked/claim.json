@@ -1,0 +1,13 @@
+{
+  "id": "cond-checked",
+  "claim_text": "If the named hypothesis hver says that a checker ok accepts every natural number n ≤ 8, then ok accepts 8. The hypothesis is not proved.",
+  "honesty": "conditional",
+  "status": "conditional",
+  "hypotheses": [
+    {"name": "hver", "statement": "HumanLean.Checked 8 ok, that is ∀ n, n ≤ 8 → ok n = true"}
+  ],
+  "formal": "(hver : Checked 8 ok) → ok 8 = true",
+  "theorem": "HumanLean.Challenge.at_bound",
+  "falsifier": "python3 -m humanlean falsify cond-checked",
+  "orcid": "https://orcid.org/0009-0006-8168-9648"
+}

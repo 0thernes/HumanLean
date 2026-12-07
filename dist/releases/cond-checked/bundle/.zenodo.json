@@ -1,0 +1,29 @@
+{
+  "title": "HumanLean",
+  "description": "Certificates for human-AI claims: Lean 4.35.0 kernel checks, source records, falsifiability conditions, and an attack taxonomy. The Collatz cycle bound is not a proof of the Collatz conjecture. DOI not minted.",
+  "upload_type": "software",
+  "version": "0.2.1",
+  "publication_date": "2026-12-06",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": ["Lean 4", "certificates", "Collatz", "formal verification"],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/0thernes/HumanLean",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://orcid.org/0009-0006-8168-9648",
+      "relation": "isAuthorOf",
+      "scheme": "url"
+    }
+  ]
+}

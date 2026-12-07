@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{hyperxmp}
+\usepackage{fancyhdr}
+\hypersetup{
+  pdftitle={HumanLean},
+  pdfauthor={Alexander Stephen Donahue},
+  pdfkeywords={Lean 4, certificates, Collatz},
+  pdfcopyright={CC BY 4.0},
+  pdflicenseurl={https://creativecommons.org/licenses/by/4.0/},
+  pdfsubject={ORCID 0009-0006-8168-9648. DOI 10.5281/zenodo.PENDING}
+}
+\pagestyle{fancy}
+\fancyhf{}
+\lfoot{Alexander Stephen Donahue}
+\cfoot{\thepage}
+\rfoot{ORCID 0009-0006-8168-9648\quad DOI 10.5281/zenodo.PENDING}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\headheight}{14pt}
+
+\title{HumanLean}
+\author{Alexander Stephen Donahue\\
+Independent Researcher\\
+\texttt{0\_0@0thernes.art}\\
+ORCID \href{https://orcid.org/0009-0006-8168-9648}{0009-0006-8168-9648}}
+\date{6 December 2026}
+
+\begin{document}
+\maketitle
+
+\noindent\fbox{\begin{minipage}{0.96\textwidth}
+\textbf{How to cite.} Alexander Stephen Donahue, \emph{HumanLean}, 2026.
+DOI 10.5281/zenodo.PENDING. Code: Apache-2.0. This text: CC BY 4.0.
+\end{minipage}}
+
+\begin{abstract}
+HumanLean attaches a Lean~4 check, a source record, and a falsifier to a claim.
+This note states the four claims certified in version 0.2.0. It does not prove
+the Collatz conjecture.
+\end{abstract}
+
+\section{Claims}
+For every natural number \(n\), \(n+n=2n\). Any function from a three-element set
+to a two-element set collides. If a named hypothesis \(hver\) says that a checker
+accepts every natural number up to 8, then it accepts 8; that hypothesis is not proved.
+
+A nontrivial positive Collatz cycle has at least 971 odd steps and length at
+least 1539, from a kernel-checked verification bound of \(2^{18}\). Conditional
+on the named hypothesis \(hver\) that every integer from 1 to \(2^{71}\) reaches 1,
+the same method gives at least \(72057431991\) odd steps and length at least
+\(114208327604\). The identification of \(hver\) with a particular paper's checked
+set is open. The Python recomputation of the four Farey anchors is computed, not
+a second proof.
+
+\section{What a reader can rerun}
+\texttt{lake build}, \texttt{python3 -m humanlean verify}, and
+\texttt{python3 -m humanlean replay}. The independent kernel check is pending.
+The toolchain is Lean~4.35.0.
+
+\section{Licenses}
+Code is Apache-2.0. This text is CC BY 4.0. Those are the spellings. Palomar,
+in the repository, is the Lean challenge and solution format, not PhilPapers.
+
+\end{document}
