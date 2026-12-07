@@ -14,6 +14,8 @@ Acceptance: a numeric bound that is not a small integer power is certified by an
 
 Acceptance: `lean4checker` or `nanoda` or Lean4Lean replays the exported kernel terms for `PalomarSolution` and for `FormalAtlas.CollatzContFrac`, on a toolchain that includes the fix for lean4#14576, and the certificate's `independent_kernel` field becomes verified. Document the checker version.
 
+Local status on 2026-12-07: `lake env leanchecker` exits 0 on both modules under Lean v4.35.0. The CI step is `python3 -m humanlean kernel-replay`. `nanoda_bin` and `lean4lean` did not replay a module. Close the GitHub issue only after that CI step is green.
+
 ## 4. Nix closure
 
 Acceptance: a Nix flake builds the Lean project and the Python verifier without a hidden `elan` download, and `nix build` on a clean machine matches `MANIFEST.sha256`. The Dockerfile in this revision is the weaker hermetic path.
@@ -21,6 +23,8 @@ Acceptance: a Nix flake builds the Lean project and the Python verifier without 
 ## 5. Software Heritage confirmation
 
 Acceptance: `provenance/swhid.json` contains an `swh:1:` identifier returned by the archive API for a revision that contains this certificate, not a locally computed guess.
+
+The archive returned `swh:1:snp:9250bf154b9bdc0608bff87a8c2d591b83fbf492` for save request 2736709. The snapshot's main revision is `4941ec1c4503bfddfd996fb45a61999b1ac677f9`.
 
 ## 6. zbMATH and MSC lookup
 

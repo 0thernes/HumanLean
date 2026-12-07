@@ -129,7 +129,7 @@ LAYERS = [
     ("10.2", 10, "LOCKSS / CLOCKSS membership", "N/A",
      "Those are archive networks a publisher joins. Zenodo's own retention is not something this repo enrolls in."),
     ("10.3", 10, "Software Heritage Save Code Now", "automated",
-     "The public save API is called. The response is stored. Ingestion is not claimed until a visit identifier comes back."),
+     "Save request 2736709 returned snapshot swh:1:snp:9250bf154b9bdc0608bff87a8c2d591b83fbf492. Its main branch target is revision 4941ec1c4503bfddfd996fb45a61999b1ac677f9. Commits after that revision are not in this snapshot."),
     ("11.1", 11, "YubiKey or other hardware signing key", "optional",
      "Not required. GitHub's verified commits are the signature on this pipeline."),
     ("11.2", 11, "did:web document", "optional",

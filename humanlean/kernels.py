@@ -47,16 +47,107 @@ def lake_build(project: Path, targets: list[str] | None = None) -> tuple[bool, s
     return True, "lake build ok"
 
 
-def independent_kernel() -> tuple[str, str]:
-    for binary in ("lean4checker", "leanchecker", "nanoda", "lean4lean"):
-        if shutil.which(binary):
-            return "pending", f"{binary} is on PATH but HumanLean does not yet pass it a kernel export"
-        return "pending", (
-            "no lean4checker, nanoda, or lean4lean export checker produced a replay. "
-            "A `leanchecker` binary is on this PATH but exits before parsing arguments "
-            "with 'Could not find any oleans'. That is not a kernel replay. "
-            "lake build remains the official kernel only."
+def _run(cmd: list[str], cwd: Path | None, timeout: int = 120) -> tuple[int, str]:
+    try:
+        proc = subprocess.run(
+            cmd,
+            cwd=cwd,
+            env=_env(),
+            capture_output=True,
+            text=True,
+            check=False,
+            timeout=timeout,
         )
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        return 124, str(exc)
+    text = (proc.stdout + "\n" + proc.stderr).strip()
+    lines = [line for line in text.splitlines() if line.strip()]
+    if len(lines) <= 4:
+        shown = lines
+    else:
+        shown = lines[:2] + ["..."] + lines[-2:]
+    return proc.returncode, " | ".join(shown)
+
+
+def replay_report(root: Path = ROOT) -> dict:
+    """Replay PalomarSolution and the Collatz headline with lake env leanchecker.
+
+    Exit 0 is a replay of the compiled olean. The same binary also exits 0 on
+    PalomarChallenge, whose body is sorry, so this does not replace the
+    banned-token scan. nanoda and lean4lean are recorded only when they
+    actually replay a module.
+    """
+    import hashlib
+
+    targets = [
+        (root, "PalomarSolution"),
+        (root / "vendor/collatz-contfrac/atlas-lean", "FormalAtlas.CollatzContFrac"),
+    ]
+    rows = []
+    for project, module in targets:
+        code, tail = _run(["lake", "env", "leanchecker", module], project)
+        rows.append({"module": module, "exit": code, "tail": tail[:500]})
+    challenge_code, challenge_tail = _run(["lake", "env", "leanchecker", "PalomarChallenge"], root)
+    lean_code, lean_ver = _run(["lean", "--version"], root, timeout=30)
+    checker = shutil.which("leanchecker", path=_env()["PATH"])
+    checker_sha = None
+    if checker:
+        # Hash the toolchain binary the shim resolves, when lake env can see it.
+        resolved, _ = _run(["lake", "env", "which", "leanchecker"], root, timeout=30)
+        which_line = _.strip().splitlines()[-1] if _ else ""
+        binary = Path(which_line) if which_line.startswith("/") else Path(checker)
+        if binary.is_file():
+            checker_sha = hashlib.sha256(binary.read_bytes()).hexdigest()
+            checker = str(binary)
+    nanoda_code, nanoda_tail = _run(["lake", "env", "nanoda_bin", "--help"], root, timeout=20)
+    lean4lean_code, lean4lean_tail = _run(
+        ["lake", "env", "lean4lean", "PalomarSolution"], root, timeout=30
+    )
+    ok = all(row["exit"] == 0 for row in rows)
+    return {
+        "status": "verified" if ok else "failed",
+        "lean_version": lean_ver.strip() if lean_code == 0 else lean_ver,
+        "leanchecker": checker,
+        "leanchecker_sha256": checker_sha,
+        "modules": rows,
+        "palomar_challenge_exit": challenge_code,
+        "palomar_challenge_tail": challenge_tail[:300],
+        "limitation": (
+            "leanchecker exit 0 on PalomarChallenge, which contains sorry. "
+            "The replay checks compiled oleans. It is not a sorry filter."
+        ),
+        "nanoda_bin": {
+            "exit": nanoda_code,
+            "tail": nanoda_tail[:400],
+            "replayed": False,
+            "note": "nanoda_bin is in the v4.35.0 toolchain and requires a JSON config plus a lean4export file. No export was replayed.",
+        },
+        "lean4lean": {
+            "exit": lean4lean_code,
+            "tail": lean4lean_tail[:400],
+            "replayed": False,
+            "note": "Invoked as `lake env lean4lean PalomarSolution`. A replay is not claimed from this output.",
+        },
+    }
+
+
+def independent_kernel() -> tuple[str, str]:
+    report = replay_report()
+    if report["status"] != "verified":
+        return "failed", json_detail(report)
+    modules = ", ".join(f"{row['module']} exit {row['exit']}" for row in report["modules"])
+    return "verified", (
+        f"lake env leanchecker on {modules}. "
+        f"{report['lean_version']}. "
+        f"leanchecker sha256 {report['leanchecker_sha256']}. "
+        f"{report['limitation']} "
+        "nanoda_bin and lean4lean did not replay a module."
+    )
+
+
+def json_detail(report: dict) -> str:
+    parts = [f"{row['module']} exit {row['exit']}: {row['tail']}" for row in report["modules"]]
+    return "; ".join(parts)[:500]
 
 
 def audit_guard_msgs(path: Path) -> tuple[bool, str]:

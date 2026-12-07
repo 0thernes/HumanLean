@@ -2,6 +2,10 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07
+
+`python3 -m humanlean audit` scans a pinned checkout of lefttosolve2/open-math-agents and, first, 0thernes/HumanLean and multinomial-tv-conjecture. Reports land in `audits/lts/<date>/`. The push workflow replays `lake env leanchecker` on `PalomarSolution` and `FormalAtlas.CollatzContFrac`, and a weekly job refreshes the audit. Software Heritage save 2736709 returned snapshot `swh:1:snp:9250bf154b9bdc0608bff87a8c2d591b83fbf492` for revision `4941ec1c4503bfddfd996fb45a61999b1ac677f9`.
+
 ## 2026-12-06 (automation)
 
 The push-to-main workflow builds, tests, releases every claim, stamps, requests a Software Heritage save, signs with Sigstore, and opens the GitHub Release. Personal signing keys, did:web, DNSSEC, Keybase, Arweave, Perma.cc, ROR, Wikidata, and Code Ocean are optional. A DOI is minted only when Zenodo's GitHub switch is on or `ZENODO_TOKEN` is set, and it is written back only when the API returns one.

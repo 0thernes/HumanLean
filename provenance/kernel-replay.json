@@ -1,0 +1,33 @@
+{
+  "status": "verified",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "leanchecker": "/home/ubuntu/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanchecker",
+  "leanchecker_sha256": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+  "modules": [
+    {
+      "module": "PalomarSolution",
+      "exit": 0,
+      "tail": ""
+    },
+    {
+      "module": "FormalAtlas.CollatzContFrac",
+      "exit": 0,
+      "tail": ""
+    }
+  ],
+  "palomar_challenge_exit": 0,
+  "palomar_challenge_tail": "",
+  "limitation": "leanchecker exit 0 on PalomarChallenge, which contains sorry. The replay checks compiled oleans. It is not a sorry filter.",
+  "nanoda_bin": {
+    "exit": 0,
+    "tail": "nanoda_bin 0.4.19 | A type checker for the Lean 4 programming language and theorem prover | ... | } | ```",
+    "replayed": false,
+    "note": "nanoda_bin is in the v4.35.0 toolchain and requires a JSON config plus a lean4export file. No export was replayed."
+  },
+  "lean4lean": {
+    "exit": 1,
+    "tail": "lean4lean found a problem in PalomarSolution: | failed to read file '/workspace/.lake/build/lib/lean/PalomarSolution.olean', incompatible header",
+    "replayed": false,
+    "note": "Invoked as `lake env lean4lean PalomarSolution`. A replay is not claimed from this output."
+  }
+}

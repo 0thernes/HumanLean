@@ -10,7 +10,9 @@ Every push to `main`, and every manual run of the `release` workflow, does the f
 6. A GitHub Release tagged `vX.Y.Z` from `VERSION`, created with `GITHUB_TOKEN`.
 7. A try at the Pages API and a Pages deploy. If GitHub refuses, the rest of the run still stands.
 
-A stamp, DOI, archive snapshot, or signature is real only when the run log says that step succeeded. A skipped Zenodo call is not a DOI. A Software Heritage request id is not a snapshot id.
+A stamp, DOI, archive snapshot, or signature is real only when the run log says that step succeeded. A skipped Zenodo call is not a DOI. A Software Heritage request id is not a snapshot id. The snapshot id in `provenance/swhid.json` is one the archive returned; it covers revision `4941ec1c4503bfddfd996fb45a61999b1ac677f9`, not every later commit.
+
+The same workflow has an `audit` job. On a push it runs after the release job. On Mondays at 16:00 UTC it runs without cutting a new release. It executes `python3 -m humanlean audit all`, rewrites the manifest, stamps it, and commits with `[skip ci]`. A failed clone is a finding in the report. The job does not open issues on other repositories. It does not download the formal-conjectures Mathlib cache; the typecheck sample checked in under `audits/lts/typecheck-sample/` is the one produced outside CI.
 
 ## Secrets
 

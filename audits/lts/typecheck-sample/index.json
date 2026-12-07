@@ -1,0 +1,10 @@
+{
+  "commit": "4c8bf1e15683669538b3e6d175badaccc12b5a9d",
+  "repo": "https://github.com/lefttosolve2/open-math-agents",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "command": "tools/check.sh",
+  "sample": "erdos-708 and Erdos602.erdos_602 were named in the audit brief; erdos-1011 is the lexicographically first proofs/erdos-*.lean",
+  "also_present_at": "412e8b9bf1c130c7e6569fd05f5f7f07460b78ba",
+  "diff": "git diff 4c8bf1e15683669538b3e6d175badaccc12b5a9d 412e8b9bf1c130c7e6569fd05f5f7f07460b78ba -- proofs/erdos-708.lean proofs/Erdos602.erdos_602.lean proofs/erdos-1011.lean was empty"
+}

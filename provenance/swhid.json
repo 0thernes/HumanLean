@@ -1,11 +1,18 @@
 {
-  "status": "submitted",
+  "status": "verified",
   "origin": "https://github.com/0thernes/HumanLean",
-  "swhid": null,
-  "save_request_id": 2736600,
+  "swhid": "swh:1:snp:9250bf154b9bdc0608bff87a8c2d591b83fbf492",
+  "save_request_id": 2736709,
   "save_request_status": "accepted",
-  "visit_status": null,
-  "snapshot_swhid": null,
-  "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2736600/",
-  "note": "Save Code Now accepted the request on 2026-12-07. No snapshot SWHID has been returned. A git commit id is not an archive confirmation."
+  "save_task_status": "succeeded",
+  "visit_status": "full",
+  "visit_date": "2026-12-07T06:39:05.447000+00:00",
+  "snapshot_swhid": "swh:1:snp:9250bf154b9bdc0608bff87a8c2d591b83fbf492",
+  "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/9250bf154b9bdc0608bff87a8c2d591b83fbf492/",
+  "revision": "4941ec1c4503bfddfd996fb45a61999b1ac677f9",
+  "revision_url": "https://archive.softwareheritage.org/api/1/revision/4941ec1c4503bfddfd996fb45a61999b1ac677f9/",
+  "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2736709/",
+  "earlier_snapshot_swhid": "swh:1:snp:b028736d5de435ee1038634564a23d734328d744",
+  "earlier_save_request_id": 2736600,
+  "note": "The archive API returned this snapshot id. The snapshot's main branch points at revision 4941ec1c4503bfddfd996fb45a61999b1ac677f9, which contains the certificate. Later commits on main are not in this snapshot."
 }

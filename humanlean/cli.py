@@ -211,6 +211,13 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("citations")
     sub.add_parser("pipeline-doc")
     sub.add_parser("ci-release")
+    p = sub.add_parser("audit")
+    p.add_argument("target", nargs="?", default="all", choices=["all", "lts", "self"])
+    p.add_argument("--lts-repo", default=None)
+    p.add_argument("--self-repo", default=None)
+    p.add_argument("--verdicts", default=None)
+    p.add_argument("--offline", action="store_true")
+    sub.add_parser("kernel-replay")
     args = parser.parse_args(argv)
     if args.cmd == "verify":
         return cmd_verify(run_lake=not args.skip_lake)
@@ -273,6 +280,24 @@ def main(argv: list[str] | None = None) -> int:
         from .release import ci_release
         print(json.dumps(ci_release(), indent=2, default=str)[:4000])
         return 0
+    if args.cmd == "audit":
+        from .audit import run
+        out = run(
+            target=args.target,
+            lts_repo=Path(args.lts_repo) if args.lts_repo else None,
+            self_repo=Path(args.self_repo) if args.self_repo else None,
+            verdicts=Path(args.verdicts) if args.verdicts else None,
+            network=not args.offline,
+        )
+        print(out)
+        return 0
+    if args.cmd == "kernel-replay":
+        from .kernels import replay_report
+        from .util import write_json
+        report = replay_report()
+        write_json(ROOT / "provenance" / "kernel-replay.json", report)
+        print(json.dumps(report, indent=2)[:2000])
+        return 0 if report["status"] == "verified" else 1
     return 2
 
 

@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Monday 16:00 UTC is 08:00 America/Los_Angeles in standard time.
+    - cron: "0 16 * * 1"
 
 permissions:
   contents: write
@@ -16,7 +19,7 @@ concurrency:
 
 jobs:
   release:
-    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]')
+    if: github.event_name != 'schedule' && (github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -38,6 +41,9 @@ jobs:
           ( cd vendor/collatz-contfrac/atlas-lean && lake build FormalAtlas Solution NonVacuity Adversarial FormalAtlas.CollatzContFracTests )
           python3 -m humanlean check-banned
           python3 -m unittest discover -s tests -q
+
+      - name: Independent kernel replay
+        run: python3 -m humanlean kernel-replay
 
       - name: Release every claim
         env:
@@ -105,3 +111,31 @@ jobs:
           path: site
       - uses: actions/deploy-pages@v4
         continue-on-error: true
+
+  audit:
+    needs: release
+    if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]')) && needs.release.result != 'cancelled'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Audit HumanLean and open-math-agents
+        run: |
+          git pull --ff-only origin main
+          python3 -m humanlean audit all
+          python3 -m humanlean manifest
+          python3 -m humanlean stamp
+
+      - name: Commit the audit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "Record the LTS audit [skip ci]"
+            git push origin HEAD:main
+          fi
