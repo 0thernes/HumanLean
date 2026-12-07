@@ -1,0 +1,7 @@
+{
+  "id": "claims-collatz-proved",
+  "kind": "statement-fidelity",
+  "status": "rebutted",
+  "summary": "Reading the cycle bound as a proof of the Collatz conjecture attacks a claim this repository does not make. The formal conclusion is an inequality on oddCount and d under cycle hypotheses.",
+  "rebuttal_theorem": "FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_971_cf"
+}

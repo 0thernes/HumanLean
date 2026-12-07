@@ -1,0 +1,31 @@
+{
+  "doi": "10.1016/0012-365X(93)90052-U",
+  "title": "The 3x+1 problem: new lower bounds on nontrivial cycle lengths",
+  "author": [
+    [
+      "Eliahou",
+      "Shalom"
+    ]
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1993,
+        8
+      ]
+    ]
+  },
+  "container": [
+    "Discrete Mathematics"
+  ],
+  "volume": "118",
+  "page": "45-56",
+  "relation": {},
+  "update_to": [],
+  "abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "abstract": "",
+  "response_sha256": "3e49d72642683fc35fe05e1757dcb813007c2dd3d801661befde313c4ba824b7",
+  "agent_asserted": false,
+  "full_text_theorem_number": null,
+  "note": "Bibliographic record and Crossref abstract only. Not a full-text theorem extraction."
+}

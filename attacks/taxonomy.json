@@ -1,0 +1,1493 @@
+{
+  "version": "0.1.0",
+  "source": "docs/source/ALEX_DISPROOF_LEXICON.txt",
+  "source_sha256": "2ecd7a3e3056f52cecef02bba8cdd8d6e96adac4824dd97f28541ddc8c68eda8",
+  "source_note": "SHA-256 of Alex's original file, byte-for-byte. The manifest line for this path is the authenticated source of the taxonomy. URLs inside the file are still agent-asserted.",
+  "entries": [
+    {
+      "id": "disproof",
+      "family": "method",
+      "term": "Disproof",
+      "aliases": [],
+      "definition": "Showing a statement is false, or the evidence used to do so. In logic this is a proof of the negation.",
+      "defense": "HumanLean publishes the negation as a refutation bounty and does not treat an unproved negation as a result.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "refutation",
+      "family": "rhetoric",
+      "term": "Refutation",
+      "aliases": [],
+      "definition": "Completely showing an opposing argument is wrong. The lexicon also lists it as a synonym of disproof, stronger than a rebuttal.",
+      "defense": "A refutation of a HumanLean claim is a kernel-checked proof of the bounty statement, not a prose objection.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "rebuttal",
+      "family": "rhetoric",
+      "term": "Rebuttal",
+      "aliases": [],
+      "definition": "Evidence or argument offered to contradict a claim. The lexicon ranks it weaker than refutation.",
+      "defense": "Narrative ledger entries marked rebutted must name a Lean theorem. Prose alone is not a rebuttal.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "counterevidence",
+      "family": "rhetoric",
+      "term": "Counterevidence",
+      "aliases": [],
+      "definition": "Evidence offered against a claim, listed as a synonym of disproof.",
+      "defense": "Counterevidence against a formal claim has to be a counterexample, a broken lemma, or a failed check in the ledger.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "falsification",
+      "family": "philosophy",
+      "term": "Falsification",
+      "aliases": [],
+      "definition": "Showing a hypothesis or model is false by a named observation or test. Also a proof-status word in the lexicon.",
+      "defense": "Each claim names a falsifying observation and a command. A clean run is unrefuted on that command, not a guarantee.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "confutation",
+      "family": "rhetoric",
+      "term": "Confutation",
+      "aliases": [],
+      "definition": "Overwhelming an argument so thoroughly that it is silenced. A rhetorical grade of refutation, not a formal method.",
+      "defense": "HumanLean does not claim confutation. The formal bar is a proof of the negation or a failed check.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "disproof_by_counterexample",
+      "family": "method",
+      "term": "Disproof by counterexample",
+      "aliases": [],
+      "definition": "One object inside a universal claim's domain where the claim fails. The lexicon's example is that 2 is prime and even.",
+      "defense": "Universal claims are either kernel-checked for every element, or searched on a stated finite range.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "counterexample",
+      "family": "object",
+      "term": "Counterexample",
+      "aliases": [],
+      "definition": "The specific object that breaks a general rule.",
+      "defense": "The falsify command looks for one. A kernel proof is a certificate that none exists inside the stated domain.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "disproof_by_contradiction",
+      "family": "method",
+      "term": "Disproof by contradiction",
+      "aliases": [],
+      "definition": "Assume the claim and derive an impossibility such as 1 = 0.",
+      "defense": "Where a proof uses contradiction, the kernel checks the term. Prose reductios are not accepted as proofs.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "reductio_ad_absurdum",
+      "family": "method",
+      "term": "Reductio ad absurdum",
+      "aliases": [],
+      "definition": "The lexicon's Latin name for disproof by contradiction.",
+      "defense": "Same bar as disproof by contradiction: a kernel term, not a story.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "proof_by_contradiction",
+      "family": "method",
+      "term": "Proof by contradiction",
+      "aliases": [],
+      "definition": "The lexicon's name for showing a claim false by assuming it and reaching an impossibility.",
+      "defense": "Recorded separately from reductio so the name is not dropped. The check is the same kernel bar.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "proof_of_negation",
+      "family": "method",
+      "term": "Proof of negation",
+      "aliases": [],
+      "definition": "A direct proof of \u00acP. The lexicon associates it especially with existence claims.",
+      "defense": "Adversarial modules prove negations of perturbed statements. The bounty is \u00acP for the claim itself, left open.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "disproof_by_contrapositive",
+      "family": "method",
+      "term": "Disproof by contrapositive",
+      "aliases": [],
+      "definition": "For 'if P then Q', show Q can be false while P is true.",
+      "defense": "None of the certified statements is established by an unverified contrapositive reformulation.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "fallacy",
+      "family": "proof_flaw",
+      "term": "Fallacy",
+      "aliases": [],
+      "definition": "A flaw in reasoning that makes an argument invalid even if the conclusion happens to be true.",
+      "defense": "Statement-fidelity notes pair the English sentence with the formal type so a true-by-coincidence reading has to survive the type.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "sophism",
+      "family": "proof_flaw",
+      "term": "Sophism",
+      "aliases": [],
+      "definition": "The lexicon's pair-term for a hidden fallacy, with dividing by zero as the stock example.",
+      "defense": "Kept as its own entry. The check is the same fidelity and kernel bar as fallacy; dividing by zero is not a step we use.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "conjecture",
+      "family": "status",
+      "term": "Conjecture",
+      "aliases": [],
+      "definition": "An unproved statement suspected to be true, until a proof or a disproof.",
+      "defense": "The Collatz conjecture is labeled conjectured. The cycle bounds are not labeled as a proof of it.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "pathological_example",
+      "family": "object",
+      "term": "Pathological example",
+      "aliases": [],
+      "definition": "An object built to break a rule that ordinary examples survive.",
+      "defense": "Nearby monsters are separate tests: base 5 against the Collatz shape, and the swapped pigeon.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "monster",
+      "family": "object",
+      "term": "Monster",
+      "aliases": [],
+      "definition": "The lexicon's other name for a pathological example.",
+      "defense": "Separate entry. The Collatz monster test is the base-5 shape, not a claim that every monster was enumerated.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "edge_case",
+      "family": "object",
+      "term": "Edge case",
+      "aliases": [],
+      "definition": "An extreme input, such as 0, where a formula breaks.",
+      "defense": "Endpoints that appear in the statement are instantiated: n = 0, the bound 8, the trivial Collatz cycle.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "corner_case",
+      "family": "object",
+      "term": "Corner case",
+      "aliases": [],
+      "definition": "The lexicon's other name for an edge case, including infinity and the empty set.",
+      "defense": "Separate entry. Infinity and the empty set are N/A where the statement is about Nat or Fin.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "vacuous_truth",
+      "family": "proof_flaw",
+      "term": "Vacuous truth",
+      "aliases": [],
+      "definition": "A conditional that is true only because its hypothesis is impossible. The lexicon's picture is 'all unicorns are purple'.",
+      "defense": "Non-vacuity theorems show hypotheses that are satisfiable. An external hypothesis that is not witnessed stays open.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "antinomy",
+      "family": "object",
+      "term": "Antinomy",
+      "aliases": [],
+      "definition": "Two rules that contradict each other and expose a bad assumption. Russell's paradox is the lexicon's case.",
+      "defense": "No claim uses unrestricted comprehension. An antinomy in the cited sources would be a watch hit.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "paradox",
+      "family": "object",
+      "term": "Paradox",
+      "aliases": [],
+      "definition": "The lexicon's pair-term for antinomy: two valid-looking proofs that contradict.",
+      "defense": "Separate entry. The claims are single formal statements, not a pair of competing proofs.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "lemma",
+      "family": "proof_flaw",
+      "term": "Lemma",
+      "aliases": [],
+      "definition": "A smaller result used to prove a theorem.",
+      "defense": "Lemmas a claim rests on are nodes in the argument graph. lake build checks the ones in this repo.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "theorem",
+      "family": "proof_flaw",
+      "term": "Theorem",
+      "aliases": [],
+      "definition": "The main proved statement a lemma supports.",
+      "defense": "The comparator checks that the proved theorem is the challenged statement, not a nearby one.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "corollary",
+      "family": "proof_flaw",
+      "term": "Corollary",
+      "aliases": [],
+      "definition": "An easy consequence of a theorem. It falls if the theorem falls.",
+      "defense": "two_plus_two is a finite corollary of the doubling identity and is proved on its own, not assumed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "lemma_collapse",
+      "family": "proof_flaw",
+      "term": "Lemma/theorem/corollary collapse",
+      "aliases": [],
+      "definition": "If a lemma is false, every theorem and corollary that uses it is unsupported.",
+      "defense": "Blast radius walks depends_on edges from a tainted lemma to the claims that rest on it.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "non_sequitur",
+      "family": "proof_flaw",
+      "term": "Non-sequitur",
+      "aliases": [],
+      "definition": "A step whose conclusion does not follow from the previous steps.",
+      "defense": "lake build is the check that the formal steps follow. It is one kernel, not an independent replay.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "circular_reasoning",
+      "family": "proof_flaw",
+      "term": "Circular reasoning",
+      "aliases": [],
+      "definition": "Using the claim as one of its own hypotheses.",
+      "defense": "Conditional claims name the hypothesis. The unconditional Collatz bound does not assume that every orbit reaches 1.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "petitio_principii",
+      "family": "proof_flaw",
+      "term": "Petitio principii",
+      "aliases": [],
+      "definition": "The lexicon's Latin name for circular reasoning.",
+      "defense": "Separate name, same check as circular reasoning.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "countermodel",
+      "family": "method",
+      "term": "Countermodel",
+      "aliases": [],
+      "definition": "A whole structure in which the axioms hold and the claimed theorem fails.",
+      "defense": "Where the domain is a concrete type, a countermodel is a concrete element. Nonstandard models are not claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "minimal_counterexample",
+      "family": "method",
+      "term": "Minimal counterexample",
+      "aliases": [],
+      "definition": "A smallest or simplest counterexample. The lexicon ties it to proof by minimal counterexample.",
+      "defense": "Finite domains decide every element. The Collatz element lower bound is the minimality lemma the cycle theorem uses.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "infinite_descent",
+      "family": "method",
+      "term": "Infinite descent",
+      "aliases": [],
+      "definition": "The lexicon's name for the technique whose key step is a minimal counterexample.",
+      "defense": "Not used as a prose method. A dependency on a descent lemma is either kernel-checked or marked open if not reimplemented.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "proof_by_minimal_counterexample",
+      "family": "method",
+      "term": "Proof by minimal counterexample",
+      "aliases": [],
+      "definition": "Assume a counterexample, pass to a least one, and derive a contradiction.",
+      "defense": "Separate from the object 'minimal counterexample'. HumanLean does not accept this pattern unless the kernel checks it.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "certificate_of_nonexistence",
+      "family": "method",
+      "term": "Certificate of non-existence",
+      "aliases": [],
+      "definition": "Data that lets someone else check that no solution exists.",
+      "defense": "A kernel-checked proof of a universal claim is that certificate for its domain. Conditional claims say so.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "refutation_certificate",
+      "family": "method",
+      "term": "Refutation certificate",
+      "aliases": [],
+      "definition": "The lexicon's other name for a machine-checkable disproof.",
+      "defense": "The bounty is the slot where a refutation certificate would land. None is shipped.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "unsatisfiability",
+      "family": "method",
+      "term": "Unsatisfiability (UNSAT)",
+      "aliases": [],
+      "definition": "A set of constraints cannot hold simultaneously.",
+      "defense": "Finite Boolean claims are decided by the kernel. No DRAT or LRAT proof is produced.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "inconsistency",
+      "family": "foundations",
+      "term": "Inconsistency",
+      "aliases": [],
+      "definition": "A system proves both P and \u00acP.",
+      "defense": "The axiom audit lists axioms. It does not prove Lean consistent.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "nonconstructive_disproof",
+      "family": "method",
+      "term": "Non-constructive disproof",
+      "aliases": [],
+      "definition": "A proof that a counterexample exists somewhere without exhibiting it.",
+      "defense": "The lexicon warns against witness-free disproofs. The bounty demands an existence proof the kernel can check; we do not supply a non-constructive disproof of Collatz.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "degenerate_case",
+      "family": "object",
+      "term": "Degenerate case",
+      "aliases": [],
+      "definition": "A limit where an object collapses, such as a triangle of area zero, and formulas break unless excluded.",
+      "defense": "Degenerate inputs that sit in the statement are hypotheses or tested endpoints, not silent omissions.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "obstruction",
+      "family": "method",
+      "term": "Obstruction",
+      "aliases": [],
+      "definition": "An algebraic or topological quantity whose being nonzero rules a construction out.",
+      "defense": "The Collatz obstruction is the Farey inequality. Toy claims do not use an obstruction.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "blow_up",
+      "family": "method",
+      "term": "Blow-up",
+      "aliases": [],
+      "definition": "A solution becoming infinite in finite time, used as a disproof of global smoothness.",
+      "defense": "None of these statements is a PDE existence theorem.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "singularity",
+      "family": "method",
+      "term": "Singularity",
+      "aliases": [],
+      "definition": "The lexicon's pair-term for blow-up.",
+      "defense": "Separate entry. No division by zero and no singular limit is in the certified statements.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "no_go_theorem",
+      "family": "method",
+      "term": "No-go theorem",
+      "aliases": [],
+      "definition": "A theorem that an entire desired situation is impossible. The lexicon names Bell and Arrow.",
+      "defense": "HumanLean states no no-go theorem. Bell and Arrow are not results of this repo.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "impossibility_proof",
+      "family": "method",
+      "term": "Impossibility proof",
+      "aliases": [],
+      "definition": "A proof that a construction cannot be done under the stated rules, such as angle trisection by compass and straightedge.",
+      "defense": "The cycle bounds are lower bounds, not an impossibility proof of a nontrivial cycle, and not a proof of Collatz.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "resolution_refutation",
+      "family": "method",
+      "term": "Resolution refutation",
+      "aliases": [],
+      "definition": "A clause proof that ends in the empty clause.",
+      "defense": "Not produced. Finite checks are decide +kernel. A DRAT/LRAT pipeline is a roadmap item, not a result.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "falsifying_assignment",
+      "family": "method",
+      "term": "Falsifying assignment",
+      "aliases": [],
+      "definition": "A truth assignment that makes a Boolean formula false.",
+      "defense": "Perturbed Boolean statements are decided false: 2+2=5, the pigeon conjunction, a tampered Collatz mantissa.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "counter_assignment",
+      "family": "method",
+      "term": "Counter-assignment",
+      "aliases": [],
+      "definition": "The lexicon's other name for a falsifying assignment.",
+      "defense": "Separate entry, same decided examples.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "forcing",
+      "family": "foundations",
+      "term": "Forcing",
+      "aliases": [],
+      "definition": "Cohen's method of building a model where a statement fails, used to show unprovability from the axioms.",
+      "defense": "No forcing argument is claimed, and none of these statements is an independence result.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "invariant_obstruction",
+      "family": "method",
+      "term": "Invariant obstruction",
+      "aliases": [],
+      "definition": "An invariant whose value rules a deformation or construction out.",
+      "defense": "The Farey pair is the Collatz invariant obstruction. It is not a characteristic class.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "characteristic_class",
+      "family": "method",
+      "term": "Characteristic class",
+      "aliases": [],
+      "definition": "The lexicon's topological fingerprint: different fingerprints mean one space does not deform into the other.",
+      "defense": "No topological classification is claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "infeasibility_certificate",
+      "family": "method",
+      "term": "Infeasibility certificate",
+      "aliases": [],
+      "definition": "A certificate that a constraint system has no solution.",
+      "defense": "No linear program is solved here.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "farkas_lemma",
+      "family": "method",
+      "term": "Farkas' lemma",
+      "aliases": [],
+      "definition": "The lexicon's named source of infeasibility certificates for linear inequalities.",
+      "defense": "Separate from the generic certificate. Farkas is not invoked.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "discrepancy",
+      "family": "object",
+      "term": "Discrepancy",
+      "aliases": [],
+      "definition": "A measured failure of an object to meet an ideal pattern. Nonzero discrepancy disproves perfection.",
+      "defense": "No discrepancy bound is claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "defect",
+      "family": "object",
+      "term": "Defect",
+      "aliases": [],
+      "definition": "The lexicon's pair-term for discrepancy.",
+      "defense": "Separate entry. No defect statistic is claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "refutation_tree",
+      "family": "method",
+      "term": "Refutation tree",
+      "aliases": [],
+      "definition": "A branching case tree that is a disproof when every branch closes.",
+      "defense": "Not constructed. The pigeon proof is a finite case split checked by decide, not a tableau export.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "semantic_tableau",
+      "family": "method",
+      "term": "Semantic tableau",
+      "aliases": [],
+      "definition": "The lexicon's other name for a refutation tree.",
+      "defense": "Separate entry. No tableau is exported.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "witness_to_negation",
+      "family": "method",
+      "term": "Witness to a negation",
+      "aliases": [],
+      "definition": "A concrete object plus a proof that the predicate fails there. The constructive way to refute a universal claim.",
+      "defense": "Perturbed universals have witnesses: n = 1 for tripling, the always-false checker, distinct Fin values.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "inhabitation_of_bottom",
+      "family": "method",
+      "term": "Inhabitation of the bottom type",
+      "aliases": [],
+      "definition": "In Lean, Coq, or Agda, a term of P \u2192 False is a disproof of P.",
+      "defense": "Adversarial theorems are such terms for the perturbed statements. The bounty asks for one for the claim itself and does not contain it.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "bottom_type",
+      "family": "method",
+      "term": "Bottom type (\u22a5)",
+      "aliases": [],
+      "definition": "The empty type the lexicon calls Bottom, used as falsum in type-theoretic proof assistants.",
+      "defense": "Separate entry so \u22a5 is not folded into the inhabitation method. Lean's False is the type we use.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "negative_result",
+      "family": "status",
+      "term": "Negative result",
+      "aliases": [],
+      "definition": "A proof that a sought pattern or algorithm does not exist.",
+      "defense": "The cycle bounds are negative only about short cycles. They are not a negative result on Collatz itself.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "falsum",
+      "family": "method",
+      "term": "Falsum",
+      "aliases": [],
+      "definition": "The lexicon's name for a statement false under every interpretation, the end of a classical contradiction.",
+      "defense": "We do not derive an unconditional falsum. sorryAx is rejected so a fake falsum cannot hide in a hole.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "contradictory_proposition",
+      "family": "object",
+      "term": "Contradictory proposition",
+      "aliases": [],
+      "definition": "One of a pair of statements whose truth values are opposites.",
+      "defense": "The bounty is the contradictory of the claim. It is stated and unproved.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "antilogous_proposition",
+      "family": "object",
+      "term": "Antilogous proposition",
+      "aliases": [],
+      "definition": "The lexicon's classical name for the other side of a contradictory pair.",
+      "defense": "Separate entry. Same bounty.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "counter_instance",
+      "family": "object",
+      "term": "Counter-instance",
+      "aliases": [],
+      "definition": "An older name for a counterexample to a universally quantified predicate.",
+      "defense": "Separate entry. Same search and kernel bar as counterexample.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "undecidable_statement",
+      "family": "foundations",
+      "term": "Undecidable statement",
+      "aliases": [],
+      "definition": "A statement the lexicon says cannot be proved or refuted from the stated rules.",
+      "defense": "No undecidability theorem is claimed. Collatz is not labeled undecidable.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "independent_statement",
+      "family": "foundations",
+      "term": "Independent statement",
+      "aliases": [],
+      "definition": "The lexicon's example is the Continuum Hypothesis: true in some models, false in others.",
+      "defense": "No independence from ZFC or from Lean's axioms is claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "continuum_hypothesis",
+      "family": "case_study",
+      "term": "Continuum hypothesis",
+      "aliases": [],
+      "definition": "The lexicon's example of an independent statement.",
+      "defense": "Not a claim of this repository.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "barrier_theorem",
+      "family": "barrier",
+      "term": "Barrier theorem",
+      "aliases": [],
+      "definition": "A result that a family of proof methods cannot solve a problem.",
+      "defense": "No barrier theorem is formalized here. Hard-problem claims must say which barriers they do not cross.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "relativization_barrier",
+      "family": "barrier",
+      "term": "Relativization barrier",
+      "aliases": [],
+      "definition": "Baker\u2013Gill\u2013Solovay: diagonalization relativizes, and oracles exist on both sides of P versus NP, so diagonalization will not settle it.",
+      "defense": "These claims do not use diagonalization and do not claim to separate P from NP.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "natural_proofs_barrier",
+      "family": "barrier",
+      "term": "Natural proofs barrier",
+      "aliases": [],
+      "definition": "Razborov\u2013Rudich: natural combinatorial proofs of circuit lower bounds would break one-way functions.",
+      "defense": "No circuit lower bound is claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "algebrization_barrier",
+      "family": "barrier",
+      "term": "Algebrization barrier",
+      "aliases": [],
+      "definition": "Aaronson\u2013Wigderson: arithmetization does not by itself escape the relativization barrier for P versus NP.",
+      "defense": "No arithmetization of a complexity class is claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "conditional_lower_bound",
+      "family": "barrier",
+      "term": "Conditional lower bound",
+      "aliases": [],
+      "definition": "A theorem of the form 'a fast algorithm for X would refute a named hypothesis'.",
+      "defense": "The Barina bound is conditional on hver, which is a verification hypothesis, not SETH. It is labeled conditional.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "seth",
+      "family": "barrier",
+      "term": "SETH-hardness",
+      "aliases": [],
+      "definition": "The lexicon's example of a conditional lower bound from the Strong Exponential Time Hypothesis.",
+      "defense": "SETH is not assumed and not concluded.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "neuro_symbolic_search",
+      "family": "tool",
+      "term": "Neuro-symbolic counterexample search",
+      "aliases": [],
+      "definition": "The lexicon's picture of an LLM proposing patterns and a SAT or SMT solver checking them, including against Erd\u0151s problems.",
+      "defense": "Not run. A kernel proof is not a substitute search log, and a missing search is recorded as open where a search could still matter.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "proof_assistant_formalization",
+      "family": "tool",
+      "term": "Proof-assistant formalization",
+      "aliases": [],
+      "definition": "Translating a proof into Lean, Coq, or Isabelle so a kernel can find a hidden gap.",
+      "defense": "The certified claims are Lean 4 formalizations on v4.35.0. That is the defense, not an independent second kernel.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "lean4",
+      "family": "tool",
+      "term": "Lean 4",
+      "aliases": [],
+      "definition": "The proof assistant named in the lexicon and pinned in this repository.",
+      "defense": "lean-toolchain is leanprover/lean4:v4.35.0. lake build runs that kernel.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "coq",
+      "family": "tool",
+      "term": "Coq",
+      "aliases": [],
+      "definition": "A proof assistant the lexicon names beside Lean.",
+      "defense": "Not used. A Coq check is not claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "isabelle",
+      "family": "tool",
+      "term": "Isabelle",
+      "aliases": [],
+      "definition": "A proof assistant the lexicon names beside Lean.",
+      "defense": "Not used.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "agda",
+      "family": "tool",
+      "term": "Agda",
+      "aliases": [],
+      "definition": "Named in the lexicon next to bottom-type inhabitation.",
+      "defense": "Not used.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "alphaevolve",
+      "family": "tool",
+      "term": "AlphaEvolve / RL refutation",
+      "aliases": [],
+      "definition": "The lexicon's name for training a searcher that is rewarded for pushing a construction toward breaking a bound.",
+      "defense": "Not run.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "sat_smt",
+      "family": "tool",
+      "term": "SAT/SMT solver",
+      "aliases": [],
+      "definition": "The checking half of the lexicon's neuro-symbolic picture.",
+      "defense": "Not run. decide +kernel is not a SAT solver and does not emit DRAT.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "frontiermath",
+      "family": "tool",
+      "term": "Epoch AI FrontierMath",
+      "aliases": [],
+      "definition": "A benchmark the lexicon cites for frontier automated disproof. The citation URLs are not API-verified here.",
+      "defense": "Not used, and not a dependency of any claim.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "blow_up_criteria",
+      "family": "method",
+      "term": "Blow-up criteria",
+      "aliases": [],
+      "definition": "The lexicon's Navier\u2013Stokes weapon: a finite-time blow-up would refute global smoothness.",
+      "defense": "Not a fluid-dynamics claim.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "zero_free_region",
+      "family": "method",
+      "term": "Zero-free region",
+      "aliases": [],
+      "definition": "A region of the complex plane with no zeta zeros. The lexicon ties it to attacks on the Riemann hypothesis.",
+      "defense": "Not an analytic-number-theory claim.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "off_line_zero",
+      "family": "object",
+      "term": "Off-line zero",
+      "aliases": [],
+      "definition": "A nontrivial zeta zero whose real part is not 1/2. One such zero would disprove the Riemann hypothesis.",
+      "defense": "Not claimed, and no zero was computed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "independence_zfc",
+      "family": "foundations",
+      "term": "Independence (ZFC)",
+      "aliases": [],
+      "definition": "Unprovability and unrefutability from the Zermelo\u2013Fraenkel axioms with choice.",
+      "defense": "Not claimed. The Lean axiom audit is not a ZFC independence proof.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "minimal_criminal",
+      "family": "method",
+      "term": "Minimal criminal",
+      "aliases": [],
+      "definition": "The lexicon's graph-theory name for a least counterexample, associated with the Four Color Theorem.",
+      "defense": "Not the method of these proofs. The Collatz element bound is a different lemma and is named as such.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "minimal_counterexample_induction",
+      "family": "method",
+      "term": "Minimal counterexample induction",
+      "aliases": [],
+      "definition": "Assume a least failure and derive that it cannot be least.",
+      "defense": "Not the written method of the toy proofs. Not claimed as a formalized scheme for Collatz.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "proof_theory",
+      "family": "field",
+      "term": "Proof theory and metamathematics",
+      "aliases": [],
+      "definition": "The lexicon's name for mathematics about proofs: how strong a disproof has to be, and what is unsolvable.",
+      "defense": "This repository is a certificate system, not a contribution to proof theory.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "metamathematics",
+      "family": "field",
+      "term": "Metamathematics",
+      "aliases": [],
+      "definition": "Listed with proof theory in the lexicon. Kept separate so the name is not dropped.",
+      "defense": "No metamathematical completeness or ordinal analysis is claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "reverse_mathematics",
+      "family": "field",
+      "term": "Reverse mathematics",
+      "aliases": [],
+      "definition": "Starting from a theorem and finding the weakest axioms that prove it.",
+      "defense": "The hypothesis table records which named hypotheses are used. It is not a reverse-mathematics calibration.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "computability_theory",
+      "family": "field",
+      "term": "Computability theory",
+      "aliases": [],
+      "definition": "The lexicon's field for what is solvable at all.",
+      "defense": "No computability classification of Collatz is claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "complexity_theory",
+      "family": "field",
+      "term": "Complexity theory",
+      "aliases": [],
+      "definition": "The lexicon's field for barriers and speed limits of algorithms.",
+      "defense": "No complexity separation is claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "automated_reasoning",
+      "family": "field",
+      "term": "Automated reasoning and formal verification",
+      "aliases": [],
+      "definition": "The lexicon's field for Lean and SAT solvers used to hunt counterexamples and gaps.",
+      "defense": "HumanLean is a small piece of that practice. It does not claim a new automated-reasoning theorem.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "russell_paradox",
+      "family": "case_study",
+      "term": "Russell's paradox",
+      "aliases": [],
+      "definition": "The lexicon's 1901 counterexample to Frege's comprehension: the set of sets that do not contain themselves.",
+      "defense": "Not an attack on these statements. It is why the checker-trust and foundation entries stay honest about what we did not prove.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "barber_paradox",
+      "family": "case_study",
+      "term": "Barber paradox",
+      "aliases": [],
+      "definition": "The lexicon's telling of Russell's paradox: a barber who shaves exactly those who do not shave themselves.",
+      "defense": "Illustration only. Not a claim.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "frege_basic_laws",
+      "family": "case_study",
+      "term": "Frege's Basic Laws",
+      "aliases": [],
+      "definition": "The lexicon's account of Frege receiving Russell's letter as volume 2 went to press, and the appendix on a shaken foundation.",
+      "defense": "The quoted appendix sentence is agent-asserted from the lexicon, not checked against a critical edition.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "foundational_crisis",
+      "family": "case_study",
+      "term": "Foundational crisis",
+      "aliases": [],
+      "definition": "The lexicon's name for the aftermath: naive comprehension replaced by ZFC.",
+      "defense": "Historical frame. These claims are not a foundation.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "zfc",
+      "family": "foundations",
+      "term": "ZFC",
+      "aliases": [],
+      "definition": "Zermelo\u2013Fraenkel set theory with choice, which the lexicon presents as the repair for naive comprehension.",
+      "defense": "Lean's kernel is not identified with a particular ZFC formalization here.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "goedel_incompleteness",
+      "family": "case_study",
+      "term": "G\u00f6del's incompleteness theorems",
+      "aliases": [],
+      "definition": "The lexicon's 1931 theorems, described there as showing mathematics cannot be complete in the stated sense. That description is agent-asserted.",
+      "defense": "Not a result of this repository, and not a license to call Collatz undecidable.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "fermat_numbers",
+      "family": "case_study",
+      "term": "Fermat numbers",
+      "aliases": [],
+      "definition": "The lexicon says 2^5+1 = 33 is composite and thereby disproves Fermat's conjecture on 2^(2^n)+1. That inference is wrong. See the erratum file.",
+      "defense": "The arithmetic of 33 and of F5 = 641 \u00d7 6700417 is checked. The historical sentence is not used as a premise of any claim.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "bell_theorem",
+      "family": "case_study",
+      "term": "Bell's theorem",
+      "aliases": [],
+      "definition": "The lexicon's example of a no-go theorem.",
+      "defense": "Not proved here and not a dependency.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "arrow_theorem",
+      "family": "case_study",
+      "term": "Arrow's impossibility theorem",
+      "aliases": [],
+      "definition": "The lexicon's other example of a no-go theorem.",
+      "defense": "Not proved here and not a dependency.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "angle_trisection",
+      "family": "case_study",
+      "term": "Angle trisection",
+      "aliases": [],
+      "definition": "The lexicon's example of an impossibility proof: trisecting an arbitrary angle with compass and straightedge.",
+      "defense": "Not a claim.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "four_color",
+      "family": "case_study",
+      "term": "Four Color Theorem",
+      "aliases": [],
+      "definition": "The lexicon's home for the phrase minimal criminal.",
+      "defense": "Not a claim, and not the method of the cycle bound.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "baker_gill_solovay",
+      "family": "case_study",
+      "term": "Baker\u2013Gill\u2013Solovay",
+      "aliases": [],
+      "definition": "The lexicon's citation for the relativization barrier. The URLs are not API-verified.",
+      "defense": "Named so the barrier entry has a source. Not a dependency.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "razborov_rudich",
+      "family": "case_study",
+      "term": "Razborov\u2013Rudich",
+      "aliases": [],
+      "definition": "The lexicon's citation for natural proofs.",
+      "defense": "Not a dependency.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "aaronson_wigderson",
+      "family": "case_study",
+      "term": "Aaronson\u2013Wigderson",
+      "aliases": [],
+      "definition": "The lexicon's citation for algebrization.",
+      "defense": "Not a dependency.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "erdos_problems",
+      "family": "case_study",
+      "term": "Erd\u0151s problems",
+      "aliases": [],
+      "definition": "The lexicon's example target of neuro-symbolic counterexample search.",
+      "defense": "Not attacked here.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "navier_stokes",
+      "family": "case_study",
+      "term": "Navier\u2013Stokes",
+      "aliases": [],
+      "definition": "The lexicon's example of a blow-up criterion.",
+      "defense": "Not a claim.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "riemann_hypothesis",
+      "family": "case_study",
+      "term": "Riemann hypothesis",
+      "aliases": [],
+      "definition": "The lexicon's example of an off-line zero as a one-point disproof.",
+      "defense": "Not a claim.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "p_vs_np",
+      "family": "case_study",
+      "term": "P versus NP",
+      "aliases": [],
+      "definition": "The lexicon's running example for barrier theorems.",
+      "defense": "Not a claim.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "erratum",
+      "family": "publishing",
+      "term": "Erratum",
+      "aliases": [],
+      "definition": "A publisher or printer correction that does not change the mathematics. Plural errata. Not a disproof.",
+      "defense": "Crossref update and relation fields are watched. A fatal logic error is not to be laundered as an erratum.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "errata",
+      "family": "publishing",
+      "term": "Errata",
+      "aliases": [],
+      "definition": "The plural the lexicon pairs with erratum.",
+      "defense": "Separate entry. Same watch.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "corrigendum",
+      "family": "publishing",
+      "term": "Corrigendum",
+      "aliases": [],
+      "definition": "An author correction that does not ruin the main conclusion. Plural corrigenda.",
+      "defense": "Watched via Crossref. A disproof of a main theorem is a retraction, not a corrigendum.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "corrigenda",
+      "family": "publishing",
+      "term": "Corrigenda",
+      "aliases": [],
+      "definition": "The plural.",
+      "defense": "Separate entry. Same watch.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "addendum",
+      "family": "publishing",
+      "term": "Addendum",
+      "aliases": [],
+      "definition": "Material added after publication that is not an error fix. Plural addenda.",
+      "defense": "Watched. An addendum that changes a used statement is a blast-radius event.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "addenda",
+      "family": "publishing",
+      "term": "Addenda",
+      "aliases": [],
+      "definition": "The plural.",
+      "defense": "Separate entry. Same watch.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "expression_of_concern",
+      "family": "publishing",
+      "term": "Expression of concern",
+      "aliases": [],
+      "definition": "An editor's warning that a paper is under investigation.",
+      "defense": "Watched via Crossref relations. Absence in one snapshot is not a permanent clean bill.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "retraction",
+      "family": "publishing",
+      "term": "Retraction",
+      "aliases": [],
+      "definition": "Withdrawal of a paper because a fatal flaw or a disproof destroyed the main result.",
+      "defense": "Watched. An accepted narrative attack downgrades the claim instead of being answered with an erratum.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "emendation",
+      "family": "publishing",
+      "term": "Emendation",
+      "aliases": [],
+      "definition": "A scholarly restoration of what an author is thought to have meant in a corrupted text.",
+      "defense": "We do not emend the lexicon. The 2^5+1 mistake is annotated beside it.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "sic",
+      "family": "publishing",
+      "term": "Sic",
+      "aliases": [],
+      "definition": "A mark that a peculiarity was in the quoted source.",
+      "defense": "The lexicon is quoted byte-for-byte. The erratum file is the sic, outside his text.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "stet",
+      "family": "publishing",
+      "term": "Stet",
+      "aliases": [],
+      "definition": "An instruction to let a challenged reading stand.",
+      "defense": "Nothing in a claim history is stetted by deletion. Corrections are appended.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "dele",
+      "family": "publishing",
+      "term": "Dele",
+      "aliases": [],
+      "definition": "A proofreader's delete mark.",
+      "defense": "Claim history is append-only. Records are not deleted.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "rectification",
+      "family": "publishing",
+      "term": "Rectification",
+      "aliases": [],
+      "definition": "A formal correction of a record so it matches the intent.",
+      "defense": "A rectification of a certificate is a new stamped history record, not a silent rewrite.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "exoneration",
+      "family": "rhetoric",
+      "term": "Exoneration",
+      "aliases": [],
+      "definition": "Clearing a theory after a failed disproof.",
+      "defense": "Surviving a listed check is not exoneration. The status word is unrefuted, and it is not a guarantee.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "vindication",
+      "family": "rhetoric",
+      "term": "Vindication",
+      "aliases": [],
+      "definition": "The lexicon's pair-term for exoneration.",
+      "defense": "Separate entry. Same refusal to upgrade a survived check into vindication.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "fuzzing",
+      "family": "cs",
+      "term": "Fuzzing",
+      "aliases": [],
+      "definition": "Throwing malformed inputs at a program to hunt a counterexample.",
+      "defense": "No fuzzer was run. Finite searches are enumerated ranges, not fuzz campaigns.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "regression",
+      "family": "cs",
+      "term": "Regression",
+      "aliases": [],
+      "definition": "A previously working check that breaks after a change.",
+      "defense": "Unit tests and lake build are the regression gate for this revision.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "deprecation",
+      "family": "cs",
+      "term": "Deprecation",
+      "aliases": [],
+      "definition": "Marking a feature unsafe to rely on. The lexicon calls it a soft retraction.",
+      "defense": "No certified claim is deprecated. A future deprecation has to be an appended history record.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "hotfix",
+      "family": "cs",
+      "term": "Hotfix",
+      "aliases": [],
+      "definition": "A rapid fix to a live flaw. The lexicon compares it to a corrigendum.",
+      "defense": "No hotfix is claimed. A repair would be a new commit and a new certificate, with the old one left in history.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "patch",
+      "family": "cs",
+      "term": "Patch",
+      "aliases": [],
+      "definition": "The lexicon's pair-term for hotfix.",
+      "defense": "Separate entry. Same rule.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "invariant",
+      "family": "cs",
+      "term": "Invariant",
+      "aliases": [],
+      "definition": "A condition that must hold in every state. A state where it fails disproves the algorithm.",
+      "defense": "The Collatz Farey inequality is the invariant that is checked. Toy claims are equations, not state machines.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "undefined_behavior",
+      "family": "cs",
+      "term": "Undefined behavior",
+      "aliases": [],
+      "definition": "An input, such as division by zero, on which the language makes no promise.",
+      "defense": "The certified statements do not divide. Nat and Int operations used here are defined.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "falsifiability",
+      "family": "philosophy",
+      "term": "Falsifiability",
+      "aliases": [],
+      "definition": "Popper's requirement: a claim is scientific only if some observation could refute it. The attribution is agent-asserted.",
+      "defense": "Every claim names the observation and the command. That is the falsifiability record.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "anomaly",
+      "family": "philosophy",
+      "term": "Anomaly",
+      "aliases": [],
+      "definition": "An observation that does not fit the current theory.",
+      "defense": "These claims are not experimental series. An anomalous cycle would be a counterexample, which is a different entry.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "paradigm_shift",
+      "family": "philosophy",
+      "term": "Paradigm shift",
+      "aliases": [],
+      "definition": "The lexicon's name for discarding a worldview after enough anomalies.",
+      "defense": "Not claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "null_hypothesis",
+      "family": "philosophy",
+      "term": "Null hypothesis",
+      "aliases": [],
+      "definition": "The default 'nothing special' assumption a statistical test tries to reject.",
+      "defense": "No statistical test is claimed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "type_i_error",
+      "family": "philosophy",
+      "term": "Type I error",
+      "aliases": [],
+      "definition": "Rejecting a true null: a false positive.",
+      "defense": "No statistical test is claimed, so no Type I rate is stated.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "type_ii_error",
+      "family": "philosophy",
+      "term": "Type II error",
+      "aliases": [],
+      "definition": "Failing to reject a false null: a false negative.",
+      "defense": "No statistical test is claimed, so no power is stated.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "palimpsest",
+      "family": "archival",
+      "term": "Palimpsest",
+      "aliases": [],
+      "definition": "A manuscript scraped and overwritten.",
+      "defense": "History is append-only so a claim is not overwritten.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "expurgation",
+      "family": "archival",
+      "term": "Expurgation",
+      "aliases": [],
+      "definition": "Cutting passages out before republication.",
+      "defense": "The lexicon is not expurgated. Claim records are not trimmed.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "bowdlerization",
+      "family": "archival",
+      "term": "Bowdlerization",
+      "aliases": [],
+      "definition": "Editing a text to remove what an editor finds improper. The lexicon names Thomas Bowdler. That attribution is agent-asserted.",
+      "defense": "Not done to the lexicon or to the formal statements.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "novation",
+      "family": "archival",
+      "term": "Novation",
+      "aliases": [],
+      "definition": "Replacing a flawed contract with a new valid one.",
+      "defense": "A revised claim is a new record that points at the old one, not a silent replacement.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "repudiation",
+      "family": "archival",
+      "term": "Repudiation",
+      "aliases": [],
+      "definition": "Rejecting the authority of a claim outright.",
+      "defense": "An accepted attack repudiates the affected scope and downgrades the honesty label.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "retractation",
+      "family": "archival",
+      "term": "Retractation",
+      "aliases": [],
+      "definition": "The lexicon's older word for retraction, tied to Augustine reviewing his own writings. The historical claim is agent-asserted.",
+      "defense": "Separate from journal retraction. A self-correction is an appended history record.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "kernel_bug",
+      "family": "checker",
+      "term": "Kernel soundness bug",
+      "aliases": [],
+      "definition": "A checker that accepts a false proof. lean4#14576, fixed in stable v4.32.2, is the recorded case. The nightly 4.34.0-2026-07-27 was vulnerable despite the higher version number.",
+      "defense": "The pin is v4.35.0. Pre-fix stables and pre-fix nightlies are refused. No second kernel was run, so this stays open.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "native_decide_extern",
+      "family": "checker",
+      "term": "native_decide / extern / implemented_by",
+      "aliases": [],
+      "definition": "Reductions that leave the kernel's checked fragment or add a trusted foreign implementation.",
+      "defense": "A comment-stripped scan fails the build's companion check if these tokens appear outside comments.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "custom_axioms",
+      "family": "checker",
+      "term": "Custom axioms",
+      "aliases": [],
+      "definition": "sorryAx, Lean.ofReduceBool, or any axiom outside propext, Classical.choice, and Quot.sound.",
+      "defense": "VerifyAxioms.lean locks #print axioms with #guard_msgs. The Collatz headlines were re-printed on v4.35.0.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "toolchain_tampering",
+      "family": "checker",
+      "term": "Toolchain tampering",
+      "aliases": [],
+      "definition": "A changed lean-toolchain file or a replaced compiler binary.",
+      "defense": "The toolchain file is hashed. The binary image is not pinned to a published tarball hash, so this stays open.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "certificate_tampering",
+      "family": "checker",
+      "term": "Certificate tampering",
+      "aliases": [],
+      "definition": "Editing a statement, a mantissa, or a certificate after the hash was taken.",
+      "defense": "The verifier recomputes the manifest. A tampered Collatz mantissa is a theorem that the checker returns false.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "stamp_forgery",
+      "family": "checker",
+      "term": "Timestamp forgery",
+      "aliases": [],
+      "definition": "An OpenTimestamps proof or an RFC 3161 token that does not cover this manifest.",
+      "defense": "Verification checks the digest inside the stamp. A missing stamp is pending, not a pass. Forgery that mismatches is a failure.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "numeric_certificate",
+      "family": "computation",
+      "term": "Numeric certificate error",
+      "aliases": [],
+      "definition": "A wrong mantissa, exponent, or Farey pair.",
+      "defense": "Python recomputes the four Collatz anchors and the exact 2^18 powers.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "overflow_off_by_one",
+      "family": "computation",
+      "term": "Overflow and off-by-one",
+      "aliases": [],
+      "definition": "A strictness bug or a fixed-width wrap.",
+      "defense": "Lean Nat is unbounded. The Collatz L = 2^18+1 identity is a theorem, and the 971 window is shown tight.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "replay_disagreement",
+      "family": "computation",
+      "term": "Second-language disagreement",
+      "aliases": [],
+      "definition": "An independent recomputation that does not match the certificate.",
+      "defense": "The replay must match. Disagreement fails verification.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "search_range_gap",
+      "family": "computation",
+      "term": "Search-range gap",
+      "aliases": [],
+      "definition": "A finite check that skips an endpoint, a residue, or a block.",
+      "defense": "Toy searches state their ranges. The Collatz 2^18 descent was not reimplemented in Python, so that dependency stays open.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "misquoted_theorem",
+      "family": "source",
+      "term": "Misquoted theorem number",
+      "aliases": [],
+      "definition": "Citing a numbered theorem the source does not contain.",
+      "defense": "971 and the Barina-scale bounds are attributed to the Lean theorems and the replay, not to a numbered theorem of Eliahou or Barina.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "agent_asserted_source",
+      "family": "source",
+      "term": "Agent-asserted source",
+      "aliases": [],
+      "definition": "An identification of a paper or a theorem that an agent wrote and an API did not confirm.",
+      "defense": "Lexicon URLs and the Euler-1732 attribution are agent-asserted. The match from Barina's abstract to the exact hypothesis hver is open.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "statement_fidelity",
+      "family": "proof_flaw",
+      "term": "Statement fidelity",
+      "aliases": [],
+      "definition": "The formal statement is not the English sentence a reader thinks was proved.",
+      "defense": "Each claim has a fidelity note. The comparator checks Challenge and Solution types agree.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "hidden_hypothesis",
+      "family": "proof_flaw",
+      "term": "Hidden or redundant hypothesis",
+      "aliases": [],
+      "definition": "A hypothesis the prose omits, or one the conclusion does not need.",
+      "defense": "Named hypotheses are in the type. Dropping hver on the toy conditional claim is false. Redundancy of Collatz hver is not proved.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "broken_lemma",
+      "family": "proof_flaw",
+      "term": "Broken lemma",
+      "aliases": [],
+      "definition": "A cited lemma is false, retracted, or not the lemma the proof uses.",
+      "defense": "Blast radius plus lake build. No known break. A future erratum propagates.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "strawman",
+      "family": "rhetoric",
+      "term": "Strawman",
+      "aliases": [],
+      "definition": "Refuting a weaker or different claim than the one stated.",
+      "defense": "The bounty is the negation of the formal statement, not of a caricature. The fidelity note is the check.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "debunking",
+      "family": "rhetoric",
+      "term": "Debunking",
+      "aliases": [],
+      "definition": "Exposing a popular claim as overstated.",
+      "defense": "Calling the cycle bound a proof of Collatz would be the overstatement. The claim text forbids that upgrade.",
+      "source_status": "agent-asserted"
+    },
+    {
+      "id": "impeachment",
+      "family": "rhetoric",
+      "term": "Impeachment of a source",
+      "aliases": [],
+      "definition": "Showing a witness or a citation is unreliable.",
+      "defense": "Agent-asserted identifications are already impeached to the status open. API-checked bibliographic records are not treated as full-text verification.",
+      "source_status": "agent-asserted"
+    }
+  ]
+}

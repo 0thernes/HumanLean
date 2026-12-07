@@ -1,0 +1,7 @@
+{
+  "id": "two-plus-two-eq-five",
+  "kind": "counterexample",
+  "status": "rebutted",
+  "summary": "The claim would be false if 2 + 2 were 5. It is not.",
+  "rebuttal_theorem": "HumanLean.Adversarial.not_two_plus_two_eq_five"
+}

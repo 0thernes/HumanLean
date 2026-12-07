@@ -1,0 +1,14 @@
+{
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "PalomarSolution",
+  "theorem_names": [
+    "HumanLean.Challenge.double_add",
+    "HumanLean.Challenge.two_plus_two",
+    "HumanLean.Challenge.pigeon",
+    "HumanLean.Challenge.pigeon_fun",
+    "HumanLean.Challenge.at_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "implementation_note": "HumanLean's structural comparator checks these names. The leanprover/comparator binary is not bundled; see docs/SIX_KERNELS.md."
+}

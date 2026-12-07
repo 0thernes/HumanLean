@@ -1,0 +1,7 @@
+{
+  "id": "swapped-bounds",
+  "kind": "counterexample",
+  "status": "rebutted",
+  "summary": "Swapping the bounds, two values forced equal in a three-element codomain, is a different and false statement.",
+  "rebuttal_theorem": "HumanLean.Adversarial.not_swapped_pigeon"
+}

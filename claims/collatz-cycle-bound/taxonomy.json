@@ -1,0 +1,730 @@
+{
+  "claim_id": "collatz-cycle-bound",
+  "classes": {
+    "disproof": {
+      "status": "not_applicable",
+      "reason": "Disproof is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "refutation": {
+      "status": "not_applicable",
+      "reason": "Refutation is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "rebuttal": {
+      "status": "not_applicable",
+      "reason": "Rebuttal is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "counterevidence": {
+      "status": "not_applicable",
+      "reason": "Counterevidence is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "falsification": {
+      "status": "survived",
+      "evidence": "Same named observation. The replay is the check we run.",
+      "check": "python3 -m humanlean falsify collatz-cycle-bound"
+    },
+    "confutation": {
+      "status": "not_applicable",
+      "reason": "Confutation is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "disproof_by_counterexample": {
+      "status": "survived",
+      "evidence": "A counterexample of the unconditional theorem is a positive nontrivial cycle with fewer than 971 odd steps or period under 1539. The kernel-checked theorem says there is none, given the 2^18 element lemma. The trivial cycle is excluded by hypothesis and is not banned by the certificate.",
+      "check": "FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_971_cf"
+    },
+    "counterexample": {
+      "status": "survived",
+      "evidence": "Same theorem. The bounty short_positive_cycle is that counterexample's existence, and it is open.",
+      "check": "bounty/CollatzRefutationChallenge.lean"
+    },
+    "disproof_by_contradiction": {
+      "status": "not_applicable",
+      "reason": "Disproof by contradiction is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "reductio_ad_absurdum": {
+      "status": "not_applicable",
+      "reason": "Reductio ad absurdum is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "proof_by_contradiction": {
+      "status": "not_applicable",
+      "reason": "Proof by contradiction is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "proof_of_negation": {
+      "status": "survived",
+      "evidence": "Tampered and swapped certificates are proofs of those Boolean negations. The negation of the bound is the open bounty.",
+      "check": "FormalAtlas.ContFracTests.adv_cf_tampered_mantissa"
+    },
+    "disproof_by_contrapositive": {
+      "status": "not_applicable",
+      "reason": "Disproof by contrapositive is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "fallacy": {
+      "status": "survived",
+      "evidence": "The prose says the bound is not a proof of Collatz, and the type agrees.",
+      "check": "claims/collatz-cycle-bound/STATEMENT_FIDELITY.md"
+    },
+    "sophism": {
+      "status": "survived",
+      "evidence": "The base is 3 in the certificate. The base-5 shape fails.",
+      "check": "HumanLean.Adversarial.cert_shape_fails_for_five"
+    },
+    "conjecture": {
+      "status": "survived",
+      "evidence": "The conjecture node is labeled conjectured and is not implied by either bound.",
+      "check": "graph/argument_graph.json"
+    },
+    "pathological_example": {
+      "status": "survived",
+      "evidence": "The shape a^306 < 2^485 fails for a = 5, by decide +kernel. Negative orbits are outside x > 0. This is not a full rerun of the argument on 5x+1.",
+      "check": "HumanLean.Adversarial.cert_shape_fails_for_five"
+    },
+    "monster": {
+      "status": "survived",
+      "evidence": "Same base-5 check. Not an enumeration of every monster.",
+      "check": "HumanLean.Adversarial.cert_shape_fails_for_five"
+    },
+    "edge_case": {
+      "status": "survived",
+      "evidence": "x > 0, x \u2260 1, x \u2260 2, d \u2265 1 are hypotheses. The trivial cycle is the edge that must not be excluded.",
+      "check": "FormalAtlas.ContFracTests.adv_cf_trivial_cycle_sandwich"
+    },
+    "corner_case": {
+      "status": "not_applicable",
+      "reason": "Corner case is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "vacuous_truth": {
+      "status": "open",
+      "note": "The unconditional side has tight witnesses (nv_cf_best_upper_tight, nv_cf_window_665). Satisfiability of hver is not proved in Lean. If hver were false the conditional bound would be vacuous, so it stays conditional and this class stays open."
+    },
+    "antinomy": {
+      "status": "not_applicable",
+      "reason": "Antinomy is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "paradox": {
+      "status": "not_applicable",
+      "reason": "Paradox is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "lemma": {
+      "status": "survived",
+      "evidence": "Named lemmas are nodes.",
+      "check": "graph/argument_graph.json"
+    },
+    "theorem": {
+      "status": "not_applicable",
+      "reason": "Theorem is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "corollary": {
+      "status": "not_applicable",
+      "reason": "Corollary is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "lemma_collapse": {
+      "status": "survived",
+      "evidence": "Tainting the 2^18 lemma or the Farey lemma flags both cycle claims. Tainting Barina flags only the conditional claim.",
+      "check": "python3 -m humanlean blast source:barina-2025"
+    },
+    "non_sequitur": {
+      "status": "survived",
+      "evidence": "lake build of the vendored project, including CollatzContFrac and its tests, succeeded on v4.35.0. The proofs were not edited.",
+      "check": "lake build in vendor/collatz-contfrac/atlas-lean"
+    },
+    "circular_reasoning": {
+      "status": "survived",
+      "evidence": "The 971 theorem does not assume every orbit reaches 1. That is hver, and it appears only on the conditional theorems.",
+      "check": "signature of collatz_nontrivial_cycle_odd_steps_ge_971_cf"
+    },
+    "petitio_principii": {
+      "status": "survived",
+      "evidence": "Same signature check.",
+      "check": "signature of collatz_nontrivial_cycle_odd_steps_ge_971_cf"
+    },
+    "countermodel": {
+      "status": "not_applicable",
+      "reason": "Countermodel is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "minimal_counterexample": {
+      "status": "survived",
+      "evidence": "The element lower bound lemma is the minimality fact the cycle theorem uses, and lake build checks it.",
+      "check": "FormalAtlas.collatz_nontrivial_cycle_elements_gt_2pow18"
+    },
+    "infinite_descent": {
+      "status": "open",
+      "note": "The element lower bound is a finite descent certificate inside the vendored proof. HumanLean did not re-derive that descent outside Lean."
+    },
+    "proof_by_minimal_counterexample": {
+      "status": "not_applicable",
+      "reason": "Proof by minimal counterexample is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "certificate_of_nonexistence": {
+      "status": "survived",
+      "evidence": "The unconditional theorem is a certificate of non-existence for short cycles under its hypotheses. The conditional theorem is a certificate only given hver.",
+      "check": "FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_971_cf"
+    },
+    "refutation_certificate": {
+      "status": "not_applicable",
+      "reason": "Refutation certificate is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "unsatisfiability": {
+      "status": "not_applicable",
+      "reason": "Unsatisfiability (UNSAT) is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "inconsistency": {
+      "status": "open",
+      "note": "The axiom audit lists axioms. It does not prove Lean consistent."
+    },
+    "nonconstructive_disproof": {
+      "status": "not_applicable",
+      "reason": "Non-constructive disproof is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "degenerate_case": {
+      "status": "survived",
+      "evidence": "The trivial cycle is the degenerate cycle. The certificate does not exclude it.",
+      "check": "FormalAtlas.ContFracTests.adv_cf_trivial_cycle_L1"
+    },
+    "obstruction": {
+      "status": "survived",
+      "evidence": "cf_best_upper_approx is the obstruction, and equality is attained at (485, 306).",
+      "check": "FormalAtlas.ContFracTests.nv_cf_best_upper_tight"
+    },
+    "blow_up": {
+      "status": "not_applicable",
+      "reason": "Blow-up is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "singularity": {
+      "status": "not_applicable",
+      "reason": "Singularity is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "no_go_theorem": {
+      "status": "not_applicable",
+      "reason": "No-go theorem is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "impossibility_proof": {
+      "status": "survived",
+      "evidence": "Read as a warning: we do not claim impossibility of every nontrivial cycle, only a lower bound.",
+      "check": "claims/collatz-cycle-bound/STATEMENT_FIDELITY.md"
+    },
+    "resolution_refutation": {
+      "status": "not_applicable",
+      "reason": "Resolution refutation is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "falsifying_assignment": {
+      "status": "survived",
+      "evidence": "One flipped mantissa makes the checker return false.",
+      "check": "FormalAtlas.ContFracTests.adv_cf_tampered_mantissa"
+    },
+    "counter_assignment": {
+      "status": "survived",
+      "evidence": "Swapping the Farey pair makes the checker return false.",
+      "check": "FormalAtlas.ContFracTests.adv_cf_swapped_pair"
+    },
+    "forcing": {
+      "status": "not_applicable",
+      "reason": "Forcing is not a result claimed here."
+    },
+    "invariant_obstruction": {
+      "status": "survived",
+      "evidence": "Same Farey obstruction. It is not a characteristic class.",
+      "check": "FormalAtlas.cf_best_upper_approx"
+    },
+    "characteristic_class": {
+      "status": "not_applicable",
+      "reason": "Characteristic class is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "infeasibility_certificate": {
+      "status": "not_applicable",
+      "reason": "Infeasibility certificate is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "farkas_lemma": {
+      "status": "not_applicable",
+      "reason": "Farkas' lemma is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "discrepancy": {
+      "status": "not_applicable",
+      "reason": "Discrepancy is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "defect": {
+      "status": "not_applicable",
+      "reason": "Defect is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "refutation_tree": {
+      "status": "not_applicable",
+      "reason": "Refutation tree is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "semantic_tableau": {
+      "status": "not_applicable",
+      "reason": "Semantic tableau is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "witness_to_negation": {
+      "status": "survived",
+      "evidence": "The trivial cycle is exhibited and shown not to be a witness against the bound. No short nontrivial cycle is exhibited.",
+      "check": "FormalAtlas.ContFracTests.adv_cf_trivial_cycle_L1"
+    },
+    "inhabitation_of_bottom": {
+      "status": "survived",
+      "evidence": "The tampered-mantissa theorem is a term of a false certificate. The bound's negation is not inhabited here.",
+      "check": "FormalAtlas.ContFracTests.adv_cf_tampered_mantissa"
+    },
+    "bottom_type": {
+      "status": "not_applicable",
+      "reason": "Bottom type (\u22a5) is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "negative_result": {
+      "status": "survived",
+      "evidence": "The result is negative about short cycles only. The fidelity note says so.",
+      "check": "claims/collatz-cycle-bound/STATEMENT_FIDELITY.md"
+    },
+    "falsum": {
+      "status": "not_applicable",
+      "reason": "Falsum is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "contradictory_proposition": {
+      "status": "not_applicable",
+      "reason": "Contradictory proposition is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "antilogous_proposition": {
+      "status": "not_applicable",
+      "reason": "Antilogous proposition is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "counter_instance": {
+      "status": "survived",
+      "evidence": "Same. No counter-instance is in hand.",
+      "check": "FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_971_cf"
+    },
+    "undecidable_statement": {
+      "status": "not_applicable",
+      "reason": "Undecidable statement is not a result claimed here."
+    },
+    "independent_statement": {
+      "status": "not_applicable",
+      "reason": "Independent statement is not a result claimed here."
+    },
+    "continuum_hypothesis": {
+      "status": "not_applicable",
+      "reason": "Continuum hypothesis is a story in the lexicon, not a premise of this claim."
+    },
+    "barrier_theorem": {
+      "status": "open",
+      "note": "No theorem here proves that the continued-fraction method cannot prove Collatz. The scope label says it does not. Scope labels are not barrier theorems."
+    },
+    "relativization_barrier": {
+      "status": "not_applicable",
+      "reason": "Relativization barrier does not apply to a Collatz cycle lower bound, and the claim does not say it sidesteps it."
+    },
+    "natural_proofs_barrier": {
+      "status": "not_applicable",
+      "reason": "Natural proofs barrier does not apply to a Collatz cycle lower bound, and the claim does not say it sidesteps it."
+    },
+    "algebrization_barrier": {
+      "status": "not_applicable",
+      "reason": "Algebrization barrier does not apply to a Collatz cycle lower bound, and the claim does not say it sidesteps it."
+    },
+    "conditional_lower_bound": {
+      "status": "survived",
+      "evidence": "The 2^71 bound is conditional on hver and labeled conditional. It is not a SETH reduction.",
+      "check": "FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_of_barina"
+    },
+    "seth": {
+      "status": "not_applicable",
+      "reason": "SETH-hardness does not apply to a Collatz cycle lower bound, and the claim does not say it sidesteps it."
+    },
+    "neuro_symbolic_search": {
+      "status": "open",
+      "note": "No LLM-plus-solver search for a short cycle was run. The Lean proof is why one is not expected; that expectation is not a search log."
+    },
+    "proof_assistant_formalization": {
+      "status": "survived",
+      "evidence": "The bound is a Lean 4.35.0 proof. One kernel.",
+      "check": "lake build"
+    },
+    "lean4": {
+      "status": "survived",
+      "evidence": "Both the root and the vendor pin v4.35.0, commit eb6cafb as reported by lean --version.",
+      "check": "lean-toolchain"
+    },
+    "coq": {
+      "status": "not_applicable",
+      "reason": "Coq is not the checker used for this claim."
+    },
+    "isabelle": {
+      "status": "not_applicable",
+      "reason": "Isabelle is not the checker used for this claim."
+    },
+    "agda": {
+      "status": "not_applicable",
+      "reason": "Agda is not the checker used for this claim."
+    },
+    "alphaevolve": {
+      "status": "open",
+      "note": "No reinforcement-learning search was run."
+    },
+    "sat_smt": {
+      "status": "not_applicable",
+      "reason": "SAT/SMT solver is not the checker used for this claim."
+    },
+    "frontiermath": {
+      "status": "not_applicable",
+      "reason": "Epoch AI FrontierMath is not the checker used for this claim."
+    },
+    "blow_up_criteria": {
+      "status": "not_applicable",
+      "reason": "Blow-up criteria is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "zero_free_region": {
+      "status": "not_applicable",
+      "reason": "Zero-free region is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "off_line_zero": {
+      "status": "not_applicable",
+      "reason": "Off-line zero is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "independence_zfc": {
+      "status": "not_applicable",
+      "reason": "Independence (ZFC) is not a result claimed here."
+    },
+    "minimal_criminal": {
+      "status": "not_applicable",
+      "reason": "Minimal criminal is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "minimal_counterexample_induction": {
+      "status": "not_applicable",
+      "reason": "Minimal counterexample induction is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "proof_theory": {
+      "status": "not_applicable",
+      "reason": "Proof theory and metamathematics is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "metamathematics": {
+      "status": "not_applicable",
+      "reason": "Metamathematics is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "reverse_mathematics": {
+      "status": "not_applicable",
+      "reason": "Reverse mathematics is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "computability_theory": {
+      "status": "not_applicable",
+      "reason": "Computability theory is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "complexity_theory": {
+      "status": "not_applicable",
+      "reason": "Complexity theory is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "automated_reasoning": {
+      "status": "not_applicable",
+      "reason": "Automated reasoning and formal verification is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "russell_paradox": {
+      "status": "not_applicable",
+      "reason": "Russell's paradox is a story in the lexicon, not a premise of this claim."
+    },
+    "barber_paradox": {
+      "status": "not_applicable",
+      "reason": "Barber paradox is a story in the lexicon, not a premise of this claim."
+    },
+    "frege_basic_laws": {
+      "status": "not_applicable",
+      "reason": "Frege's Basic Laws is a story in the lexicon, not a premise of this claim."
+    },
+    "foundational_crisis": {
+      "status": "not_applicable",
+      "reason": "Foundational crisis is a story in the lexicon, not a premise of this claim."
+    },
+    "zfc": {
+      "status": "not_applicable",
+      "reason": "ZFC is not a result claimed here."
+    },
+    "goedel_incompleteness": {
+      "status": "not_applicable",
+      "reason": "G\u00f6del's incompleteness theorems is a story in the lexicon, not a premise of this claim."
+    },
+    "fermat_numbers": {
+      "status": "survived",
+      "evidence": "The false inference in the lexicon is not a premise. The arithmetic erratum was checked.",
+      "check": "docs/source/ALEX_DISPROOF_LEXICON_ERRATUM.md"
+    },
+    "bell_theorem": {
+      "status": "not_applicable",
+      "reason": "Bell's theorem is a story in the lexicon, not a premise of this claim."
+    },
+    "arrow_theorem": {
+      "status": "not_applicable",
+      "reason": "Arrow's impossibility theorem is a story in the lexicon, not a premise of this claim."
+    },
+    "angle_trisection": {
+      "status": "not_applicable",
+      "reason": "Angle trisection is a story in the lexicon, not a premise of this claim."
+    },
+    "four_color": {
+      "status": "not_applicable",
+      "reason": "Four Color Theorem is a story in the lexicon, not a premise of this claim."
+    },
+    "baker_gill_solovay": {
+      "status": "not_applicable",
+      "reason": "Baker\u2013Gill\u2013Solovay is a story in the lexicon, not a premise of this claim."
+    },
+    "razborov_rudich": {
+      "status": "not_applicable",
+      "reason": "Razborov\u2013Rudich is a story in the lexicon, not a premise of this claim."
+    },
+    "aaronson_wigderson": {
+      "status": "not_applicable",
+      "reason": "Aaronson\u2013Wigderson is a story in the lexicon, not a premise of this claim."
+    },
+    "erdos_problems": {
+      "status": "not_applicable",
+      "reason": "Erd\u0151s problems is a story in the lexicon, not a premise of this claim."
+    },
+    "navier_stokes": {
+      "status": "not_applicable",
+      "reason": "Navier\u2013Stokes is a story in the lexicon, not a premise of this claim."
+    },
+    "riemann_hypothesis": {
+      "status": "not_applicable",
+      "reason": "Riemann hypothesis is a story in the lexicon, not a premise of this claim."
+    },
+    "p_vs_np": {
+      "status": "not_applicable",
+      "reason": "P versus NP is a story in the lexicon, not a premise of this claim."
+    },
+    "erratum": {
+      "status": "survived",
+      "evidence": "Stored Crossref records for the two DOIs had empty relation and update-to fields at certification. That is one snapshot.",
+      "check": "python3 -m humanlean watch"
+    },
+    "errata": {
+      "status": "survived",
+      "evidence": "Same snapshot.",
+      "check": "claims/collatz-cycle-bound/sources/eliahou-1993.crossref.json"
+    },
+    "corrigendum": {
+      "status": "survived",
+      "evidence": "No corrigendum relation in that snapshot.",
+      "check": "claims/collatz-cycle-bound/sources/eliahou-1993.crossref.json"
+    },
+    "corrigenda": {
+      "status": "survived",
+      "evidence": "Same snapshot.",
+      "check": "claims/collatz-cycle-bound/sources/eliahou-1993.crossref.json"
+    },
+    "addendum": {
+      "status": "survived",
+      "evidence": "No addendum relation in that snapshot.",
+      "check": "claims/collatz-cycle-bound/sources/barina-2025.crossref.json"
+    },
+    "addenda": {
+      "status": "survived",
+      "evidence": "Same snapshot.",
+      "check": "claims/collatz-cycle-bound/sources/barina-2025.crossref.json"
+    },
+    "expression_of_concern": {
+      "status": "survived",
+      "evidence": "No expression-of-concern relation in that snapshot. Crossref is not every editorial notice.",
+      "check": "claims/collatz-cycle-bound/sources/barina-2025.crossref.json"
+    },
+    "retraction": {
+      "status": "survived",
+      "evidence": "No retraction relation in that snapshot.",
+      "check": "claims/collatz-cycle-bound/sources/barina-2025.crossref.json"
+    },
+    "emendation": {
+      "status": "survived",
+      "evidence": "We did not rewrite his sentence.",
+      "check": "docs/source/ALEX_DISPROOF_LEXICON.txt"
+    },
+    "sic": {
+      "status": "survived",
+      "evidence": "The lexicon file is byte-for-byte. The correction sits beside it.",
+      "check": "docs/source/ALEX_DISPROOF_LEXICON_ERRATUM.md"
+    },
+    "stet": {
+      "status": "survived",
+      "evidence": "Crossref relations are stored for the cited DOIs. Other editorial marks are refused by append-only history rather than asserted as events.",
+      "check": "claims/collatz-cycle-bound/history.jsonl"
+    },
+    "dele": {
+      "status": "survived",
+      "evidence": "Crossref relations are stored for the cited DOIs. Other editorial marks are refused by append-only history rather than asserted as events.",
+      "check": "claims/collatz-cycle-bound/history.jsonl"
+    },
+    "rectification": {
+      "status": "survived",
+      "evidence": "Crossref relations are stored for the cited DOIs. Other editorial marks are refused by append-only history rather than asserted as events.",
+      "check": "claims/collatz-cycle-bound/history.jsonl"
+    },
+    "exoneration": {
+      "status": "not_applicable",
+      "reason": "Exoneration is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "vindication": {
+      "status": "not_applicable",
+      "reason": "Vindication is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "fuzzing": {
+      "status": "open",
+      "note": "No fuzzer was aimed at the certificate generator."
+    },
+    "regression": {
+      "status": "survived",
+      "evidence": "Unit tests and lake build are the regression gate for this revision.",
+      "check": "python3 -m unittest tests/test_humanlean.py"
+    },
+    "deprecation": {
+      "status": "not_applicable",
+      "reason": "Deprecation is a software-lifecycle event. This claim is not in that state."
+    },
+    "hotfix": {
+      "status": "not_applicable",
+      "reason": "Hotfix is a software-lifecycle event. This claim is not in that state."
+    },
+    "patch": {
+      "status": "not_applicable",
+      "reason": "Patch is a software-lifecycle event. This claim is not in that state."
+    },
+    "invariant": {
+      "status": "survived",
+      "evidence": "The Farey inequality is the invariant the window uses.",
+      "check": "FormalAtlas.cf_best_upper_approx"
+    },
+    "undefined_behavior": {
+      "status": "not_applicable",
+      "reason": "Undefined behavior is a software-lifecycle event. This claim is not in that state."
+    },
+    "falsifiability": {
+      "status": "survived",
+      "evidence": "A falsifier is an explicit short positive nontrivial cycle. The command that actually runs is the certificate replay, which is not that search.",
+      "check": "python3 -m humanlean falsify collatz-cycle-bound"
+    },
+    "anomaly": {
+      "status": "not_applicable",
+      "reason": "This claim is not a statistical or experimental series."
+    },
+    "paradigm_shift": {
+      "status": "not_applicable",
+      "reason": "This claim is not a statistical or experimental series."
+    },
+    "null_hypothesis": {
+      "status": "not_applicable",
+      "reason": "This claim is not a statistical or experimental series."
+    },
+    "type_i_error": {
+      "status": "not_applicable",
+      "reason": "This claim is not a statistical or experimental series."
+    },
+    "type_ii_error": {
+      "status": "not_applicable",
+      "reason": "This claim is not a statistical or experimental series."
+    },
+    "palimpsest": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "expurgation": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "bowdlerization": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "novation": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "repudiation": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "retractation": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "kernel_bug": {
+      "status": "open",
+      "note": "The pin is v4.35.0. Pre-fix stables and pre-fix nightlies are refused. No second kernel was run, so this stays open."
+    },
+    "native_decide_extern": {
+      "status": "survived",
+      "evidence": "Banned-token scan over the vendor and the root.",
+      "check": "python3 -m humanlean check-banned"
+    },
+    "custom_axioms": {
+      "status": "survived",
+      "evidence": "Re-printed axioms of the headlines are only propext, Classical.choice, and Quot.sound.",
+      "check": "claims/collatz-cycle-bound/logs/axioms.txt"
+    },
+    "toolchain_tampering": {
+      "status": "open",
+      "note": "The toolchain file is hashed. The binary image is not pinned to a published tarball hash, so this stays open."
+    },
+    "certificate_tampering": {
+      "status": "survived",
+      "evidence": "Manifest plus the tampered-mantissa theorem.",
+      "check": "python3 -m humanlean verify"
+    },
+    "stamp_forgery": {
+      "status": "open",
+      "note": "Verification checks the digest inside the stamp. A missing stamp is pending, not a pass. Forgery that mismatches is a failure."
+    },
+    "numeric_certificate": {
+      "status": "survived",
+      "evidence": "Replay matches all four anchors. Exact integers check the 2^18 powers.",
+      "check": "python3 -m humanlean replay"
+    },
+    "overflow_off_by_one": {
+      "status": "survived",
+      "evidence": "2^18+1 = 262145 is a theorem, and (1539, 971) still meets the sandwich, so the window is tight rather than slipped by one.",
+      "check": "HumanLean.Adversarial.successor_2pow18"
+    },
+    "replay_disagreement": {
+      "status": "survived",
+      "evidence": "Disagreement fails the verifier. This revision agrees.",
+      "check": "python3 -m humanlean replay"
+    },
+    "search_range_gap": {
+      "status": "open",
+      "note": "The Farey step has no per-length search gap. The 2^18 descent it depends on was kernel-checked and was not reimplemented in a second language."
+    },
+    "misquoted_theorem": {
+      "status": "survived",
+      "evidence": "The numbers are not attributed to a numbered theorem. Eliahou is cited as the method's literature without a theorem number, because none was extracted. Barina is cited for the abstract sentence.",
+      "check": "claims/collatz-cycle-bound/sources/barina-2025.crossref.json"
+    },
+    "agent_asserted_source": {
+      "status": "open",
+      "note": "Crossref's abstract of 10.1007/s11227-025-07337-0 says the verification limit is 2^71. The paper's exact checked set was not extracted from the full text, so identifying it with hver is still open."
+    },
+    "statement_fidelity": {
+      "status": "survived",
+      "evidence": "971 and 1539 match the unconditional conclusion. The larger pair matches the conditional conclusion. hver is named only there. Collatz is not the conclusion.",
+      "check": "claims/collatz-cycle-bound/STATEMENT_FIDELITY.md"
+    },
+    "hidden_hypothesis": {
+      "status": "survived",
+      "evidence": "hver, positivity, and the exclusion of 1 and 2 are in the type. Whether hver is redundant is not proved; it is not hidden.",
+      "check": "claims/collatz-cycle-bound/Challenge.lean"
+    },
+    "broken_lemma": {
+      "status": "survived",
+      "evidence": "Dependencies are in the graph and in the build. No break is known.",
+      "check": "graph/argument_graph.json"
+    },
+    "strawman": {
+      "status": "survived",
+      "evidence": "The bounty negates the formal bound, not a straw version of Collatz.",
+      "check": "bounty/CollatzRefutationChallenge.lean"
+    },
+    "debunking": {
+      "status": "survived",
+      "evidence": "The claim text refuses the popular upgrade from a cycle bound to a proof of Collatz.",
+      "check": "claims/collatz-cycle-bound/STATEMENT_FIDELITY.md"
+    },
+    "impeachment": {
+      "status": "open",
+      "note": "The bibliographic records were fetched. The full-text identification of hver was not, so the source is not fully impeached and not fully cleared."
+    }
+  }
+}

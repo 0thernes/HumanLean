@@ -1,0 +1,146 @@
+module
+
+-- SPDX-License-Identifier: MIT
+import Solution
+import NonVacuity
+import Adversarial
+
+/-!
+# VerifyAxioms — Explicit `#print axioms` Audit for All 118 Audited Declarations (`v0.10.0`)
+
+74 headline theorems (`Solution.lean`) + 20 non-vacuity witnesses (`NonVacuity.lean`) +
+24 adversarial false-variant refutations (`Adversarial.lean`) = 118 declarations.
+Every declaration must depend strictly on a subset of `{propext, Classical.choice, Quot.sound}`.
+-/
+
+#print axioms FormalAtlas.Challenge.thm_collatz_cylinder_affine_law
+#print axioms FormalAtlas.Challenge.thm_collatz_exact_intercept_law
+#print axioms FormalAtlas.Challenge.thm_terras_parity_word_bijection
+#print axioms FormalAtlas.Challenge.thm_collatz_descent_certificate_sound
+#print axioms FormalAtlas.Challenge.thm_collatz_no_finite_subcritical_cover
+#print axioms FormalAtlas.Challenge.thm_collatz_spine_ladder_identity
+#print axioms FormalAtlas.Challenge.thm_collatz_positivity_localization
+#print axioms FormalAtlas.Challenge.thm_collatz_epsilon_invariance_barrier
+#print axioms FormalAtlas.Challenge.thm_collatz_cycle_equation
+#print axioms FormalAtlas.Challenge.thm_collatz_parity_word_append
+#print axioms FormalAtlas.Challenge.thm_collatz_negative_cycles
+#print axioms FormalAtlas.Challenge.thm_collatz_zero_fixed_point
+#print axioms FormalAtlas.Challenge.thm_collatz_intercept_nonneg
+#print axioms FormalAtlas.Challenge.thm_collatz_parity_word_length
+#print axioms FormalAtlas.Challenge.thm_collatz_positive_cycle_has_odd_step
+#print axioms FormalAtlas.Challenge.thm_collatz_positive_cycle_intercept_pos
+#print axioms FormalAtlas.Challenge.thm_collatz_positive_cycle_subcritical
+#print axioms FormalAtlas.Challenge.thm_collatz_no_positive_cycle_d1
+#print axioms FormalAtlas.Challenge.thm_collatz_positive_cycle_one_odd
+#print axioms FormalAtlas.Challenge.thm_collatz_positive_cycle_two_odd
+#print axioms FormalAtlas.Challenge.thm_collatz_2adic_isometry
+#print axioms FormalAtlas.Challenge.thm_collatz_periodic_spine_congruence
+#print axioms FormalAtlas.Challenge.thm_collatz_odd_unit_lock_valuation_isometry
+#print axioms FormalAtlas.Challenge.thm_collatz_fine_wilf_spine_ceiling
+#print axioms FormalAtlas.Challenge.thm_collatz_trivial_cycle_orbit
+#print axioms FormalAtlas.Challenge.thm_collatz_no_nontrivial_positive_cycle_le_7
+#print axioms FormalAtlas.Challenge.thm_collatz_no_positive_cycle_odd_le_7
+#print axioms FormalAtlas.Challenge.thm_collatz_catalytic_reversible_cylinder
+#print axioms FormalAtlas.Challenge.thm_collatz_positive_cycle_three_odd
+#print axioms FormalAtlas.Challenge.thm_collatz_intercept_upper_bound
+#print axioms FormalAtlas.Challenge.thm_collatz_cycle_amplitude_ceiling
+#print axioms FormalAtlas.Challenge.thm_collatz_sign_conjugacy
+#print axioms FormalAtlas.Challenge.thm_collatz_mod3_chiral_asymmetry
+#print axioms FormalAtlas.Challenge.thm_collatz_intercept_not_div3
+#print axioms FormalAtlas.Challenge.thm_collatz_cycle_no_div3
+#print axioms FormalAtlas.Challenge.thm_collatz_positive_cycle_four_odd
+#print axioms FormalAtlas.Challenge.thm_collatz_cycle_product_identity
+#print axioms FormalAtlas.Challenge.thm_collatz_cycle_ratio_sandwich
+#print axioms FormalAtlas.Challenge.thm_collatz_descent_verified_le_2pow18
+#print axioms FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_2pow18
+#print axioms FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_odd_steps_ge_971
+#print axioms FormalAtlas.Challenge.thm_collatz_nontrivial_cycle_elements_gt_of_verified
+#print axioms FormalAtlas.Challenge.thm_collatz_cycle_sandwich_of_verified
+#print axioms FormalAtlas.Challenge.thm_erdos_straus_mordell_840
+#print axioms FormalAtlas.Challenge.thm_erdos_straus_multiplicative_closure
+#print axioms FormalAtlas.Challenge.thm_erdos_straus_mordell_exceptions_small
+#print axioms FormalAtlas.Challenge.thm_erdos_straus_symmetry
+#print axioms FormalAtlas.Challenge.thm_erdos_straus_all_le_30
+#print axioms FormalAtlas.Challenge.thm_lonely_runner_sharpness_all_n
+#print axioms FormalAtlas.Challenge.thm_lonely_runner_n1
+#print axioms FormalAtlas.Challenge.thm_lonely_runner_n2
+#print axioms FormalAtlas.Challenge.thm_lonely_runner_speed_scaling
+#print axioms FormalAtlas.Challenge.thm_lonely_runner_period_shift
+#print axioms FormalAtlas.Challenge.thm_lonely_runner_neg_time
+#print axioms FormalAtlas.Challenge.thm_lonely_runner_n3_nondiv4
+#print axioms FormalAtlas.Challenge.thm_lonely_runner_n3
+#print axioms FormalAtlas.Challenge.thm_brocard_brown_solutions
+#print axioms FormalAtlas.Challenge.thm_brocard_exhaustive_le_12
+#print axioms FormalAtlas.Challenge.thm_brocard_mod4_ge_4
+#print axioms FormalAtlas.Challenge.thm_brocard_exhaustive_le_15
+#print axioms FormalAtlas.Challenge.thm_brocard_not_div3_ge_3
+#print axioms FormalAtlas.Challenge.thm_brocard_mod10_ge_5
+#print axioms FormalAtlas.Challenge.thm_brocard_exhaustive_le_20
+#print axioms FormalAtlas.Challenge.thm_euclid_infinitely_many_primes
+#print axioms FormalAtlas.Challenge.thm_arbitrary_prime_gaps
+#print axioms FormalAtlas.Challenge.thm_prime_odd_ge_3
+#print axioms FormalAtlas.Challenge.thm_twin_prime_mod6
+#print axioms FormalAtlas.Challenge.thm_goldbach_even_le_100
+#print axioms FormalAtlas.Challenge.thm_goldbach_odd_binary_obstruction
+#print axioms FormalAtlas.Challenge.thm_goldbach_binary_fails_at_11
+#print axioms FormalAtlas.Challenge.thm_mersenne_exponent_prime
+#print axioms FormalAtlas.Challenge.thm_perfect_numbers_first_four
+#print axioms FormalAtlas.Challenge.thm_no_odd_perfect_le_100
+#print axioms FormalAtlas.Challenge.thm_euclid_even_perfect
+#print axioms FormalAtlas.Challenge.thm_euler_even_perfect_converse
+#print axioms FormalAtlas.Challenge.thm_euclid_euler_even_perfect_iff
+#print axioms FormalAtlas.Challenge.thm_mersenne_prime_divisor_congruence
+#print axioms FormalAtlas.Challenge.thm_ramsey_R33_upper
+#print axioms FormalAtlas.Challenge.thm_ramsey_R33_lower
+#print axioms FormalAtlas.Challenge.thm_ramsey_R34_upper
+#print axioms FormalAtlas.Challenge.thm_ramsey_R34_lower
+#print axioms FormalAtlas.NonVacuity.witness_descent_certificate
+#print axioms FormalAtlas.NonVacuity.witness_positivity_localization
+#print axioms FormalAtlas.NonVacuity.witness_subcritical_positive_cycle
+#print axioms FormalAtlas.NonVacuity.witness_erdos_straus_hypotheses
+#print axioms FormalAtlas.NonVacuity.witness_lonely_runner_concrete
+#print axioms FormalAtlas.NonVacuity.witness_brocard_non_solution
+#print axioms FormalAtlas.NonVacuity.witness_twin_primes_concrete
+#print axioms FormalAtlas.NonVacuity.witness_goldbach_100
+#print axioms FormalAtlas.NonVacuity.witness_mersenne_31
+#print axioms FormalAtlas.NonVacuity.witness_lonely_runner_n3_concrete
+#print axioms FormalAtlas.NonVacuity.witness_lonely_runner_n3_div4
+#print axioms FormalAtlas.NonVacuity.witness_euclid_perfect_28
+#print axioms FormalAtlas.NonVacuity.witness_mersenne_divisor_23_of_M11
+#print axioms FormalAtlas.NonVacuity.witness_collatz_two_odd_trivial_cycle
+#print axioms FormalAtlas.NonVacuity.witness_odd_unit_lock_fine_wilf
+#print axioms FormalAtlas.NonVacuity.witness_catalytic_cylinder
+#print axioms FormalAtlas.NonVacuity.witness_collatz_three_odd_trivial_cycle
+#print axioms FormalAtlas.NonVacuity.witness_collatz_intercept_bound_sharp
+#print axioms FormalAtlas.NonVacuity.witness_collatz_mod3_chiral_asymmetry
+#print axioms FormalAtlas.NonVacuity.witness_collatz_four_odd_trivial_cycle
+#print axioms FormalAtlas.NonVacuity.witness_collatz_product_identity_trivial
+#print axioms FormalAtlas.NonVacuity.witness_collatz_verified_hypothesis_B8
+#print axioms FormalAtlas.NonVacuity.witness_collatz_5x1_short_cycle
+#print axioms FormalAtlas.Adversarial.adv_erdos_straus_zero_denom_blocked
+#print axioms FormalAtlas.Adversarial.adv_erdos_straus_wrong_witness_refuted
+#print axioms FormalAtlas.Adversarial.adv_collatz_no_universal_descent_d1
+#print axioms FormalAtlas.Adversarial.adv_collatz_positivity_required_for_no_nontrivial_cycles
+#print axioms FormalAtlas.Adversarial.adv_collatz_positivity_converse_false
+#print axioms FormalAtlas.Adversarial.adv_lonely_runner_strict_threshold_fails
+#print axioms FormalAtlas.Adversarial.adv_lonely_runner_bad_time_refuted
+#print axioms FormalAtlas.Adversarial.adv_brocard_false_candidates_refuted
+#print axioms FormalAtlas.Adversarial.adv_non_primes_refuted
+#print axioms FormalAtlas.Adversarial.adv_mersenne_converse_false
+#print axioms FormalAtlas.Adversarial.adv_non_perfect_refuted
+#print axioms FormalAtlas.Adversarial.adv_twin_prime_mod6_needs_ge_4
+#print axioms FormalAtlas.Adversarial.adv_ramsey_R33_not_le_5
+#print axioms FormalAtlas.Adversarial.adv_goldbach_requires_even
+#print axioms FormalAtlas.Adversarial.adv_ramsey_R34_not_le_8
+#print axioms FormalAtlas.Adversarial.adv_collatz_no_d1_positive_fixed_point
+#print axioms FormalAtlas.Adversarial.adv_collatz_no_nontrivial_low_odd_cycle
+#print axioms FormalAtlas.Adversarial.adv_even_non_mersenne_not_perfect
+#print axioms FormalAtlas.Adversarial.adv_collatz_no_odd_period_le_7
+#print axioms FormalAtlas.Adversarial.adv_collatz_distinct_spines_bounded_v2
+#print axioms FormalAtlas.Adversarial.adv_collatz_no_nontrivial_three_odd_cycle
+#print axioms FormalAtlas.Adversarial.adv_collatz_intercept_bound_strict_false
+#print axioms FormalAtlas.Adversarial.adv_collatz_no_mult3_nonzero_cycle
+#print axioms FormalAtlas.Adversarial.adv_collatz_no_nontrivial_four_odd_cycle
+#print axioms FormalAtlas.Adversarial.adv_collatz_cycle_bound_needs_nontrivial
+#print axioms FormalAtlas.Adversarial.adv_collatz_odd_step_bound_needs_positivity
+#print axioms FormalAtlas.Adversarial.adv_collatz_odd_step_bound_fails_3nminus1

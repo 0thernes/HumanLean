@@ -1,0 +1,29 @@
+% HumanLean argument graph. Not a leanblueprint project.
+\section{Argument graph}
+\begin{itemize}
+\item \textbf{claim:arith-double} (proved).
+\item \textbf{claim:comb-pigeon} (proved).
+\item \textbf{claim:cond-checked} (conditional).
+\item \textbf{claim:collatz-971} (proved).
+\item \textbf{claim:collatz-barina} (conditional).
+\item \textbf{claim:collatz-conjecture} (conjectured).
+\item \textbf{hyp:checked-8} (hypothesis).
+\item \textbf{hyp:hver-2pow71} (hypothesis).
+\item \textbf{const:B} (constant).
+\item \textbf{lemma:elements-gt-2pow18} (lemma).
+\item \textbf{lemma:elements-gt-of-verified} (lemma).
+\item \textbf{lemma:cf_cycle_bound_of_cert} (lemma).
+\item \textbf{lemma:cf_best_upper_approx} (lemma).
+\item \textbf{source:eliahou-1993} (paper).
+\item \textbf{source:barina-2025} (paper).
+\item \textbf{toolchain:v4.35.0} (toolchain).
+\item \textbf{bug:lean4-14576} (erratum).
+\end{itemize}
+\section{Staircase}
+Computed rows agree with Lean anchors or the verifier fails. Computed is not a second proof.
+\begin{itemize}
+\item $B=2^{18}$: odd steps $\ge 971$, period $\ge 1539$ (proved).
+\item $B=2^{40}$: odd steps $\ge 10781274$, period $\ge 17087915$ (conditional).
+\item $B=2^{60}$: odd steps $\ge 397573379$, period $\ge 630138897$ (conditional).
+\item $B=2^{71}$: odd steps $\ge 72057431991$, period $\ge 114208327604$ (conditional).
+\end{itemize}

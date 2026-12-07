@@ -1,0 +1,14 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"type": "path",
+   "scope": "",
+   "name": "FormalAtlas",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "../vendor/collatz-contfrac/atlas-lean",
+   "copy": false,
+   "configFile": "lakefile.toml"}],
+ "name": "CollatzBounty",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

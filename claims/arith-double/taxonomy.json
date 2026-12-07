@@ -1,0 +1,702 @@
+{
+  "claim_id": "arith-double",
+  "classes": {
+    "disproof": {
+      "status": "not_applicable",
+      "reason": "Disproof is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "refutation": {
+      "status": "not_applicable",
+      "reason": "Refutation is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "rebuttal": {
+      "status": "not_applicable",
+      "reason": "Rebuttal is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "counterevidence": {
+      "status": "not_applicable",
+      "reason": "Counterevidence is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "falsification": {
+      "status": "survived",
+      "evidence": "The falsify command is that test.",
+      "check": "python3 -m humanlean falsify arith-double"
+    },
+    "confutation": {
+      "status": "not_applicable",
+      "reason": "Confutation is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "disproof_by_counterexample": {
+      "status": "survived",
+      "evidence": "No n in 0..5000 fails, and double_add is kernel-checked.",
+      "check": "python3 -m humanlean falsify arith-double"
+    },
+    "counterexample": {
+      "status": "survived",
+      "evidence": "Same search. A hit would be the counterexample.",
+      "check": "python3 -m humanlean falsify arith-double"
+    },
+    "disproof_by_contradiction": {
+      "status": "not_applicable",
+      "reason": "Disproof by contradiction is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "reductio_ad_absurdum": {
+      "status": "not_applicable",
+      "reason": "Reductio ad absurdum is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "proof_by_contradiction": {
+      "status": "not_applicable",
+      "reason": "Proof by contradiction is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "proof_of_negation": {
+      "status": "survived",
+      "evidence": "not_double_eq_triple is a term of the perturbed negation. The bounty not_double_add is unproved.",
+      "check": "HumanLean.Adversarial.not_double_eq_triple"
+    },
+    "disproof_by_contrapositive": {
+      "status": "not_applicable",
+      "reason": "Disproof by contrapositive is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "fallacy": {
+      "status": "survived",
+      "evidence": "The type is the sentence. There is no extra informal step.",
+      "check": "claims/arith-double/STATEMENT_FIDELITY.md"
+    },
+    "sophism": {
+      "status": "survived",
+      "evidence": "No division. The identity is kernel-checked.",
+      "check": "HumanLean.Arithmetic.double_add"
+    },
+    "conjecture": {
+      "status": "not_applicable",
+      "reason": "This statement is proved, and it is not offered as a former conjecture."
+    },
+    "pathological_example": {
+      "status": "not_applicable",
+      "reason": "Pathological example is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "monster": {
+      "status": "not_applicable",
+      "reason": "Monster is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "edge_case": {
+      "status": "survived",
+      "evidence": "n = 0 is inside the falsify range and the theorem.",
+      "check": "python3 -m humanlean falsify arith-double"
+    },
+    "corner_case": {
+      "status": "not_applicable",
+      "reason": "Corner case is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "vacuous_truth": {
+      "status": "survived",
+      "evidence": "No hypothesis. nv_double exhibits n = 2.",
+      "check": "HumanLean.NonVacuity.nv_double"
+    },
+    "antinomy": {
+      "status": "not_applicable",
+      "reason": "Antinomy is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "paradox": {
+      "status": "not_applicable",
+      "reason": "Paradox is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "lemma": {
+      "status": "not_applicable",
+      "reason": "Lemma is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "theorem": {
+      "status": "not_applicable",
+      "reason": "Theorem is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "corollary": {
+      "status": "survived",
+      "evidence": "two_plus_two is proved, not assumed from double_add.",
+      "check": "HumanLean.Arithmetic.two_plus_two"
+    },
+    "lemma_collapse": {
+      "status": "not_applicable",
+      "reason": "Lemma/theorem/corollary collapse is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "non_sequitur": {
+      "status": "survived",
+      "evidence": "lake build checks the proof term.",
+      "check": "lake build"
+    },
+    "circular_reasoning": {
+      "status": "survived",
+      "evidence": "The proof is omega, not an assumption of the theorem.",
+      "check": "HumanLean.Arithmetic.double_add"
+    },
+    "petitio_principii": {
+      "status": "survived",
+      "evidence": "Same as circular reasoning.",
+      "check": "HumanLean.Arithmetic.double_add"
+    },
+    "countermodel": {
+      "status": "not_applicable",
+      "reason": "Countermodel is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "minimal_counterexample": {
+      "status": "not_applicable",
+      "reason": "Minimal counterexample is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "infinite_descent": {
+      "status": "not_applicable",
+      "reason": "Infinite descent is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "proof_by_minimal_counterexample": {
+      "status": "not_applicable",
+      "reason": "Proof by minimal counterexample is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "certificate_of_nonexistence": {
+      "status": "survived",
+      "evidence": "double_add is a certificate that no counterexample exists in Nat.",
+      "check": "HumanLean.Arithmetic.double_add"
+    },
+    "refutation_certificate": {
+      "status": "not_applicable",
+      "reason": "Refutation certificate is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "unsatisfiability": {
+      "status": "not_applicable",
+      "reason": "Unsatisfiability (UNSAT) is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "inconsistency": {
+      "status": "open",
+      "note": "The axiom audit lists axioms. It does not prove Lean consistent."
+    },
+    "nonconstructive_disproof": {
+      "status": "not_applicable",
+      "reason": "Non-constructive disproof is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "degenerate_case": {
+      "status": "not_applicable",
+      "reason": "Degenerate case is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "obstruction": {
+      "status": "not_applicable",
+      "reason": "Obstruction is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "blow_up": {
+      "status": "not_applicable",
+      "reason": "Blow-up is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "singularity": {
+      "status": "not_applicable",
+      "reason": "Singularity is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "no_go_theorem": {
+      "status": "not_applicable",
+      "reason": "No-go theorem is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "impossibility_proof": {
+      "status": "not_applicable",
+      "reason": "Impossibility proof is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "resolution_refutation": {
+      "status": "not_applicable",
+      "reason": "Resolution refutation is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "falsifying_assignment": {
+      "status": "survived",
+      "evidence": "2 + 2 = 5 is decided false.",
+      "check": "HumanLean.Adversarial.not_two_plus_two_eq_five"
+    },
+    "counter_assignment": {
+      "status": "survived",
+      "evidence": "Same decided inequality.",
+      "check": "HumanLean.Adversarial.not_two_plus_two_eq_five"
+    },
+    "forcing": {
+      "status": "not_applicable",
+      "reason": "Forcing is not a result claimed here."
+    },
+    "invariant_obstruction": {
+      "status": "not_applicable",
+      "reason": "Invariant obstruction is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "characteristic_class": {
+      "status": "not_applicable",
+      "reason": "Characteristic class is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "infeasibility_certificate": {
+      "status": "not_applicable",
+      "reason": "Infeasibility certificate is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "farkas_lemma": {
+      "status": "not_applicable",
+      "reason": "Farkas' lemma is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "discrepancy": {
+      "status": "not_applicable",
+      "reason": "Discrepancy is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "defect": {
+      "status": "not_applicable",
+      "reason": "Defect is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "refutation_tree": {
+      "status": "not_applicable",
+      "reason": "Refutation tree is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "semantic_tableau": {
+      "status": "not_applicable",
+      "reason": "Semantic tableau is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "witness_to_negation": {
+      "status": "survived",
+      "evidence": "n = 1 witnesses the negation of the tripling perturbation.",
+      "check": "HumanLean.Adversarial.not_double_eq_triple"
+    },
+    "inhabitation_of_bottom": {
+      "status": "survived",
+      "evidence": "not_double_eq_triple inhabits the negation of the perturbed claim.",
+      "check": "HumanLean.Adversarial.not_double_eq_triple"
+    },
+    "bottom_type": {
+      "status": "not_applicable",
+      "reason": "Bottom type (\u22a5) is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "negative_result": {
+      "status": "not_applicable",
+      "reason": "Negative result is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "falsum": {
+      "status": "not_applicable",
+      "reason": "Falsum is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "contradictory_proposition": {
+      "status": "not_applicable",
+      "reason": "Contradictory proposition is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "antilogous_proposition": {
+      "status": "not_applicable",
+      "reason": "Antilogous proposition is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "counter_instance": {
+      "status": "survived",
+      "evidence": "Same search, read as a counter-instance of the universal formula.",
+      "check": "python3 -m humanlean falsify arith-double"
+    },
+    "undecidable_statement": {
+      "status": "not_applicable",
+      "reason": "Undecidable statement is not a result claimed here."
+    },
+    "independent_statement": {
+      "status": "not_applicable",
+      "reason": "Independent statement is not a result claimed here."
+    },
+    "continuum_hypothesis": {
+      "status": "not_applicable",
+      "reason": "Continuum hypothesis is a story in the lexicon, not a premise of this claim."
+    },
+    "barrier_theorem": {
+      "status": "not_applicable",
+      "reason": "Barrier theorem is a barrier for other methods. This claim does not use that method."
+    },
+    "relativization_barrier": {
+      "status": "not_applicable",
+      "reason": "Relativization barrier is a barrier for other methods. This claim does not use that method."
+    },
+    "natural_proofs_barrier": {
+      "status": "not_applicable",
+      "reason": "Natural proofs barrier is a barrier for other methods. This claim does not use that method."
+    },
+    "algebrization_barrier": {
+      "status": "not_applicable",
+      "reason": "Algebrization barrier is a barrier for other methods. This claim does not use that method."
+    },
+    "conditional_lower_bound": {
+      "status": "not_applicable",
+      "reason": "Conditional lower bound is a barrier for other methods. This claim does not use that method."
+    },
+    "seth": {
+      "status": "not_applicable",
+      "reason": "SETH-hardness is a barrier for other methods. This claim does not use that method."
+    },
+    "neuro_symbolic_search": {
+      "status": "not_applicable",
+      "reason": "This closed kernel-checked statement was not searched by a model, and the proof does not need that search."
+    },
+    "proof_assistant_formalization": {
+      "status": "survived",
+      "evidence": "The claim is a Lean 4 proof.",
+      "check": "lake build"
+    },
+    "lean4": {
+      "status": "survived",
+      "evidence": "Pinned toolchain.",
+      "check": "lean-toolchain"
+    },
+    "coq": {
+      "status": "not_applicable",
+      "reason": "Coq is not the checker used for this claim."
+    },
+    "isabelle": {
+      "status": "not_applicable",
+      "reason": "Isabelle is not the checker used for this claim."
+    },
+    "agda": {
+      "status": "not_applicable",
+      "reason": "Agda is not the checker used for this claim."
+    },
+    "alphaevolve": {
+      "status": "not_applicable",
+      "reason": "This closed kernel-checked statement was not searched by a model, and the proof does not need that search."
+    },
+    "sat_smt": {
+      "status": "not_applicable",
+      "reason": "SAT/SMT solver is not the checker used for this claim."
+    },
+    "frontiermath": {
+      "status": "not_applicable",
+      "reason": "Epoch AI FrontierMath is not the checker used for this claim."
+    },
+    "blow_up_criteria": {
+      "status": "not_applicable",
+      "reason": "Blow-up criteria is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "zero_free_region": {
+      "status": "not_applicable",
+      "reason": "Zero-free region is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "off_line_zero": {
+      "status": "not_applicable",
+      "reason": "Off-line zero is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "independence_zfc": {
+      "status": "not_applicable",
+      "reason": "Independence (ZFC) is not a result claimed here."
+    },
+    "minimal_criminal": {
+      "status": "not_applicable",
+      "reason": "Minimal criminal is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "minimal_counterexample_induction": {
+      "status": "not_applicable",
+      "reason": "Minimal counterexample induction is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "proof_theory": {
+      "status": "not_applicable",
+      "reason": "Proof theory and metamathematics is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "metamathematics": {
+      "status": "not_applicable",
+      "reason": "Metamathematics is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "reverse_mathematics": {
+      "status": "not_applicable",
+      "reason": "Reverse mathematics is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "computability_theory": {
+      "status": "not_applicable",
+      "reason": "Computability theory is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "complexity_theory": {
+      "status": "not_applicable",
+      "reason": "Complexity theory is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "automated_reasoning": {
+      "status": "not_applicable",
+      "reason": "Automated reasoning and formal verification is a field named in the lexicon. This claim is not a result in that field."
+    },
+    "russell_paradox": {
+      "status": "not_applicable",
+      "reason": "Russell's paradox is a story in the lexicon, not a premise of this claim."
+    },
+    "barber_paradox": {
+      "status": "not_applicable",
+      "reason": "Barber paradox is a story in the lexicon, not a premise of this claim."
+    },
+    "frege_basic_laws": {
+      "status": "not_applicable",
+      "reason": "Frege's Basic Laws is a story in the lexicon, not a premise of this claim."
+    },
+    "foundational_crisis": {
+      "status": "not_applicable",
+      "reason": "Foundational crisis is a story in the lexicon, not a premise of this claim."
+    },
+    "zfc": {
+      "status": "not_applicable",
+      "reason": "ZFC is not a result claimed here."
+    },
+    "goedel_incompleteness": {
+      "status": "not_applicable",
+      "reason": "G\u00f6del's incompleteness theorems is a story in the lexicon, not a premise of this claim."
+    },
+    "fermat_numbers": {
+      "status": "not_applicable",
+      "reason": "Fermat numbers is a story in the lexicon, not a premise of this claim."
+    },
+    "bell_theorem": {
+      "status": "not_applicable",
+      "reason": "Bell's theorem is a story in the lexicon, not a premise of this claim."
+    },
+    "arrow_theorem": {
+      "status": "not_applicable",
+      "reason": "Arrow's impossibility theorem is a story in the lexicon, not a premise of this claim."
+    },
+    "angle_trisection": {
+      "status": "not_applicable",
+      "reason": "Angle trisection is a story in the lexicon, not a premise of this claim."
+    },
+    "four_color": {
+      "status": "not_applicable",
+      "reason": "Four Color Theorem is a story in the lexicon, not a premise of this claim."
+    },
+    "baker_gill_solovay": {
+      "status": "not_applicable",
+      "reason": "Baker\u2013Gill\u2013Solovay is a story in the lexicon, not a premise of this claim."
+    },
+    "razborov_rudich": {
+      "status": "not_applicable",
+      "reason": "Razborov\u2013Rudich is a story in the lexicon, not a premise of this claim."
+    },
+    "aaronson_wigderson": {
+      "status": "not_applicable",
+      "reason": "Aaronson\u2013Wigderson is a story in the lexicon, not a premise of this claim."
+    },
+    "erdos_problems": {
+      "status": "not_applicable",
+      "reason": "Erd\u0151s problems is a story in the lexicon, not a premise of this claim."
+    },
+    "navier_stokes": {
+      "status": "not_applicable",
+      "reason": "Navier\u2013Stokes is a story in the lexicon, not a premise of this claim."
+    },
+    "riemann_hypothesis": {
+      "status": "not_applicable",
+      "reason": "Riemann hypothesis is a story in the lexicon, not a premise of this claim."
+    },
+    "p_vs_np": {
+      "status": "not_applicable",
+      "reason": "P versus NP is a story in the lexicon, not a premise of this claim."
+    },
+    "erratum": {
+      "status": "not_applicable",
+      "reason": "Erratum attaches to a published source. This claim cites none."
+    },
+    "errata": {
+      "status": "not_applicable",
+      "reason": "Errata attaches to a published source. This claim cites none."
+    },
+    "corrigendum": {
+      "status": "not_applicable",
+      "reason": "Corrigendum attaches to a published source. This claim cites none."
+    },
+    "corrigenda": {
+      "status": "not_applicable",
+      "reason": "Corrigenda attaches to a published source. This claim cites none."
+    },
+    "addendum": {
+      "status": "not_applicable",
+      "reason": "Addendum attaches to a published source. This claim cites none."
+    },
+    "addenda": {
+      "status": "not_applicable",
+      "reason": "Addenda attaches to a published source. This claim cites none."
+    },
+    "expression_of_concern": {
+      "status": "not_applicable",
+      "reason": "Expression of concern attaches to a published source. This claim cites none."
+    },
+    "retraction": {
+      "status": "not_applicable",
+      "reason": "Retraction attaches to a published source. This claim cites none."
+    },
+    "emendation": {
+      "status": "not_applicable",
+      "reason": "Emendation attaches to a published source. This claim cites none."
+    },
+    "sic": {
+      "status": "not_applicable",
+      "reason": "Sic attaches to a published source. This claim cites none."
+    },
+    "stet": {
+      "status": "not_applicable",
+      "reason": "Stet attaches to a published source. This claim cites none."
+    },
+    "dele": {
+      "status": "not_applicable",
+      "reason": "Dele attaches to a published source. This claim cites none."
+    },
+    "rectification": {
+      "status": "not_applicable",
+      "reason": "Rectification attaches to a published source. This claim cites none."
+    },
+    "exoneration": {
+      "status": "not_applicable",
+      "reason": "Exoneration is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "vindication": {
+      "status": "not_applicable",
+      "reason": "Vindication is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "fuzzing": {
+      "status": "open",
+      "note": "No fuzzer was run. Finite checks are enumerated ranges, not fuzz campaigns."
+    },
+    "regression": {
+      "status": "survived",
+      "evidence": "tests/test_humanlean.py and lake build cover this claim.",
+      "check": "python3 -m unittest tests/test_humanlean.py"
+    },
+    "deprecation": {
+      "status": "not_applicable",
+      "reason": "Deprecation is a software-lifecycle event. This claim is not in that state."
+    },
+    "hotfix": {
+      "status": "not_applicable",
+      "reason": "Hotfix is a software-lifecycle event. This claim is not in that state."
+    },
+    "patch": {
+      "status": "not_applicable",
+      "reason": "Patch is a software-lifecycle event. This claim is not in that state."
+    },
+    "invariant": {
+      "status": "not_applicable",
+      "reason": "This claim is not a state machine with an invariant to break."
+    },
+    "undefined_behavior": {
+      "status": "not_applicable",
+      "reason": "Undefined behavior is a software-lifecycle event. This claim is not in that state."
+    },
+    "falsifiability": {
+      "status": "survived",
+      "evidence": "A falsifier is a natural n with n + n \u2260 2 * n.",
+      "check": "python3 -m humanlean falsify arith-double"
+    },
+    "anomaly": {
+      "status": "not_applicable",
+      "reason": "This claim is not a statistical or experimental series."
+    },
+    "paradigm_shift": {
+      "status": "not_applicable",
+      "reason": "This claim is not a statistical or experimental series."
+    },
+    "null_hypothesis": {
+      "status": "not_applicable",
+      "reason": "This claim is not a statistical or experimental series."
+    },
+    "type_i_error": {
+      "status": "not_applicable",
+      "reason": "This claim is not a statistical or experimental series."
+    },
+    "type_ii_error": {
+      "status": "not_applicable",
+      "reason": "This claim is not a statistical or experimental series."
+    },
+    "palimpsest": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "expurgation": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "bowdlerization": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "novation": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "repudiation": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "retractation": {
+      "status": "survived",
+      "evidence": "History is append-only and the lexicon file is unedited.",
+      "check": "claims history.jsonl"
+    },
+    "kernel_bug": {
+      "status": "open",
+      "note": "The pin is v4.35.0. Pre-fix stables and pre-fix nightlies are refused. No second kernel was run, so this stays open."
+    },
+    "native_decide_extern": {
+      "status": "survived",
+      "evidence": "Banned-token scan.",
+      "check": "python3 -m humanlean check-banned"
+    },
+    "custom_axioms": {
+      "status": "survived",
+      "evidence": "#guard_msgs allows only the three axioms; this theorem uses propext and Quot.sound.",
+      "check": "VerifyAxioms.lean"
+    },
+    "toolchain_tampering": {
+      "status": "open",
+      "note": "The toolchain file is hashed. The binary image is not pinned to a published tarball hash, so this stays open."
+    },
+    "certificate_tampering": {
+      "status": "survived",
+      "evidence": "Manifest recomputation.",
+      "check": "python3 -m humanlean verify"
+    },
+    "stamp_forgery": {
+      "status": "open",
+      "note": "Verification checks the digest inside the stamp. A missing stamp is pending, not a pass. Forgery that mismatches is a failure."
+    },
+    "numeric_certificate": {
+      "status": "survived",
+      "evidence": "two_plus_two is decide +kernel.",
+      "check": "HumanLean.Arithmetic.two_plus_two"
+    },
+    "overflow_off_by_one": {
+      "status": "survived",
+      "evidence": "Nat and Python int do not wrap. The search includes both endpoints.",
+      "check": "python3 -m humanlean falsify arith-double"
+    },
+    "replay_disagreement": {
+      "status": "survived",
+      "evidence": "Python agrees on 0..5000.",
+      "check": "python3 -m humanlean falsify arith-double"
+    },
+    "search_range_gap": {
+      "status": "not_applicable",
+      "reason": "No separate numeric certificate of this kind is claimed beyond the Lean proof."
+    },
+    "misquoted_theorem": {
+      "status": "not_applicable",
+      "reason": "No external theorem is cited."
+    },
+    "agent_asserted_source": {
+      "status": "not_applicable",
+      "reason": "This claim cites no external source. Lexicon URLs are not premises of it."
+    },
+    "statement_fidelity": {
+      "status": "survived",
+      "evidence": "The English sentence is the equation in the type.",
+      "check": "claims/arith-double/STATEMENT_FIDELITY.md"
+    },
+    "hidden_hypothesis": {
+      "status": "not_applicable",
+      "reason": "The statement has no hypotheses."
+    },
+    "broken_lemma": {
+      "status": "not_applicable",
+      "reason": "Broken lemma is not the method or the object of this claim, and the write-up does not use it as one."
+    },
+    "strawman": {
+      "status": "survived",
+      "evidence": "The bounty is the negation of that identity.",
+      "check": "RefutationChallenge.lean"
+    },
+    "debunking": {
+      "status": "survived",
+      "evidence": "The claim does not say anything beyond the identity.",
+      "check": "claims/arith-double/STATEMENT_FIDELITY.md"
+    },
+    "impeachment": {
+      "status": "not_applicable",
+      "reason": "Impeachment of a source is not the method or the object of this claim, and the write-up does not use it as one."
+    }
+  }
+}

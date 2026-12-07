@@ -1,0 +1,11 @@
+{
+  "id": "comb-pigeon",
+  "claim_text": "Any function from a 3-element set to a 2-element set takes the same value at two different inputs.",
+  "honesty": "proved",
+  "status": "kernel-checked",
+  "hypotheses": [],
+  "formal": "∀ f : Fin 3 → Fin 2, ∃ i j, i ≠ j ∧ f i = f j",
+  "theorem": "HumanLean.Challenge.pigeon_fun",
+  "falsifier": "python3 -m humanlean falsify comb-pigeon",
+  "orcid": "https://orcid.org/0009-0006-8168-9648"
+}

@@ -1,0 +1,263 @@
+{
+  "nodes": [
+    {
+      "id": "claim:arith-double",
+      "kind": "claim",
+      "honesty": "proved"
+    },
+    {
+      "id": "claim:comb-pigeon",
+      "kind": "claim",
+      "honesty": "proved"
+    },
+    {
+      "id": "claim:cond-checked",
+      "kind": "claim",
+      "honesty": "conditional"
+    },
+    {
+      "id": "claim:collatz-971",
+      "kind": "claim",
+      "honesty": "proved",
+      "claim_id": "collatz-cycle-bound"
+    },
+    {
+      "id": "claim:collatz-barina",
+      "kind": "claim",
+      "honesty": "conditional",
+      "claim_id": "collatz-cycle-bound"
+    },
+    {
+      "id": "claim:collatz-conjecture",
+      "kind": "claim",
+      "honesty": "conjectured",
+      "note": "Not a certified claim. The cycle bounds do not imply it."
+    },
+    {
+      "id": "hyp:checked-8",
+      "kind": "hypothesis"
+    },
+    {
+      "id": "hyp:hver-2pow71",
+      "kind": "hypothesis",
+      "name": "hver"
+    },
+    {
+      "id": "const:B",
+      "kind": "constant",
+      "note": "Verification limit. The bound is a staircase in B."
+    },
+    {
+      "id": "lemma:elements-gt-2pow18",
+      "kind": "lemma"
+    },
+    {
+      "id": "lemma:elements-gt-of-verified",
+      "kind": "lemma"
+    },
+    {
+      "id": "lemma:cf_cycle_bound_of_cert",
+      "kind": "lemma"
+    },
+    {
+      "id": "lemma:cf_best_upper_approx",
+      "kind": "lemma"
+    },
+    {
+      "id": "source:eliahou-1993",
+      "kind": "paper",
+      "doi": "10.1016/0012-365X(93)90052-U"
+    },
+    {
+      "id": "source:barina-2025",
+      "kind": "paper",
+      "doi": "10.1007/s11227-025-07337-0"
+    },
+    {
+      "id": "toolchain:v4.35.0",
+      "kind": "toolchain"
+    },
+    {
+      "id": "bug:lean4-14576",
+      "kind": "erratum",
+      "fixed_in_stable": "4.32.2"
+    }
+  ],
+  "edges": [
+    {
+      "from": "claim:arith-double",
+      "to": "toolchain:v4.35.0",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:comb-pigeon",
+      "to": "toolchain:v4.35.0",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:cond-checked",
+      "to": "toolchain:v4.35.0",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:cond-checked",
+      "to": "hyp:checked-8",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-971",
+      "to": "toolchain:v4.35.0",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-971",
+      "to": "lemma:elements-gt-2pow18",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-971",
+      "to": "lemma:cf_cycle_bound_of_cert",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-971",
+      "to": "lemma:cf_best_upper_approx",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-971",
+      "to": "source:eliahou-1993",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-barina",
+      "to": "toolchain:v4.35.0",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-barina",
+      "to": "lemma:elements-gt-of-verified",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-barina",
+      "to": "lemma:cf_cycle_bound_of_cert",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-barina",
+      "to": "hyp:hver-2pow71",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-barina",
+      "to": "source:barina-2025",
+      "rel": "depends_on"
+    },
+    {
+      "from": "claim:collatz-barina",
+      "to": "source:eliahou-1993",
+      "rel": "depends_on"
+    },
+    {
+      "from": "hyp:hver-2pow71",
+      "to": "const:B",
+      "rel": "depends_on"
+    },
+    {
+      "from": "lemma:elements-gt-of-verified",
+      "to": "const:B",
+      "rel": "depends_on"
+    },
+    {
+      "from": "toolchain:v4.35.0",
+      "to": "bug:lean4-14576",
+      "rel": "mitigates"
+    },
+    {
+      "from": "claim:collatz-conjecture",
+      "to": "claim:collatz-971",
+      "rel": "not_implied_by"
+    },
+    {
+      "from": "claim:collatz-conjecture",
+      "to": "claim:collatz-barina",
+      "rel": "not_implied_by"
+    }
+  ],
+  "staircase": [
+    {
+      "B": 262144,
+      "odd_steps": 971,
+      "upper": [
+        485,
+        306
+      ],
+      "lower": [
+        1054,
+        665
+      ],
+      "period": 1539,
+      "lean_odd_steps": 971,
+      "lean_period": 1539,
+      "lean_honesty": "proved",
+      "hypothesis": null,
+      "agrees_with_lean": true
+    },
+    {
+      "B": 1099511627776,
+      "odd_steps": 10781274,
+      "upper": [
+        301994,
+        190537
+      ],
+      "lower": [
+        16785921,
+        10590737
+      ],
+      "period": 17087915,
+      "lean_odd_steps": 10781274,
+      "lean_period": 17087915,
+      "lean_honesty": "conditional",
+      "hypothesis": "hver",
+      "agrees_with_lean": true
+    },
+    {
+      "B": 1152921504606846976,
+      "odd_steps": 397573379,
+      "upper": [
+        272500658,
+        171928773
+      ],
+      "lower": [
+        357638239,
+        225644606
+      ],
+      "period": 630138897,
+      "lean_odd_steps": 397573379,
+      "lean_period": 630138897,
+      "lean_honesty": "conditional",
+      "hypothesis": "hver",
+      "agrees_with_lean": true
+    },
+    {
+      "B": 2361183241434822606848,
+      "odd_steps": 72057431991,
+      "upper": [
+        10439860591,
+        6586818670
+      ],
+      "lower": [
+        103768467013,
+        65470613321
+      ],
+      "period": 114208327604,
+      "lean_odd_steps": 72057431991,
+      "lean_period": 114208327604,
+      "lean_honesty": "conditional",
+      "hypothesis": "hver",
+      "agrees_with_lean": true
+    }
+  ],
+  "note": "Computed staircase rows are labeled computed even when they agree with a Lean anchor. Agreement is not a second proof. The Collatz conjecture node is conjectured and is not implied by either bound."
+}

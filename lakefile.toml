@@ -1,0 +1,27 @@
+name = "HumanLean"
+version = "0.1.0"
+defaultTargets = ["HumanLean", "PalomarSolution", "NonVacuity", "Adversarial", "VerifyAxioms", "PalomarChallenge", "RefutationChallenge"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "HumanLean"
+
+[[lean_lib]]
+name = "PalomarChallenge"
+
+[[lean_lib]]
+name = "PalomarSolution"
+
+[[lean_lib]]
+name = "NonVacuity"
+
+[[lean_lib]]
+name = "Adversarial"
+
+[[lean_lib]]
+name = "VerifyAxioms"
+
+[[lean_lib]]
+name = "RefutationChallenge"

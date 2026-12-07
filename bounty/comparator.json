@@ -1,0 +1,12 @@
+{
+  "challenge_module": "CollatzRefutationChallenge",
+  "solution_module": null,
+  "theorem_names": [
+    "HumanLean.CollatzBounty.short_positive_cycle",
+    "HumanLean.CollatzBounty.shorter_than_barina_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "bounty": true,
+  "note": "Open refutation bounties. A proof is a finite positive nontrivial cycle that is too short. It is not a proof or a disproof of the Collatz conjecture's divergence half."
+}

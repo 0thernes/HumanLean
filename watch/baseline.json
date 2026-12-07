@@ -1,0 +1,21 @@
+{
+  "crossref": [
+    {
+      "doi": "10.1016/0012-365X(93)90052-U",
+      "title": "The 3x+1 problem: new lower bounds on nontrivial cycle lengths",
+      "relations": [],
+      "update_types": []
+    },
+    {
+      "doi": "10.1007/s11227-025-07337-0",
+      "title": "Improved verification limit for the convergence of the Collatz conjecture",
+      "relations": [],
+      "update_types": []
+    }
+  ],
+  "arxiv": [],
+  "lean": {
+    "tag": "v4.37.0-rc2",
+    "published": "2026-12-02T16:48:34Z"
+  }
+}

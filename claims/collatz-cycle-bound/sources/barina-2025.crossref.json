@@ -1,0 +1,32 @@
+{
+  "doi": "10.1007/s11227-025-07337-0",
+  "title": "Improved verification limit for the convergence of the Collatz conjecture",
+  "author": [
+    [
+      "Barina",
+      "David"
+    ]
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        5,
+        2
+      ]
+    ]
+  },
+  "container": [
+    "The Journal of Supercomputing"
+  ],
+  "volume": "81",
+  "page": null,
+  "relation": {},
+  "update_to": [],
+  "abstract_sha256": "e802ecea6bcb9ce32d6ac67f90cb4c046e999f6bc627b6cd5c7b28999ab16b59",
+  "abstract": "<jats:title>Abstract</jats:title>\n          <jats:p>This article presents our project, which aims to verify the Collatz conjecture computationally. As a main point of the article, we introduce a new result that pushes the limit for which the conjecture is verified up to <jats:inline-formula>\n              <jats:alternatives>\n                <jats:tex-math>$$2^{71}$$</jats:tex-math>\n                <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                  <mml:msup>\n                    <mml:mn>2</mml:mn>\n                    <mml:mn>71</mml:mn>\n                  </mml:msup>\n                </mml:math>\n              </jats:alternatives>\n            </jats:inline-formula>. We present our baseline algorithm and then several sub-algorithms that enhance acceleration. The total acceleration from the first algorithm we used on the CPU to our best algorithm on the GPU is <jats:inline-formula>\n              <jats:alternatives>\n                <jats:tex-math>$$1\\,335\\times$$</jats:tex-math>\n                <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                  <mml:mrow>\n                    <mml:mn>1</mml:mn>\n                    <mml:mspace/>\n                    <mml:mn>335</mml:mn>\n                    <mml:mo>\u00d7</mml:mo>\n                  </mml:mrow>\n                </mml:math>\n              </jats:alternatives>\n            </jats:inline-formula>. We further distribute individual tasks to thousands of parallel workers running on several European supercomputers. Besides the convergence verification, our program also checks for path records during the convergence test. We found four new path records.</jats:p>",
+  "response_sha256": "3f6f9ad97e26f86725011e1fcaeb7a75fabc491bf5e46152000b9ff763fd7295",
+  "agent_asserted": false,
+  "full_text_theorem_number": null,
+  "note": "Bibliographic record and Crossref abstract only. Not a full-text theorem extraction."
+}

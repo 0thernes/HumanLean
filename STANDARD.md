@@ -1,0 +1,13 @@
+# Standard
+
+A claim in this repository is acceptable only if a hostile reader can see the statement, the hypotheses, the kernel result, the sources, and the attack that would kill it.
+
+1. Statement fidelity. English and Lean type sit in `STATEMENT_FIDELITY.md`. Every hypothesis is named. Non-vacuity is a theorem, or the missing witness is open.
+2. Kernel trust. The six checks are in `docs/SIX_KERNELS.md`. Two of the six are not the thing a referee wants: the independent kernel is pending, and the comparator is ours rather than `leanprover/comparator`. Axiom lists are locked. `sorry` outside `*Challenge.lean`, `native_decide`, `extern`, and `implemented_by` fail `python3 -m humanlean check-banned`. The pin is v4.35.0. Stables older than v4.32.2 and nightlies before 2026-07-29 are refused. That refusal was checked against leanprover/lean4#14576, PR #14577, and the v4.32.2 tag. The third-party sentence "affected versions are only ≤ v4.31.0" is not used, because the issue was reproduced on a 4.34 nightly.
+3. Adversarial tests. Tampered certificates, swapped inputs, the trivial cycle, and the base-5 shape are theorems. A planted `sorry` fails the banned-token scan.
+4. Falsifiability. Each claim names the observation and the command. The falsifiers were not timestamped before they were first run in the session that wrote them. That preregistration step is not claimed.
+5. Sources. Eliahou 1993 and Barina 2025 have stored Crossref records. Theorem numbers were not extracted. The Barina abstract's `2^71` is in the stored abstract; the match to `hver` is open. Lexicon URLs are agent-asserted.
+6. Provenance. SHA-256 manifest, stamp tooling, a pending SWHID, a pending Zenodo DOI, and the ORCID in `CITATION.cff`. `python3 -m humanlean verify` reprints each link as verified, pending, or failed.
+7. Honesty. Labels are proved, conditional, computed, or conjectured. The Collatz conjecture is conjectured. The 971 bound is proved on this kernel. The 2^71 bound is conditional. The replay is computed. Unrefuted means every taxonomy class is survived or not applicable. None of the four claims is unrefuted, because kernel consistency, a second kernel, fuzzing, the binary hash, and timestamps are open.
+8. Independent replay. `python3 -m humanlean replay` recomputes the Farey windows. It is not a Lean proof.
+9. Taxonomy. `docs/ATTACK_TAXONOMY.md` and `attacks/taxonomy.json` list every term taken from `docs/source/ALEX_DISPROOF_LEXICON.txt`, his original file byte-for-byte. The manifest records that file's SHA-256. The 2^5+1 mistake is in `docs/source/ALEX_DISPROOF_LEXICON_ERRATUM.md`.

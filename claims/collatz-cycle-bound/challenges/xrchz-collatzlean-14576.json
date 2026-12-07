@@ -1,0 +1,8 @@
+{
+  "id": "xrchz-collatzlean-14576",
+  "kind": "checker-trust",
+  "status": "partially_accepted",
+  "summary": "In July 2026 a Lean development at xrchz/CollatzLean, commit a79357462a33d2a6babd4cf6c8d8bcd25425d653, was a purported proof of Collatz. leanprover/lean4#14576, opened 2026-07-28 by kiranandcode while reviewing that file, showed the kernel could accept an axiom-free proof of False. The fix is PR #14577, commit a39eab69e1eee9ad38f4efe507907b1026a77808, and stable v4.32.2 was published the same day. The bug was reproduced on nightly 4.34.0-2026-07-27, so a higher version number is not by itself a fix. This attack does not refute the cycle bound. It does limit which kernels the bound may be believed on.",
+  "rebuttal_theorem": "HumanLean.ToolchainPin.pin_after_14576",
+  "scope_note": "Scope narrowed to leanprover/lean4:v4.35.0. Certificates on stable versions older than v4.32.2, and on nightlies dated before 2026-07-29, are unverified. A second kernel was not run, so kernel_bug stays open in the taxonomy even though the pin is after the known fix. The exploit program from the issue is not vendored."
+}

@@ -1,0 +1,48 @@
+
+theorem cf_cert18 : cfCycleCert 262145 485 306 1054 665 @c18m @c18e @c18mv @c18ev
+    c18_up c18_lo = true := by decide +kernel
+
+theorem cf_period18 : cfPeriodCert 971 1539 @c18mk @c18ek c18_K = true := by decide +kernel
+
+theorem cf_cert71 : cfCycleCert 2361183241434822606849 10439860591 6586818670 103768467013
+    65470613321 @c71m @c71e @c71mv @c71ev c71_up c71_lo = true := by decide +kernel
+
+theorem cf_period71 : cfPeriodCert 72057431991 114208327604 @c71mk @c71ek c71_K = true := by
+  decide +kernel
+
+-- ============================================================================
+-- 5. Headline bounds
+-- ============================================================================
+
+/-- **Cross-check (unconditional, `B = 2^18`).** Every nontrivial positive cycle has at least
+    `971 = 306 + 665` odd steps and period `≥ 1539`, via the Farey pair
+    `485/306 > log₂3 > 1054/665` instead of an `o`-by-`o` window search. -/
+public theorem collatz_nontrivial_cycle_odd_steps_ge_971_cf (d : Nat) (x : Int)
+    (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x) (h1 : x ≠ 1) (h2 : x ≠ 2) :
+    971 ≤ oddCount T d x ∧ 1539 ≤ d := by
+  have hgt := collatz_nontrivial_cycle_elements_gt_2pow18 d x hd hx hcyc h1 h2
+  exact cf_cycle_bound_of_cert 262145 485 306 1054 665 _ _ _ _ 1539 _ _ c18_up c18_lo c18_K
+    cf_cert18 cf_period18 d x hd hx (by omega) hcyc (fun i _ _ => by have := hgt i; omega)
+
+/-- **Conditional bound (Barina's verification as a stated hypothesis).** If every `1 ≤ n ≤ 2^71`
+    reaches `1`, every nontrivial positive cycle has at least
+    `72 057 431 991 = 6 586 818 670 + 65 470 613 321` odd steps and period `d ≥ 114 208 327 604`. -/
+public theorem collatz_nontrivial_cycle_odd_steps_ge_of_barina
+    (hver : ∀ n : Int, 1 ≤ n → n ≤ 2 ^ 71 → ∃ k : Nat, iter T k n = 1)
+    (d : Nat) (x : Int) (hd : 1 ≤ d) (hx : 0 < x) (hcyc : iter T d x = x)
+    (h1 : x ≠ 1) (h2 : x ≠ 2) :
+    72057431991 ≤ oddCount T d x ∧ 114208327604 ≤ d := by
+  have hgt := collatz_nontrivial_cycle_elements_gt_of_verified (2 ^ 71) hver d x hd hx hcyc h1 h2
+  have h71 : (2 : Int) ^ 71 = 2361183241434822606848 := by decide
+  exact cf_cycle_bound_of_cert 2361183241434822606849 10439860591 6586818670 103768467013
+    65470613321 _ _ _ _ 114208327604 _ _ c71_up c71_lo c71_K cf_cert71 cf_period71 d x hd hx
+    (by omega) hcyc (fun i _ _ => by have := hgt i; rw [h71] at this; omega)
+
+/-- **Best-approximation window, explicit.** For every `o < 72 057 431 991` and every `d` with
+    `3^o < 2^d`: `d/o ≥ 10439860591/6586818670`; hence `2^d/3^o ≥ 2^(o·(p/q - log₂3))`. -/
+public theorem cf_window_71 (d o : Nat) (ho : o < 72057431991) (hsub : 3 ^ o < 2 ^ d) :
+    10439860591 * o ≤ d * 6586818670 := by
+  have ⟨hdet, hU, hV, _⟩ := cfCycleCert_sound _ _ _ _ _ _ _ _ _ _ _ (by omega) cf_cert71
+  exact cf_best_upper_approx _ _ _ _ d o hdet hU hV (by omega) hsub
+
+end FormalAtlas

@@ -1,0 +1,16 @@
+'FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_of_barina' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_971_cf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.cf_window_71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.collatz_nontrivial_cycle_bound_of_verified_2pow40' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FormalAtlas.collatz_nontrivial_cycle_bound_of_verified_2pow60' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FormalAtlas.cf_best_upper_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.cf_bernoulli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.cfCycleCert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.cf_cycle_bound_of_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.ContFracTests.adv_cf_971_sharp_at_2pow18' does not depend on any axioms
+'FormalAtlas.ContFracTests.adv_cf_tampered_mantissa' does not depend on any axioms
+'FormalAtlas.ContFracTests.nv_cf_window_665' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+{
+  "id": "drop-hver",
+  "kind": "hidden-hypothesis",
+  "status": "rebutted",
+  "summary": "Reading the conclusion without hver is false. The hypothesis is load-bearing and named.",
+  "rebuttal_theorem": "HumanLean.Adversarial.adv_drop_hver"
+}

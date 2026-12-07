@@ -1,0 +1,14 @@
+import FormalAtlas.CollatzContFrac
+import FormalAtlas.CollatzContFracTests
+#print axioms FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_of_barina
+#print axioms FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_971_cf
+#print axioms FormalAtlas.cf_window_71
+#print axioms FormalAtlas.collatz_nontrivial_cycle_bound_of_verified_2pow40
+#print axioms FormalAtlas.collatz_nontrivial_cycle_bound_of_verified_2pow60
+#print axioms FormalAtlas.cf_best_upper_approx
+#print axioms FormalAtlas.cf_bernoulli
+#print axioms FormalAtlas.cfCycleCert_sound
+#print axioms FormalAtlas.cf_cycle_bound_of_cert
+#print axioms FormalAtlas.ContFracTests.adv_cf_971_sharp_at_2pow18
+#print axioms FormalAtlas.ContFracTests.adv_cf_tampered_mantissa
+#print axioms FormalAtlas.ContFracTests.nv_cf_window_665

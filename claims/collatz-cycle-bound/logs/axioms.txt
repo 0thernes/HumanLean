@@ -1,0 +1,6 @@
+'FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_971_cf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.collatz_nontrivial_cycle_odd_steps_ge_of_barina' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.cf_window_71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormalAtlas.ContFracTests.adv_cf_tampered_mantissa' does not depend on any axioms
+'FormalAtlas.ContFracTests.adv_cf_swapped_pair' does not depend on any axioms
+'FormalAtlas.ContFracTests.nv_cf_best_upper_tight' depends on axioms: [propext, Classical.choice, Quot.sound]

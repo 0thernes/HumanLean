@@ -1,0 +1,13 @@
+name = "CollatzBounty"
+version = "0.1.0"
+defaultTargets = ["CollatzRefutationChallenge"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "FormalAtlas"
+path = "../vendor/collatz-contfrac/atlas-lean"
+
+[[lean_lib]]
+name = "CollatzRefutationChallenge"

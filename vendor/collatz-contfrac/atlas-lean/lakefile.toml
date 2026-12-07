@@ -1,0 +1,24 @@
+name = "FormalAtlas"
+version = "0.10.0"
+defaultTargets = ["FormalAtlas", "Solution", "NonVacuity", "Adversarial"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "FormalAtlas"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "NonVacuity"
+
+[[lean_lib]]
+name = "Adversarial"
+
+[[lean_lib]]
+name = "VerifyAxioms"
