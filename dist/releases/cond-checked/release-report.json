@@ -5,8 +5,8 @@
   "does_not_prove": null,
   "doi": "10.5281/zenodo.PENDING",
   "publishing_source_sha256": "91ec83c2e2717354292502fd2f47dad56b865542d0cdb2519e77e05d873aaa2e",
-  "bundle_sha256": "46e853e5e3adabe35e9e8cc810d35d87af081bedcf617905f77f7158be2f27ea",
-  "ipfs_cid_v1": "bafkreicg5bj6ly5nvprv5humzaingxmhv4ebx3opmf4ql537ofml4lzh5i",
+  "bundle_sha256": "e45064d9f2a2c8f7a1200bf9d01022ef779c42f7b7103e9f1e4df8626defa948",
+  "ipfs_cid_v1": "bafkreihekbsnt4vczd32cial7hibaixpo6oef55xca7j6hsn7brg335jja",
   "ipfs_pinning": "not done; a pinning token would be required",
   "pdf": {
     "status": "wrote main.pdf",
@@ -22,12 +22,12 @@
   "swh_save": {
     "status": "submitted",
     "http": 200,
-    "body": "{\"id\":2737185,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-07T09:35:10.568696+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"pending\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422802317,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-07T09:35:10.540441Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2737185/\"}"
+    "body": "{\"id\":2737284,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-07T09:49:36.598741+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"pending\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422802430,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-07T09:49:36.572880Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2737284/\"}"
   },
   "swhid": {
     "status": "candidate",
-    "anchor": "swh:1:rev:bdf5c1e4f2fca9de995b6be8bd39aaf64710e760",
-    "contextual": "swh:1:rev:bdf5c1e4f2fca9de995b6be8bd39aaf64710e760;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
+    "anchor": "swh:1:rev:21ce1b4b2ab0e53391a45b8e48ec60edbcdb94d7",
+    "contextual": "swh:1:rev:21ce1b4b2ab0e53391a45b8e48ec60edbcdb94d7;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
     "note": "The anchor uses the git commit id, which Software Heritage adopts as swh:1:rev after ingestion. visit is pending. This is not an archive confirmation."
   },
   "wayback": {
@@ -41,7 +41,7 @@
       "status": "pending",
       "snapshot": null,
       "detail": "A capture is claimed only when the body contains a dated archive.ph snapshot URL. The site homepage does not count.",
-      "excerpt": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta content=\"width=device-width, initial-scale=1, minimal-ui\" name=\"viewport\" />\n<title>archive.ph</title>\n</head>\n<!-- 20.169.102.11 @ AS"
+      "excerpt": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta content=\"width=device-width, initial-scale=1, minimal-ui\" name=\"viewport\" />\n<title>archive.ph</title>\n</head>\n<!-- 20.161.54.144 @ AS"
     }
   },
   "perma_cc": "requires-Alex; not requested",
