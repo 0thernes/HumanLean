@@ -2,6 +2,10 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07 (audit v2)
+
+`humanlean claim-map` builds `audits/lts/<date>/claim_map.csv` from squash-merge subjects that end in `(#PR)`. `humanlean typecheck-lts` runs `tools/check.sh` on those files at the named commit, Erdős outcome open first, then the vacuity-pattern files, then misstated files, then a seeded sample. `findings.csv` keeps its columns and adds `claim_id`, `lean_path`, `merge_commit_sha`, `typechecked`, and `axioms`.
+
 ## 2026-12-07
 
 `python3 -m humanlean audit` scans a pinned checkout of lefttosolve2/open-math-agents and, first, 0thernes/HumanLean and multinomial-tv-conjecture. Reports land in `audits/lts/<date>/`. The push workflow replays `lake env leanchecker` on `PalomarSolution` and `FormalAtlas.CollatzContFrac`, and a weekly job refreshes the audit. Software Heritage save 2736709 returned snapshot `swh:1:snp:9250bf154b9bdc0608bff87a8c2d591b83fbf492` for revision `4941ec1c4503bfddfd996fb45a61999b1ac677f9`.

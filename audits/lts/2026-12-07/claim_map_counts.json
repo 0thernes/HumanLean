@@ -1,0 +1,34 @@
+{
+  "rows": 88441,
+  "commits_read": 249700,
+  "subjects_naming_a_file": 118196,
+  "with_merge_sha": 78340,
+  "with_merge_sha_pct": 88.58,
+  "with_lean_path": 88093,
+  "with_lean_path_pct": 99.61,
+  "outcomes": {
+    "step": 72061,
+    "known": 6748,
+    "warmup": 82,
+    "open": 3099,
+    "pending": 4053,
+    "misstated": 2398
+  },
+  "erdos": 28276,
+  "reference": {
+    "rows": 48593,
+    "sha256": "29f0e5f565ead49813a087781ea6ed40687202102bd7efbe5a53f1c7210d2659",
+    "with_merge_sha": 0.974,
+    "with_lean_path": 0.996,
+    "outcomes": {
+      "step": 19038,
+      "pending": 16133,
+      "known": 8320,
+      "open": 3093,
+      "misstated": 1927,
+      "warmup": 82
+    },
+    "erdos": 12899,
+    "noted_at": "2026-12-07T10:26:00Z"
+  }
+}

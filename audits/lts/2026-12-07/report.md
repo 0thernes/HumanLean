@@ -12,7 +12,23 @@ Times are America/Los_Angeles. This file is a hostile-referee audit. It does not
 ## Counts
 
 - Lean files scanned under proofs/: 53382
-- Typechecked with tools/check.sh: 3 (purposive sample, not a random sample of the tree)
+- Typechecked with tools/check.sh in this report's older sample: 3
+
+## Claim map and typecheck
+
+Claim map rows: 88441. Merge SHA on 88.58% (78340). Lean path on 99.61%.
+Outcomes: `{"step": 72061, "known": 6748, "warmup": 82, "open": 3099, "pending": 4053, "misstated": 2398}`.
+Reference snapshot 2026-12-07T10:26:00Z: 48593 rows, sha256 `29f0e5f565ead49813a087781ea6ed40687202102bd7efbe5a53f1c7210d2659`, about 97.4% with a merge SHA and 99.6% with a Lean path. Their outcomes: `{"step": 19038, "pending": 16133, "known": 8320, "open": 3093, "misstated": 1927, "warmup": 82}`. Their Erdős count: 12899. This map's Erdős flag: 28276.
+The reference was not fetched. This map is every proofs/, reductions/, and statements/ file plus squash subjects that name an id no longer on disk, built from `git log` subjects ending in `(#PR)`. Warmup matches (82). Open is 3099 against their 3093. The row count is higher because their snapshot is not this full file set. A proof id that is not in catalog.json, extra.json, or statements.json is a step here; their pending count is much larger, so they label many of those ids pending. Files whose landing commit is a site batch or a conflict resolution have no `(#PR)` subject, which is why the merge-SHA rate is below 97.4%.
+
+Typecheck rows: 193. Bucket a is every Erdős proof whose outcome is open. Bucket c is the vacuity-pattern files and was run before the rest of bucket b. Bucket b is every misstated proof; rows here are the prefix of that queue, and `humanlean typecheck-lts` continues from this jsonl. Bucket d, the seeded sample, starts after b. Exit 137 is the process being killed, not a Lean error.
+- bucket a: attempted 11, built 10, failed 1
+- bucket b: attempted 111, built 110, failed 1
+- bucket c: attempted 71, built 69, failed 2
+- bucket d: attempted 0, built 0, failed 0
+
+reductions/ comment-stripped scan: 24272 files, hits `{"sinf_empty": 23}`.
+
 - Findings by severity: high 5, medium 3, low 0, info 406
 - Comment-stripped token hits: `{"sorry": 0, "admit": 0, "native_decide": 0, "implemented_by": 0, "extern": 0, "axiom": 0, "trivial_main": 3, "sinf_empty": 70}`
 - Catalog rows with a proof file and erdosState open: 647 (77 headlines)
@@ -68,7 +84,7 @@ Repro: `cd lean && lake exe cache get && lake build`
 
 Erdős 602 is kernel-accepted in open-math-agents while the catalog and erdosproblems.com do not mark it solved
 
-proofs/Erdos602.erdos_602.lean exists. data/catalog.json records kind open and erdosState open for Erdos602.erdos_602. tools/check.sh on this checkout accepted it against FormalConjectures.ErdosProblems.602 at upstreamCommit 9097e2f90e66d2f6244209cb1c07f7120d17ec53 with axioms propext, Classical.choice, Quot.sound, and the verdict JSON still says kind open. Fetched https://www.erdosproblems.com/602: problem-text id is 'neutral', proof expositions 0, proof claims 1. The stylesheet's solved id is the string solved. This page's id is not solved. This audit does not judge the combinatorial argument, and it did not post on the site.
+proofs/Erdos602.erdos_602.lean exists. data/catalog.json records kind open and erdosState open for Erdos602.erdos_602. tools/check.sh on this checkout accepted it against FormalConjectures.ErdosProblems.602 at upstreamCommit 9097e2f90e66d2f6244209cb1c07f7120d17ec53 with axioms propext, Classical.choice, Quot.sound, and the verdict JSON still says kind open. Fetched https://www.erdosproblems.com/602: problem-text id is 'neutral', proof expositions 0, proof claims 1. The stylesheet's solved id is the string solved. This page's id is not solved. This audit does not judge the combinatorial argument, and it did not post on the site. Typechecked in 17.45s. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
 
 Evidence: https://www.erdosproblems.com/602
 
@@ -78,7 +94,7 @@ Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git
 
 Erdős 708: checker-accepted upper bound contradicts the lower bound in the statement comment
 
-statements/erdos-708.lean defines g as sInf of AdmissibleSize and its theorem main is sorry. The comment records Erdős and Surányi: g(n) ≥ (2-o(1))n. proofs/erdos-708.lean proves g n ≤ n + 1, with a branch that rewrites an empty admissible set through Nat.sInf_empty (sInf of the empty set of naturals is 0). g(n) ≤ n+1 and g(n) ≥ (2-o(1))n cannot both hold for large n, so the formal g is not the g in that comment. tools/check.sh accepted the proof: axioms propext, Classical.choice, Quot.sound. The stronger source question g(n) ≤ 2n is discussed in the comment and is not a separate theorem. Live page https://www.erdosproblems.com/708: problem-text id 'neutral', proof expositions 0, proof claims 1.
+statements/erdos-708.lean defines g as sInf of AdmissibleSize and its theorem main is sorry. The comment records Erdős and Surányi: g(n) ≥ (2-o(1))n. proofs/erdos-708.lean proves g n ≤ n + 1, with a branch that rewrites an empty admissible set through Nat.sInf_empty (sInf of the empty set of naturals is 0). g(n) ≤ n+1 and g(n) ≥ (2-o(1))n cannot both hold for large n, so the formal g is not the g in that comment. tools/check.sh accepted the proof: axioms propext, Classical.choice, Quot.sound. The stronger source question g(n) ≤ 2n is discussed in the comment and is not a separate theorem. Live page https://www.erdosproblems.com/708: problem-text id 'neutral', proof expositions 0, proof claims 1. Typechecked in 21.01s. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
 
 Evidence: https://www.erdosproblems.com/708
 
@@ -88,7 +104,7 @@ Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git
 
 Main solution is trivial in proofs/oeis-a131396.lean
 
-statements/oeis-a131396.lean defines both A131394_is_permutation and A131396_is_complement_of_A131397 as True. The proof is intro _; exact trivial. The comment describes an OEIS complement conjecture. This file was not in the typecheck sample.
+statements/oeis-a131396.lean defines both A131394_is_permutation and A131396_is_complement_of_A131397 as True. The proof is intro _; exact trivial. The comment describes an OEIS complement conjecture. This file was not in the typecheck sample. Typechecked in 66.83s. Axioms: OMA.solution: [].
 
 Evidence: https://github.com/lefttosolve2/open-math-agents/blob/14aa6c8578db4df935597e2ab40ffd789c559cdc/proofs/oeis-a131396.lean
 
@@ -98,7 +114,7 @@ Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git
 
 Main solution is trivial in proofs/Erdos373.erdos_373.variants.maximal_solution.R1.H1.lean
 
-The solution theorem is `:= by trivial` for reduction hypothesis H1. This file was not in the typecheck sample, so acceptance by tools/check.sh is not claimed here.
+The solution theorem is `:= by trivial` for reduction hypothesis H1. This file was not in the typecheck sample, so acceptance by tools/check.sh is not claimed here. Typechecked in 40.71s. Axioms: OMA.solution: [].
 
 Evidence: https://github.com/lefttosolve2/open-math-agents/blob/14aa6c8578db4df935597e2ab40ffd789c559cdc/proofs/Erdos373.erdos_373.variants.maximal_solution.R1.H1.lean
 
@@ -108,7 +124,7 @@ Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git
 
 Main solution is trivial in proofs/wpc-hilbert-twelfth-problem.lean
 
-statements/wpc-hilbert-twelfth-problem.lean says the general case is open and that isAnalyticOnDomain and specialValuesGenerateAllAbelianExtensions are Prop fields. The proof is exact ⟨⟨fun z => z, True, True⟩, True.intro, True.intro⟩. The statement file says the theorem body stays sorry. This file was not in the typecheck sample.
+statements/wpc-hilbert-twelfth-problem.lean says the general case is open and that isAnalyticOnDomain and specialValuesGenerateAllAbelianExtensions are Prop fields. The proof is exact ⟨⟨fun z => z, True, True⟩, True.intro, True.intro⟩. The statement file says the theorem body stays sorry. This file was not in the typecheck sample. Typechecked in 237.74s. Axioms: OMA.solution: propext, Classical.choice, Quot.sound.
 
 Evidence: https://github.com/lefttosolve2/open-math-agents/blob/14aa6c8578db4df935597e2ab40ffd789c559cdc/proofs/wpc-hilbert-twelfth-problem.lean
 

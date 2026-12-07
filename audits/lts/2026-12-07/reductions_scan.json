@@ -1,0 +1,146 @@
+{
+  "files": 24272,
+  "hits": {
+    "sinf_empty": 23
+  },
+  "examples": [
+    {
+      "rule": "sinf_empty",
+      "line": 386,
+      "excerpt": "a empty     rw [Set.not_nonempty_iff_eq_empty.mp empty, Nat.sInf_empty] at five     omega   have fiveExcluded : 5 \u2209 sizes := by   ",
+      "path": "reductions/Constant14.c14_lower_bound_improved.R2.H1.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 139,
+      "excerpt": "= by       ext depth; simp [zero]; omega     rw [empty, Nat.sInf_empty, zero]   \u00b7 have member : orderOf root \u2208 {depth : \u2115 | 0 < de",
+      "path": "reductions/oeis-a046932.R1.H2.R1.H1.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 29,
+      "excerpt": "a empty     rw [Set.not_nonempty_iff_eq_empty.mp empty, Nat.sInf_empty] at lower     omega   have fourExcluded : 4 \u2209 sizes := by  ",
+      "path": "reductions/Constant14.c14_ge_5.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 47,
+      "excerpt": " := by       unfold optSide       rw [hem]       exact Real.sInf_empty     rw [h0] at hT     nlinarith   have hsub : {a : \u211d | 0 \u2264 ",
+      "path": "reductions/wp-erdos-oler-conjecture.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 390,
+      "excerpt": "a empty     rw [Set.not_nonempty_iff_eq_empty.mp empty, Nat.sInf_empty] at hEq     omega   have hmem : 6 \u2208 sizes := hEq.symm \u25b8 Nat",
+      "path": "reductions/Constant14.c14_lower_bound_improved.R1.H2.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 241,
+      "excerpt": "a empty     rw [Set.not_nonempty_iff_eq_empty.mp empty, Nat.sInf_empty] at four     omega   have five : 5 \u2209 sizes := by     rintro",
+      "path": "reductions/Constant14.c14_lower_bound.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 34,
+      "excerpt": "771.a n = 0 := by       change sInf S = 0       rw [he, Nat.sInf_empty]     exact (OeisA38771.a_n_exists n) hz   have h := Nat.sIn",
+      "path": "reductions/OeisA38771.conjecture1.R1.H2.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 374,
+      "excerpt": "y_contra hs     rw [Set.not_nonempty_iff_eq_empty.mp hs,Nat.sInf_empty] at good     omega   have hit := Nat.sInf_mem ne   rw [good",
+      "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R2.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 138,
+      "excerpt": "ve hne : S.Nonempty := by     by_contra! hn     rw [hn, Nat.sInf_empty] at heq     omega   have hmem : next L \u2208 S := heq \u25b8 Nat.sIn",
+      "path": "reductions/oeis-a255370.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 46,
+      "excerpt": " by_contra! h       apply ha       unfold a       rw [h,Nat.sInf_empty]     have hz := (Nat.sInf_mem hne).2     change (X^N + X + ",
+      "path": "reductions/oeis-a046932.R2.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 41,
+      "excerpt": "xact orderOf_eq_zero_iff'.mp hx m hm.1 hm.2     rw [he, Nat.sInf_empty, hx]   \u00b7 have hmem : orderOf x \u2208 {m : \u2115 | 0 < m \u2227 x^m=1} :=",
+      "path": "reductions/oeis-a046932.R1.H2.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 269,
+      "excerpt": "a empty     rw [Set.not_nonempty_iff_eq_empty.mp empty, Nat.sInf_empty] at six     omega   have sixExcluded : 6 \u2209 sizes := by     ",
+      "path": "reductions/Constant14.c14_lower_bound_improved.R2.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 426,
+      "excerpt": "Inf C = 0       rw [Set.not_nonempty_iff_eq_empty.mp h, Nat.sInf_empty]     rw [hzero, Nat.cast_zero, jacobiSym.zero_left hq.one_l",
+      "path": "reductions/mo-370280.R1.H2.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 88,
+      "excerpt": "nonempty_iff_ne_empty]       intro hemp       rw [hemp, Nat.sInf_empty] at hne0       exact hne0 rfl     obtain \u27e8k, hk\u27e9 := hnonemp",
+      "path": "reductions/oeis-a350085.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 87,
+      "excerpt": "em   \u00b7 rw [Set.not_nonempty_iff_eq_empty.mp existsElem, Nat.sInf_empty] at h     omega  private theorem odd_prime_does_not_divide_",
+      "path": "reductions/oeis-a348846.R2.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 109,
+      "excerpt": "n m hm => h \u27e8m, hm\u27e9)   rw [a_eq_inf hr, hempty]   exact Nat.sInf_empty    theorem frequently_small : \u2203\u1da0 n : \u2115 in atTop, a n \u2264 n :=",
+      "path": "reductions/oeis-a071256.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 92,
+      "excerpt": "\u27e9)) hz       \u00b7 rw [Set.not_nonempty_iff_eq_empty.mp hs, Nat.sInf_empty]         simp   exact fun n => (run n).2  end OMA.R_oeis_a0",
+      "path": "reductions/oeis-a077712.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 778,
+      "excerpt": "   exact (hP \u27e8p,hx,hy,hn,hc\u27e9).elim     \u00b7 simp]   exact Real.sInf_empty  set_option maxHeartbeats 600000 in theorem order_five {d n",
+      "path": "reductions/arxiv-2504.08938.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 32,
+      "excerpt": "ontra hs       rw [Set.not_nonempty_iff_eq_empty.mp hs, Nat.sInf_empty] at h       omega     have hmem := Nat.sInf_mem hne     rw ",
+      "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 91,
+      "excerpt": "y_contra hs     rw [Set.not_nonempty_iff_eq_empty.mp hs,Nat.sInf_empty] at good     omega   have hit := Nat.sInf_mem ne   rw [good",
+      "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H1.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 30,
+      "excerpt": "   exact hk (by rw [Set.not_nonempty_iff_eq_empty.mp h, Nat.sInf_empty])  theorem main : H1 \u2192 H2 \u2192 OMA.R_Erdos1013_erdos_1013_part",
+      "path": "reductions/Erdos1013.erdos_1013.parts.ii.R2.H2.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 48,
+      "excerpt": "ntro h         exact h.elim     rw [limsup_eq, hempty, Real.sInf_empty] at hsup     norm_num at hsup   exact le_liminf_of_le hbdd.",
+      "path": "reductions/OeisA38771.conjecture1.R1.lean"
+    },
+    {
+      "rule": "sinf_empty",
+      "line": 312,
+      "excerpt": "f C = 0       rw [Set.not_nonempty_iff_eq_empty.mp any, Nat.sInf_empty]     have h := pass.2     rw [c0, Nat.cast_zero, zero_param",
+      "path": "reductions/mo-370280.R1.lean"
+    }
+  ]
+}

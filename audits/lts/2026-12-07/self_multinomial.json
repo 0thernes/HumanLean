@@ -1,0 +1,12 @@
+{
+  "repo": "0thernes/multinomial-tv-conjecture",
+  "commit": "e5c248d038e58f49859d27f7ae01bd05d65c4070",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "command": "cd lean && lake exe cache get && lake build",
+  "lake_build": "succeeded, 3535 jobs",
+  "leanchecker": {
+    "MultinomialTVConjecture.NonVacuity": 0,
+    "Solution": 0
+  },
+  "note": "lake build and lake env leanchecker both exited 0 at this SHA. The README's six-kernel comparator was not re-run. Challenge.lean still contains sorry stubs; leanchecker exit 0 does not reject those. The lakefile requires Mathlib. The only zero-mathlib string denies that label."
+}

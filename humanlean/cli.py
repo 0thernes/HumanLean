@@ -218,6 +218,17 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--verdicts", default=None)
     p.add_argument("--offline", action="store_true")
     sub.add_parser("kernel-replay")
+    p = sub.add_parser("claim-map")
+    p.add_argument("--repo", required=True)
+    p.add_argument("--history", default=None)
+    p.add_argument("--out", required=True)
+    p = sub.add_parser("typecheck-lts")
+    p.add_argument("--map", required=True)
+    p.add_argument("--repo", required=True)
+    p.add_argument("--history", required=True)
+    p.add_argument("--out", required=True)
+    p.add_argument("--workers", type=int, default=4)
+    p.add_argument("--sample", type=int, default=40)
     args = parser.parse_args(argv)
     if args.cmd == "verify":
         return cmd_verify(run_lake=not args.skip_lake)
@@ -290,6 +301,23 @@ def main(argv: list[str] | None = None) -> int:
             network=not args.offline,
         )
         print(out)
+        return 0
+    if args.cmd == "claim-map":
+        from .claimmap import write_map
+        stats = write_map(Path(args.repo), Path(args.out), Path(args.history) if args.history else None)
+        print(json.dumps(stats, indent=2)[:2000])
+        return 0
+    if args.cmd == "typecheck-lts":
+        from .typecheck_lts import run_typecheck
+        stats = run_typecheck(
+            Path(args.map),
+            Path(args.repo),
+            Path(args.history),
+            Path(args.out),
+            workers=args.workers,
+            sample=args.sample,
+        )
+        print(json.dumps(stats, indent=2))
         return 0
     if args.cmd == "kernel-replay":
         from .kernels import replay_report

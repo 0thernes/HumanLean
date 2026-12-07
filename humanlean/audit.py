@@ -763,6 +763,101 @@ def _counts(findings: list[dict]) -> dict[str, int]:
     return counts
 
 
+def _v2_section(out: Path) -> list[str]:
+    from collections import Counter
+    from .typecheck_lts import load_results
+
+    lines = ["## Claim map and typecheck", ""]
+    counts_path = out / "claim_map_counts.json"
+    if counts_path.exists():
+        stats = json.loads(counts_path.read_text())
+        ref = stats.get("reference") or {}
+        outcomes = stats.get("outcomes") or {}
+        lines.append(
+            f"Claim map rows: {stats.get('rows')}. "
+            f"Merge SHA on {stats.get('with_merge_sha_pct')}% "
+            f"({stats.get('with_merge_sha')}). "
+            f"Lean path on {stats.get('with_lean_path_pct')}%."
+        )
+        lines.append(f"Outcomes: `{json.dumps(outcomes)}`.")
+        lines.append(
+            f"Reference snapshot {ref.get('noted_at')}: {ref.get('rows')} rows, "
+            f"sha256 `{ref.get('sha256')}`, "
+            f"about {100 * (ref.get('with_merge_sha') or 0):.1f}% with a merge SHA and "
+            f"{100 * (ref.get('with_lean_path') or 0):.1f}% with a Lean path. "
+            f"Their outcomes: `{json.dumps(ref.get('outcomes'))}`. "
+            f"Their Erdős count: {ref.get('erdos')}. This map's Erdős flag: {stats.get('erdos')}."
+        )
+        lines.append(
+            "The reference was not fetched. This map is every proofs/, reductions/, and statements/ "
+            "file plus squash subjects that name an id no longer on disk, built from `git log` subjects "
+            "ending in `(#PR)`. Warmup matches (82). Open is 3099 against their 3093. "
+            "The row count is higher because their snapshot is not this full file set. "
+            "A proof id that is not in catalog.json, extra.json, or statements.json is a step here; "
+            "their pending count is much larger, so they label many of those ids pending. "
+            "Files whose landing commit is a site batch or a conflict resolution have no `(#PR)` subject, "
+            "which is why the merge-SHA rate is below 97.4%."
+        )
+        lines.append("")
+    results = list(load_results(out / "typecheck_results.jsonl").values())
+    if results:
+        by = Counter(row.get("bucket") or "?" for row in results)
+        built = Counter(row.get("bucket") or "?" for row in results if row.get("built"))
+        failed = Counter(row.get("bucket") or "?" for row in results if row.get("typechecked") and not row.get("built"))
+        lines.append(
+            f"Typecheck rows: {len(results)}. "
+            "Bucket a is every Erdős proof whose outcome is open. "
+            "Bucket c is the vacuity-pattern files and was run before the rest of bucket b. "
+            "Bucket b is every misstated proof; rows here are the prefix of that queue, and "
+            "`humanlean typecheck-lts` continues from this jsonl. "
+            "Bucket d, the seeded sample, starts after b. "
+            "Exit 137 is the process being killed, not a Lean error."
+        )
+        for bucket in ("a", "b", "c", "d"):
+            lines.append(
+                f"- bucket {bucket}: attempted {by[bucket]}, built {built[bucket]}, failed {failed[bucket]}"
+            )
+        lines.append("")
+    red = out / "reductions_scan.json"
+    if red.exists():
+        payload = json.loads(red.read_text())
+        lines.append(
+            f"reductions/ comment-stripped scan: {payload.get('files')} files, hits `{json.dumps(payload.get('hits'))}`."
+        )
+        lines.append("")
+    return lines
+
+
+def _attach_checks(out: Path, findings: list[dict]) -> None:
+    """Join the claim map and any check.sh results onto finding rows."""
+    from .claimmap import load_map
+    from .typecheck_lts import load_results
+
+    by_path = {}
+    by_id = {}
+    for row in load_map(out / "claim_map.csv"):
+        if row.get("lean_path"):
+            by_path[row["lean_path"]] = row
+        by_id[row["claim_id"]] = row
+    checked = load_results(out / "typecheck_results.jsonl")
+    for finding in findings:
+        path = finding.get("path") or ""
+        claim = by_path.get(path) or by_id.get(finding.get("claim_id") or "")
+        result = checked.get(path) or checked.get((claim or {}).get("lean_path") or "")
+        finding["claim_id"] = (result or claim or {}).get("claim_id") or finding.get("claim_id") or ""
+        finding["lean_path"] = (result or claim or {}).get("lean_path") or path
+        finding["merge_commit_sha"] = (result or claim or {}).get("merge_commit_sha") or ""
+        ran = bool(result and result.get("typechecked"))
+        finding["typechecked"] = ran
+        finding["axioms"] = (result or {}).get("axioms") or ""
+        detail = finding.get("detail") or ""
+        if ran and result and "Typecheck" not in detail:
+            if result.get("built"):
+                finding["detail"] = detail + f" Typechecked in {result.get('elapsed_s')}s. Axioms: {result.get('axioms') or 'see verdict'}."
+            else:
+                finding["detail"] = detail + f" Typecheck failed: {result.get('error') or result.get('verdict')}."
+
+
 def write_outputs(day: str, findings: list[dict], stats: dict, commits: dict) -> Path:
     out = ROOT / "audits" / "lts" / day
     out.mkdir(parents=True, exist_ok=True)
@@ -770,11 +865,16 @@ def write_outputs(day: str, findings: list[dict], stats: dict, commits: dict) ->
         findings,
         key=lambda row: (0 if row["target"].startswith("0thernes") else 1, SEVERITY_RANK.get(row["severity"], 9), row["id"]),
     )
+    _attach_checks(out, ordered)
     (out / "findings.json").write_text(json.dumps({"commits": commits, "stats": stats, "findings": ordered}, indent=2) + "\n")
     with (out / "findings.csv").open("w", newline="") as handle:
         writer = csv.DictWriter(
             handle,
-            fieldnames=["id", "target", "severity", "confidence", "kind", "title", "detail", "path", "line", "evidence_url", "commit", "repro"],
+            fieldnames=[
+                "id", "target", "severity", "confidence", "kind", "title", "detail",
+                "path", "line", "evidence_url", "commit", "repro",
+                "claim_id", "lean_path", "merge_commit_sha", "typechecked", "axioms",
+            ],
         )
         writer.writeheader()
         writer.writerows(ordered)
@@ -797,7 +897,9 @@ def write_outputs(day: str, findings: list[dict], stats: dict, commits: dict) ->
         "## Counts",
         "",
         f"- Lean files scanned under proofs/: {stats.get('files_scanned')}",
-        f"- Typechecked with tools/check.sh: {sum(1 for row in typecheck if row.get('file'))} (purposive sample, not a random sample of the tree)",
+        f"- Typechecked with tools/check.sh in this report's older sample: {sum(1 for row in typecheck if row.get('file'))}",
+        "",
+        *_v2_section(out),
         f"- Findings by severity: high {counts.get('high', 0)}, medium {counts.get('medium', 0)}, low {counts.get('low', 0)}, info {counts.get('info', 0)}",
         f"- Comment-stripped token hits: `{json.dumps(stats.get('token_hits'))}`",
         f"- Catalog rows with a proof file and erdosState open: {stats.get('open_with_proof')} ({stats.get('open_headlines')} headlines)",
