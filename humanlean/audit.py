@@ -13,6 +13,7 @@ import json
 import os
 import re
 import subprocess
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -400,6 +401,13 @@ def lts_findings(repo: Path, commit: str, verdicts: Path | None, network: bool) 
             )
         )
 
+    live_path = ROOT / "audits" / "lts" / "erdos-live.json"
+    prior_live = {}
+    if live_path.exists():
+        try:
+            prior_live = json.loads(live_path.read_text())
+        except json.JSONDecodeError:
+            prior_live = {}
     live = {}
     numbers = []
     for problem in headlines:
@@ -423,8 +431,17 @@ def lts_findings(repo: Path, commit: str, verdicts: Path | None, network: bool) 
             seen.append(number)
     if network:
         for number in seen:
-            live[str(number)] = fetch_erdos(number)
+            got = fetch_erdos(number)
+            saved = prior_live.get(str(number)) or {}
+            if not got.get("problem_text_id") and saved.get("problem_text_id"):
+                got = dict(saved)
+                got["refresh_error"] = "later fetch had no status id; kept the earlier page"
+            live[str(number)] = got
+            if got.get("problem_text_id"):
+                prior_live[str(number)] = got
             time.sleep(0.4)
+        live_path.parent.mkdir(parents=True, exist_ok=True)
+        live_path.write_text(json.dumps(prior_live, indent=2) + "\n")
 
     page_708 = live.get("708") or {}
     for finding in findings:
@@ -879,7 +896,7 @@ def run(
     day: str | None = None,
 ) -> Path:
     day = day or pacific_day()
-    cache = ROOT / "audits" / "_cache"
+    cache = Path(tempfile.gettempdir()) / "humanlean-audit"
     commits = {"humanlean": _head(ROOT), "lts": None, "multinomial": None}
     lts_error = None
     if target in {"all", "lts"}:

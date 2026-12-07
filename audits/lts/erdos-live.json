@@ -1,0 +1,132 @@
+{
+  "602": {
+    "url": "https://www.erdosproblems.com/602",
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 1,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
+  },
+  "708": {
+    "url": "https://www.erdosproblems.com/708",
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 1,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
+  },
+  "691": {
+    "url": "https://www.erdosproblems.com/691",
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 0,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
+  },
+  "1110": {
+    "url": "https://www.erdosproblems.com/1110",
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 3,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
+  },
+  "906": {
+    "url": "https://www.erdosproblems.com/906",
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 2,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
+  },
+  "332": {
+    "url": "https://www.erdosproblems.com/332",
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 0,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
+  },
+  "311": {
+    "url": "https://www.erdosproblems.com/311",
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 0,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
+  },
+  "295": {
+    "url": "https://www.erdosproblems.com/295",
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 1,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
+  },
+  "124": {
+    "url": "https://www.erdosproblems.com/124",
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 0,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
+  },
+  "50": {
+    "url": "https://www.erdosproblems.com/50",
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 0,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
+  }
+}

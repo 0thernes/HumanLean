@@ -18,7 +18,7 @@ from pathlib import Path
 
 from .util import ROOT
 
-SKIP_PARTS = {".lake", ".git", "__pycache__", "build", "stamps"}
+SKIP_PARTS = {".lake", ".git", "__pycache__", "build", "stamps", "_cache"}
 SKIP_FILES = {"MANIFEST.sha256", "SHA256SUMS", "provenance/swhid.json"}
 OTS_MAGIC = b"\x00OpenTimestamps\x00\x00Proof\x00\xbf\x89\xe2\xe8\x84\xe8\x92\x94"
 SHA256_OID = bytes.fromhex("0609608648016503040201")

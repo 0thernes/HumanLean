@@ -64,11 +64,11 @@ Repro: `cd lean && lake exe cache get && lake build`
 
 ## Top findings
 
-### LTS-erdos-602 (high, medium)
+### LTS-erdos-602 (high, high)
 
 Erdős 602 is kernel-accepted in open-math-agents while the catalog and erdosproblems.com do not mark it solved
 
-proofs/Erdos602.erdos_602.lean exists. data/catalog.json records kind open and erdosState open for Erdos602.erdos_602. tools/check.sh on this checkout accepted it against FormalConjectures.ErdosProblems.602 at upstreamCommit 9097e2f90e66d2f6244209cb1c07f7120d17ec53 with axioms propext, Classical.choice, Quot.sound, and the verdict JSON still says kind open. Fetched https://www.erdosproblems.com/602: problem-text id is None, proof expositions None, proof claims None. The stylesheet's solved id is the string solved. This page's id is not solved. This audit does not judge the combinatorial argument, and it did not post on the site.
+proofs/Erdos602.erdos_602.lean exists. data/catalog.json records kind open and erdosState open for Erdos602.erdos_602. tools/check.sh accepted it against FormalConjectures.ErdosProblems.602 at upstreamCommit 9097e2f90e66d2f6244209cb1c07f7120d17ec53 with axioms propext, Classical.choice, Quot.sound, and the verdict JSON still says kind open. Fetched https://www.erdosproblems.com/602: problem-text id is 'neutral', proof expositions 0, proof claims 1. The stylesheet's solved id is the string solved. This page's id is not solved. A later CI fetch got HTTP 502 and did not replace this page. This audit does not judge the combinatorial argument, and it did not post on the site.
 
 Evidence: https://www.erdosproblems.com/602
 
@@ -78,7 +78,7 @@ Repro: `git clone --depth 1 https://github.com/lefttosolve2/open-math-agents.git
 
 Erdős 708: checker-accepted upper bound contradicts the lower bound in the statement comment
 
-statements/erdos-708.lean defines g as sInf of AdmissibleSize and its theorem main is sorry. The comment records Erdős and Surányi: g(n) ≥ (2-o(1))n. proofs/erdos-708.lean proves g n ≤ n + 1, with a branch that rewrites an empty admissible set through Nat.sInf_empty (sInf of the empty set of naturals is 0). g(n) ≤ n+1 and g(n) ≥ (2-o(1))n cannot both hold for large n, so the formal g is not the g in that comment. tools/check.sh accepted the proof: axioms propext, Classical.choice, Quot.sound. The stronger source question g(n) ≤ 2n is discussed in the comment and is not a separate theorem. Live page https://www.erdosproblems.com/708: problem-text id None, proof expositions None, proof claims None.
+statements/erdos-708.lean defines g as sInf of AdmissibleSize and its theorem main is sorry. The comment records Erdős and Surányi: g(n) ≥ (2-o(1))n. proofs/erdos-708.lean proves g n ≤ n + 1, with a branch that rewrites an empty admissible set through Nat.sInf_empty (sInf of the empty set of naturals is 0). g(n) ≤ n+1 and g(n) ≥ (2-o(1))n cannot both hold for large n, so the formal g is not the g in that comment. tools/check.sh accepted the proof: axioms propext, Classical.choice, Quot.sound. The stronger source question g(n) ≤ 2n is discussed in the comment and is not a separate theorem. Live page https://www.erdosproblems.com/708: problem-text id 'neutral', proof expositions 0, proof claims 1. A later CI fetch got HTTP 502 and did not replace this page.
 
 Evidence: https://www.erdosproblems.com/708
 
@@ -158,43 +158,124 @@ These verdicts were produced at `4c8bf1e15683669538b3e6d175badaccc12b5a9d`, whic
 {
   "602": {
     "url": "https://www.erdosproblems.com/602",
-    "error": "HTTP Error 502: Bad Gateway"
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 1,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
   },
   "708": {
     "url": "https://www.erdosproblems.com/708",
-    "error": "HTTP Error 502: Bad Gateway"
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 1,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
   },
   "691": {
     "url": "https://www.erdosproblems.com/691",
-    "error": "HTTP Error 502: Bad Gateway"
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 0,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
   },
   "1110": {
     "url": "https://www.erdosproblems.com/1110",
-    "error": "HTTP Error 502: Bad Gateway"
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 3,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
   },
   "906": {
     "url": "https://www.erdosproblems.com/906",
-    "error": "HTTP Error 502: Bad Gateway"
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 2,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
   },
   "332": {
     "url": "https://www.erdosproblems.com/332",
-    "error": "HTTP Error 502: Bad Gateway"
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 0,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
   },
   "311": {
     "url": "https://www.erdosproblems.com/311",
-    "error": "HTTP Error 502: Bad Gateway"
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 0,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
   },
   "295": {
     "url": "https://www.erdosproblems.com/295",
-    "error": "HTTP Error 502: Bad Gateway"
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 1,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
   },
   "124": {
     "url": "https://www.erdosproblems.com/124",
-    "error": "HTTP Error 502: Bad Gateway"
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_expositions": 0,
+    "proof_claims": 0,
+    "stylesheet": {
+      "open": "#E9967A",
+      "neutral": "#F0E68C",
+      "solved": "#8FBC8F"
+    },
+    "note": "The status is the id attribute of div.problem-text. style.css maps open, neutral, and solved to different colors. neutral is not the solved id."
   },
   "50": {
     "url": "https://www.erdosproblems.com/50",
-    "error": "HTTP Error 502: Bad Gateway"
-  }
-}
+    "http": 200,
+    "problem_text_id": "neutral",
+    "proof_exposit
 ```
