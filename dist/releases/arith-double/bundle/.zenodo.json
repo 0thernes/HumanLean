@@ -2,7 +2,7 @@
   "title": "HumanLean",
   "description": "Certificates for human-AI claims: Lean 4.35.0 kernel checks, source records, falsifiability conditions, and an attack taxonomy. The Collatz cycle bound is not a proof of the Collatz conjecture. DOI not minted.",
   "upload_type": "software",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "publication_date": "2026-12-06",
   "access_right": "open",
   "license": "Apache-2.0",

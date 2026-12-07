@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use HumanLean, cite it with this metadata."
 type: software
 title: "HumanLean"
-version: 0.2.5
+version: 0.2.6
 date-released: 2026-12-06
 license: Apache-2.0
 doi: 10.5281/zenodo.PENDING
