@@ -1,0 +1,101 @@
+rank,id,statement_text,status
+1,oeis-a127081.R1.H1,a 5 = 32,untested; no proof on main and no open PR at 02:19 UTC
+2,oeis-a127081.R1.H2,a 24 = 144855,untested; no proof on main and no open PR at 02:19 UTC
+3,oeis-a394750.R1.H1,a 23 = 752293,untested; no proof on main and no open PR at 02:19 UTC
+4,oeis-a140454.R1.H4,a 9 = 4387106,untested; no proof on main and no open PR at 02:19 UTC
+5,oeis-a394750.R1.H2,a 24 = 1354363,untested; no proof on main and no open PR at 02:19 UTC
+6,oeis-a140454.R1.H3,a 7 = 74914 ∧ a 8 = 563533,untested; no proof on main and no open PR at 02:19 UTC
+7,oeis-a076870.R1.H2,a 3 = 8 ∧ a 4 = 20 ∧ a 5 = 24,untested; no proof on main and no open PR at 02:19 UTC
+8,oeis-a076870.R1.H3,a 6 = 42 ∧ a 7 = 48 ∧ a 8 = 96,untested; no proof on main and no open PR at 02:19 UTC
+9,oeis-a095371.R1.H1,a 24 = 73 ∧ a 25 = 94 ∧ a 26 = 99,untested; no proof on main and no open PR at 02:19 UTC
+10,oeis-a328899.R1.H3,a 32 = 4620 ∧ a 33 = 5040 ∧ a 34 = 6300,untested; no proof on main and no open PR at 02:19 UTC
+11,oeis-a328899.R1.H4,a 35 = 7560 ∧ a 36 = 9240 ∧ a 37 = 10080,untested; no proof on main and no open PR at 02:19 UTC
+12,oeis-a328899.R1.H1,a 24 = 840 ∧ a 25 = 1260 ∧ a 26 = 1680 ∧ a 27 = 1980,untested; no proof on main and no open PR at 02:19 UTC
+13,oeis-a328899.R1.H2,a 28 = 2520 ∧ a 29 = 3360 ∧ a 30 = 3780 ∧ a 31 = 3960,untested; no proof on main and no open PR at 02:19 UTC
+14,oeis-a114784.R1.H2.R1.H1,HasPrime 7,untested; no proof on main and no open PR at 02:19 UTC
+15,oeis-a293142.R1.H1,IsGreatest (S 3) 7,untested; no proof on main and no open PR at 02:19 UTC
+16,oeis-a293142.R1.H4,IsGreatest (S 6) 211,untested; no proof on main and no open PR at 02:19 UTC
+17,oeis-a293142.R1.H2,IsGreatest (S 4) 1013,untested; no proof on main and no open PR at 02:19 UTC
+18,oeis-a113890.R1.H1.R1.H3,(prefixed 240 239).Prime,untested; no proof on main and no open PR at 02:19 UTC
+19,oeis-a113890.R1.H1.R1.H4,(prefixed 977 439).Prime,untested; no proof on main and no open PR at 02:19 UTC
+20,oeis-a000215.R2.H1.R2.H1,¬ (2 ^ (2 ^ 20) + 1).Prime,untested; no proof on main and no open PR at 02:19 UTC
+21,oeis-a000215.R2.H1.R2.H2,¬ (2 ^ (2 ^ 24) + 1).Prime,untested; no proof on main and no open PR at 02:19 UTC
+22,oeis-a113889.R1.H1.R1.H3,OMA.S_oeis_a113889.HasPrime 62,untested; no proof on main and no open PR at 02:19 UTC
+23,SierpinskiNumber.prime_sierpinski_problem.R1.H2.R1.H1,(90527 * 2 ^ 9162167 + 1 : ℕ).Prime,untested; no proof on main and no open PR at 02:19 UTC
+24,SierpinskiNumber.prime_sierpinski_problem.R1.H2.R1.H2,(168451 * 2 ^ 19375200 + 1 : ℕ).Prime,untested; no proof on main and no open PR at 02:19 UTC
+25,oeis-a318239.R1.H3,IsGreatest {k : ℕ | IsRecord k ∧ Odd k} 45,untested; no proof on main and no open PR at 02:19 UTC
+26,PollocksConjecture.pollock_tetrahedral.R1.H1,IsGreatest NotSumOfFourTetrahedral 343867,untested; no proof on main and no open PR at 02:19 UTC
+27,oeis-a318239.R1.H1,IsGreatest {k : ℕ | IsRecord k ∧ k.Prime} 11,untested; no proof on main and no open PR at 02:19 UTC
+28,oeis-a318239.R1.H2,IsGreatest {k : ℕ | IsRecord k ∧ Squarefree k} 42,untested; no proof on main and no open PR at 02:19 UTC
+29,oeis-a387760.R1.H2,"∀ k : Nat, 256 < k → ¬ ((64 * 3 ^ k - 1).Prime ∧ (64 * 3 ^ k + 1).Prime)",untested; no proof on main and no open PR at 02:19 UTC
+30,oeis-a035026.R1.H1,"∀ i : Fin lastIndices.length, IsGreatest (occurrences i.val) lastIndices[i]",untested; no proof on main and no open PR at 02:19 UTC
+31,oeis-a341658.R1.H1,(13 : ℕ).Prime ∧ (13 ^ 2 - 1).divisors.card = 32 ∧ (17 : ℕ).Prime ∧ (17 ^ 2 - 1).divisors.card = 32,untested; no proof on main and no open PR at 02:19 UTC
+32,oeis-a319476.R1.H2.R1.H1,5 ≤ a 9,untested; no proof on main and no open PR at 02:19 UTC
+33,oeis-a066435.R1.H2,WithThree,untested; no proof on main and no open PR at 02:19 UTC
+34,oeis-a066435.R1.H1,WithoutThree,untested; no proof on main and no open PR at 02:19 UTC
+35,mo-106746.R1.H1,genus 5 2 = 2,untested; no proof on main and no open PR at 02:19 UTC
+36,oeis-a338119.R1.H1,S.ncard = 124,untested; no proof on main and no open PR at 02:19 UTC
+37,oeis-a381678.R1.H1,(a 18622 = -1),untested; no proof on main and no open PR at 02:19 UTC
+38,oeis-a381678.R1.H2,(a 62206 = -1),untested; no proof on main and no open PR at 02:19 UTC
+39,oeis-a381678.R1.H3,(a 74453 = -1),untested; no proof on main and no open PR at 02:19 UTC
+40,opg-waring-rank-of-determinant.R1.H2.R1.H1,¬ HasPowerSum 16,untested; no proof on main and no open PR at 02:19 UTC
+41,oeis-a093811.R1.H3.R1.H1.R1.H2,recordAt (10^8-2),untested; no proof on main and no open PR at 02:19 UTC
+42,KaplanskyUInvariant.u_invariant_values.variants.two_pow_add_one.R1.H1,IsUInvariant 9,untested; no proof on main and no open PR at 02:19 UTC
+43,oeis-a381678.R1.H4,(a 133125 = -1),untested; no proof on main and no open PR at 02:19 UTC
+44,oeis-a179831.R1.H1,entry 164 = false,untested; no proof on main and no open PR at 02:19 UTC
+45,oeis-a003075.R1.H2.R1.H4.R1.H2,56 ≤ minSize 15,untested; no proof on main and no open PR at 02:19 UTC
+46,OpenQuantumProblem23.hasSICPOVM_58.R2.H1,pentagon boundary,untested; no proof on main and no open PR at 02:19 UTC
+47,oeis-a057905.R1.H1,7373170279850 ∈ S,untested; no proof on main and no open PR at 02:19 UTC
+48,Constant14.c14_lower_bound.R1.H1,5 ≤ Constant14.C14,untested; no proof on main and no open PR at 02:19 UTC
+49,Constant14.c14_lower_bound_improved.R2.H1.R1.H1,5 ≤ Constant14.C14,untested; no proof on main and no open PR at 02:19 UTC
+50,oeis-a137727.R1.H3,HasFreq 3 (8 / 33),untested; no proof on main and no open PR at 02:19 UTC
+51,oeis-a137727.R1.H4,HasFreq 7 (8 / 33),untested; no proof on main and no open PR at 02:19 UTC
+52,Erdos151.erdos_151.variants.cliqueFree_four.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2,8 ≤ Erdos151.H 28,untested; no proof on main and no open PR at 02:19 UTC
+53,mo-476578.R1.H2,{r : ℚ | 1 ≤ r} ⊆ S,untested; no proof on main and no open PR at 02:19 UTC
+54,oeis-a003075.R1.H2.R1.H1,(45 ≤ minSize 13),untested; no proof on main and no open PR at 02:19 UTC
+55,oeis-a003075.R1.H2.R1.H2,(51 ≤ minSize 14),untested; no proof on main and no open PR at 02:19 UTC
+56,oeis-a003075.R1.H2.R1.H3,(56 ≤ minSize 15),untested; no proof on main and no open PR at 02:19 UTC
+57,oeis-a137727.R1.H1,HasFreq 1 (17 / 66),untested; no proof on main and no open PR at 02:19 UTC
+58,oeis-a137727.R1.H2,HasFreq 9 (17 / 66),untested; no proof on main and no open PR at 02:19 UTC
+59,RamseyNumbers.ramsey_number_five_five_upper_bound.R1.H1,IsGraphRamsey 25 4 5,untested; no proof on main and no open PR at 02:19 UTC
+60,oeis-a077800.R1.H2,"1.840503 < ∑' p, w p",untested; no proof on main and no open PR at 02:19 UTC
+61,oeis-a077800.R1.H3,"∑' p, w p < 2.288490",untested; no proof on main and no open PR at 02:19 UTC
+62,oeis-a317518.R1.H1,(terms.ncard = 120),untested; no proof on main and no open PR at 02:19 UTC
+63,oeis-a083544.R1.H2,PrimeTuplesWithSign 1,untested; no proof on main and no open PR at 02:19 UTC
+64,oeis-a167161.R1.H2,Function.Surjective a,untested; no proof on main and no open PR at 02:19 UTC
+65,RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H1,IsGraphRamsey 85 5 6,untested; no proof on main and no open PR at 02:19 UTC
+66,Constant6a.c6a_upper_bound_improved.R1.H2,Constant6a.C6a ≠ 1 / 2,untested; no proof on main and no open PR at 02:19 UTC
+67,oeis-a282529.R1.H2,Transcendental ℚ value,untested; no proof on main and no open PR at 02:19 UTC
+68,oeis-a356037.R1.H1,5 ∈ {m : ℕ | Enough m},untested; no proof on main and no open PR at 02:19 UTC
+69,Constant6a.c6a_eq_half.R1.H2,1 / 2 ≤ Constant6a.C6a,untested; no proof on main and no open PR at 02:19 UTC
+70,RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H2,IsGraphRamsey 25 4 5,untested; no proof on main and no open PR at 02:19 UTC
+71,oeis-a285332.R1.H1,"let f (n : ℕ) := Finset.equivBitIndices.symm (n.primeFactors.image (Nat.count Nat.Prime)) ∀ n > 1, ∀ j > 0, f^[j] n ≠ n",untested; no proof on main and no open PR at 02:19 UTC
+72,oeis-a108069.R1.H2,"∀ x ∈ Set.range a, x ≤ 4",untested; no proof on main and no open PR at 02:19 UTC
+73,oeis-a083544.R1.H1,PrimeTuplesWithSign (-1),untested; no proof on main and no open PR at 02:19 UTC
+74,arxiv-2606.25094.R1.H1,(IndividualConjectures),untested; no proof on main and no open PR at 02:19 UTC
+75,erdos-528.R1.H4,2.62 ≤ C 2 ∧ C 2 ≤ 2.696,untested; no proof on main and no open PR at 02:19 UTC
+76,oeis-a332664.R1.H4,Set.ncard (NotRep 9) = 381,untested; no proof on main and no open PR at 02:19 UTC
+77,oeis-a057905.R1.H2,"∀ n ∈ S, n ≤ 7373170279850",untested; no proof on main and no open PR at 02:19 UTC
+78,oeis-a105887.R1.H1,Claim 7 (10 / 47) (80 / 95),untested; no proof on main and no open PR at 02:19 UTC
+79,OeisA153330.conjecture2.R1.H2,OeisA153330.indices 6 = {2},untested; no proof on main and no open PR at 02:19 UTC
+80,oeis-a365861.R1.H1,(Set.InjOn a (Set.Ici 1)),untested; no proof on main and no open PR at 02:19 UTC
+81,Hall.weak_hall_conjecture.R1.H2,Hall.HallConjectureExp 2⁻¹,untested; no proof on main and no open PR at 02:19 UTC
+82,oeis-a373616.R1.H2.R1.H3,"∀ n ∈ S, n%3=2 → n ≤ 1612172",untested; no proof on main and no open PR at 02:19 UTC
+83,oeis-a105887.R1.H2,Claim 11 (12 / 47) (96 / 95),untested; no proof on main and no open PR at 02:19 UTC
+84,oeis-a105887.R1.H3,Claim 13 (10 / 47) (80 / 95),untested; no proof on main and no open PR at 02:19 UTC
+85,OeisA153330.conjecture2.R1.H3,OeisA153330.indices 16 = {8},untested; no proof on main and no open PR at 02:19 UTC
+86,oeis-a105887.R1.H4,Claim 14 (15 / 47) (120 / 95),untested; no proof on main and no open PR at 02:19 UTC
+87,DiophantineTuple.hasUniqueExtension_of_forall.R1.H3,NoIntegralDiophantineFiveTuple,untested; no proof on main and no open PR at 02:19 UTC
+88,Erdos835.johnson_chromaticNumber.R1.H2.R1.H1,¬ (johnson 20 10).Colorable 11,untested; no proof on main and no open PR at 02:19 UTC
+89,OeisA153330.conjecture2.R1.H4,"OeisA153330.indices 3 = {4, 5}",untested; no proof on main and no open PR at 02:19 UTC
+90,MeynielConjecture.meyniel_conjecture.R2.H2.R1.H1,Remaining (fun b n => 4*b ≤ n),untested; no proof on main and no open PR at 02:19 UTC
+91,MeynielConjecture.meyniel_conjecture.R2.H2.R1.H2,Remaining (fun b n => n < 4*b),untested; no proof on main and no open PR at 02:19 UTC
+92,oeis-a015134.R1.H1,OMA.S_oeis_a015134.Bartell2023,untested; no proof on main and no open PR at 02:19 UTC
+93,oeis-a015134.R1.H2,OMA.S_oeis_a015134.Bartell2024,untested; no proof on main and no open PR at 02:19 UTC
+94,PoincareConjecture.poincare_conjecture.variants.smooth_other_cases.R1.H3,¬ SmoothConjectureFor.{0} 176,untested; no proof on main and no open PR at 02:19 UTC
+95,oeis-a014120.R1.H2,"∀ m < N21, ¬ HasPersistence m 21",untested; no proof on main and no open PR at 02:19 UTC
+96,oeis-a340708.R1.H1,"∀ d ∈ Denominators 19, d ≤ 22233",untested; no proof on main and no open PR at 02:19 UTC
+97,oeis-a340708.R1.H2,"∀ d ∈ Denominators 20, d ≤ 39918",untested; no proof on main and no open PR at 02:19 UTC
+98,oeis-a205531.R1.H2.R1.H1,"∀ k q y : Nat, k.Prime → q.Prime → k < q → let g := Nat.gcd (k-1) (q-1) 30 < g → q ≤ 12^((g+2)^2) → ¬ IsUnderwoodWitness (k*q) y",untested; no proof on main and no open PR at 02:19 UTC
+99,Green100.green_100.variants.higman_isSofic.R1.H1,modelsFor generatorConjugatePower,untested; no proof on main and no open PR at 02:19 UTC
+100,arxiv-2404.04085.R1.H1,HasMagneticDepth 1 candidateFour,untested; no proof on main and no open PR at 02:19 UTC
