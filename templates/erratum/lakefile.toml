@@ -1,0 +1,8 @@
+name = "Erratum"
+defaultTargets = ["Statement", "Counterexample"]
+
+[[lean_lib]]
+name = "Statement"
+
+[[lean_lib]]
+name = "Counterexample"

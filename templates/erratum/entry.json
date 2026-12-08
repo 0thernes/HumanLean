@@ -1,0 +1,14 @@
+{
+  "id": "YYYY-MM-DD-slug",
+  "kind": "erratum",
+  "label": "statement mismatch",
+  "target": {"repo": "owner/name", "commit": "0000000000000000000000000000000000000000", "path": "", "declaration": ""},
+  "source": {"title": "", "id": "", "locator": ""},
+  "summary": "",
+  "still_stands": "",
+  "repair": null,
+  "lean": {"statement": "Statement.lean", "proof": null, "kernel_checked": false, "axioms": []},
+  "status": "open",
+  "filed": [],
+  "history": []
+}

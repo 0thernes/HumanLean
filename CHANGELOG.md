@@ -2,6 +2,20 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07 (Kim Morrison's Lean tools, HUM-6)
+
+Adopted tools and write-ups by Kim Morrison (github.com/kim-em) and the Lean FRO. Each upstream's licence was read first; nothing is vendored. Licensed repositories are pinned by commit; overfull and lean-minimizer publish no licence, so they are fetched into a local cache at run time and never redistributed. Credits are in `CITATION.cff` (`references:`), `README.md`, and `NOTICE`.
+
+- Seventh kernel: Overfull (Lean kernel in plain TeX) at `b275736e`. `python3 -m humanlean kernel-overfull` exports declarations with the toolchain's `leanexport` and requires ACCEPT on `HumanLean.Challenge.at_bound` (368 export lines, 18 s) and `two_plus_two` (2,248 lines, 180 s), and REJECT on a tampered control. Skipped when `tex` is absent. The extended target `pigeon` (8,004 lines) is ACCEPT in 898 s. `double_add` (73,466 lines) gave no verdict in 900 s and is not a target. `docs/SIX_KERNELS.md` section 7.
+- Independent replay standard after `erdos-unit-distance-comparator`: `docs/REPLAY_STANDARD.md`, `templates/replay/` (builds).
+- Errata format after `sheaf-of-rings` and `sawin-prop3`: `docs/ERRATA_FORMAT.md`, `templates/erratum/` (builds; axioms locked by `#guard_msgs`). "Disproof" only when the negation is kernel-checked.
+- Manifest SHA-256 in Lean with `lean-crypto-hash` at `4fa361c6`: `tools/leanhash/`. On the updated main, Python and Lean agree on all 451 manifest lines. Computed by compiled Lean, not a kernel proof. Pins v4.33.1, because the dependency fails on v4.35.0 under its own `warningAsError`.
+- `docs/ROADMAP_PATTERN.md` from Arcturus and ArcturusRoadmap (docs only).
+- `experiments/certified-bounds/`: the verified `lp` tactic (`leanprover/lp-tactic` `86634295` with `lp-backend-pure` `f63491f0`) builds on v4.35.0 without Mathlib; two example bounds, axioms `propext`, `Classical.choice`, `Quot.sound`. hex-dev and `leanprover/sos` need Mathlib and are not adopted; `docs/CERTIFIED_BOUNDS.md`.
+- `tools/minimize.sh` (lean-minimizer `93bad500`, built on v4.35.0) and `docs/REPRODUCIBLE_ENV.md` (bubble `f3ca00c2`, Dockerfile fallback).
+- Palomar Registry: `formalization.yaml` (v0.4 schema, 0 errors), `registry/palomar/palomar-preflight.yml` (inactive), `docs/PALOMAR_SUBMISSION.md`. Not submitted. Blockers: the compared claims are demonstrations, the Challenge imports `HumanLean.Checked`, and four `.lean` files lack `module`.
+- `tools/check.sh`: one local gate for all of the above. Run on 2026-12-08 (UTC+8): exit 0, with Overfull skipped by `HUMANLEAN_SKIP_OVERFULL` to keep memory low; the Overfull verdicts above were recorded earlier the same day. `.github/workflows/integrations.yml`: CI for the Lean manifest check, Overfull, and the lp experiment (non-blocking).
+
 ## 2026-12-07 (faddat review_ready status)
 
 Added status columns to `audits/lts/2026-12-07/faddat/review_ready.csv`, and a `review_ready_status` field in `review_ready.json`. The statuses come from a live per-id GitHub search for open "Review: <id>" issues and PRs:

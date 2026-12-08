@@ -1,0 +1,14 @@
+name = "ClaimReplay"
+defaultTargets = ["Challenge", "Solution"]
+
+# Pin the substantive repository by full commit. Never a branch or tag.
+# [[require]]
+# name = "SubstantiveLibrary"
+# git = "https://github.com/0thernes/<repo>.git"
+# rev = "<40-hex commit>"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

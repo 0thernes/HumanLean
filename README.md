@@ -19,6 +19,8 @@ The Collatz proofs are the supplied development in `vendor/collatz-contfrac`. Th
 
 `docs/SIX_KERNELS.md` names them. `lake build`, the axiom whitelist, the structural comparator, non-vacuity, and the adversarial theorems ran. An independent kernel (`lean4checker`, `nanoda`, Lean4Lean) did not: those binaries are not installed. The comparator here compares theorem types in Python. It is not the `leanprover/comparator` binary.
 
+A seventh, optional kernel is Kim Morrison's Overfull, a Lean kernel checker written in plain TeX. `python3 -m humanlean kernel-overfull` runs it on the declarations listed in `docs/SIX_KERNELS.md` when `tex` is installed and skips otherwise. `tools/check.sh` runs every gate in one go.
+
 ## Disprove this
 
 The negations are Lean challenges with `sorry` bodies. A kernel-checked proof of one of them, using only `propext`, `Classical.choice`, and `Quot.sound`, is a disproof.
@@ -56,7 +58,25 @@ The lexicon says `2^5 + 1 = 33` disproves Fermat's claim about `2^(2^n) + 1`. Th
 - `Dockerfile` and `scripts/rebuild.sh` rebuild the three Lean projects. Nix, a confirmed Software Heritage id, and a minted DOI are not in this revision. `provenance/swhid.json` is pending. `.zenodo.json` is ready and unused.
 - `docs/ROADMAP_ISSUES.md` is the list that should be GitHub issues. This environment could not open them.
 
+## Kim Morrison's Lean tools in HumanLean
+
+HumanLean builds on tools and write-ups by Kim Morrison (Lean FRO; Mathlib maintainer; founder of the Palomar Registry and Tau Ceti). Each is pinned by commit or used as a model; none is vendored. Credits are also in `CITATION.cff`.
+
+| Upstream | Licence | Used for | Where |
+| --- | --- | --- | --- |
+| [overfull](https://github.com/kim-em/overfull) `b275736e` | none published; fetched at check time, not redistributed | seventh independent kernel | `humanlean/overfull.py`, `docs/SIX_KERNELS.md` |
+| [erdos-unit-distance-comparator](https://github.com/kim-em/erdos-unit-distance-comparator) `ea90703b` | Apache-2.0 | independent-replay standard | `docs/REPLAY_STANDARD.md`, `templates/replay/` |
+| [sheaf-of-rings](https://github.com/kim-em/sheaf-of-rings) `7eb40322`, [sawin-prop3](https://github.com/kim-em/sawin-prop3) `56bc26e1` | Apache-2.0 | errata and challenge-ledger format | `docs/ERRATA_FORMAT.md`, `templates/erratum/` |
+| [lean-crypto-hash](https://github.com/kim-em/lean-crypto-hash) `4fa361c6` | Apache-2.0 | manifest SHA-256 computed in Lean | `tools/leanhash/` |
+| [Arcturus](https://github.com/kim-em/Arcturus) `5f0dbe9b`, [ArcturusRoadmap](https://github.com/kim-em/ArcturusRoadmap) `53c190be` | Apache-2.0 | human-owned roadmap pattern (docs only) | `docs/ROADMAP_PATTERN.md` |
+| [leanprover/lp-tactic](https://github.com/leanprover/lp-tactic) `86634295`, [lp-backend-pure](https://github.com/leanprover/lp-backend-pure) `f63491f0` (from her "Verified linear programming" work; hex-dev and sos need Mathlib) | Apache-2.0 | experimental certified bounds | `experiments/certified-bounds/`, `docs/CERTIFIED_BOUNDS.md` |
+| [lean-minimizer](https://github.com/kim-em/lean-minimizer) `93bad500` | none published; fetched at run time | minimizing failing cases | `tools/minimize.sh` |
+| [bubble](https://github.com/kim-em/bubble) `f3ca00c2` | Apache-2.0 | reproducible containers | `docs/REPRODUCIBLE_ENV.md` |
+| [Palomar Registry](https://palomar-registry.org) | registry data CC0 | registration metadata (not submitted) | `formalization.yaml`, `docs/PALOMAR_SUBMISSION.md` |
+
 ## Commands
+
+`tools/check.sh` runs the whole gate: builds, banned tokens, tests, kernel replay, the Lean manifest check, and Overfull when TeX is present.
 
 Text in `docs/` is CC BY 4.0. Code is Apache-2.0. `NOTICE` carries the legal name, ORCID, title, and the pending DOI.
 

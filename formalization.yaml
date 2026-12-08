@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# Mathlib Initiative formalization.yaml v0.4, prepared for the Palomar Registry.
+# Not submitted. See docs/PALOMAR_SUBMISSION.md for the blockers and the steps.
+version: "v0.4"
+
+project:
+  name: "HumanLean: certified claims with Lean checks, sources, and falsifiers"
+  description: >
+    HumanLean is a system for human-AI mathematical claims. A claim is certified
+    only when it carries a Lean 4 check, an authenticated source record, and a
+    stated way it could be false. The compared declarations in comparator.json are
+    the system's four demonstration claims: n + n = 2 * n for every natural n;
+    2 + 2 = 4; a pigeonhole statement for maps Fin 3 → Fin 2 (and its three-value
+    core over Fin 2); and a conditional statement, at_bound, which assumes the
+    hypothesis hver (a Boolean checker accepts every n ≤ 8) and concludes that it
+    accepts 8. These are routine and are included to exercise the pipeline, not
+    as research results. No Mathlib; Lean v4.35.0.
+  authors:
+    - Alexander Stephen Donahue
+  responsible_maintainers:
+    - Alexander Stephen Donahue
+  license: Apache-2.0
+
+sources:
+  - title: "HumanLean demonstration claims"
+    type: original-proof
+    relationship: other
+    note: >
+      The four compared statements are textbook facts chosen to exercise the
+      certificate pipeline. They are not presented as new mathematics.
+
+related_formalizations: []
+
+classification:
+  arxiv: ["cs.LO"]
+  msc2020: ["03B35", "68V15"]
+
+status:
+  scope: >
+    Machinery plus four demonstration claims. The vendored Collatz cycle bound
+    (vendor/collatz-contfrac) is a separate Lean project and is not part of
+    this comparator configuration.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: HumanLean.Challenge.at_bound
+      file: PalomarSolution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: agent
+      framework: "Grok Bot agents (HumanLean, Mathy HumanLean)"
+      tool_setup: >
+        AI agents wrote the Lean files, the Python gate, and the documentation
+        under Alex Donahue's direction. Statements were chosen by him.
+    - method: manual
+      tool_setup: "Problem selection, statement-fidelity review, acceptance decisions."
+  notes: "Fuller account: README.md, STANDARD.md, docs/SIX_KERNELS.md."
+
+fidelity:
+  divergences: >
+    at_bound is conditional on hver, which is stated as a hypothesis in the
+    signature, not as an axiom. HumanLean.Checked is a project definition
+    imported by the Challenge.
+
+review:
+  status: self-assessed
+  reviewers: []
+  notes: "Checked by the author against STATEMENT_FIDELITY.md in each claims/<id>/ directory. No external review."
+
+acknowledgements: >
+  Kim Morrison's tools and write-ups (Overfull, erdos-unit-distance-comparator,
+  sheaf-of-rings, sawin-prop3, lean-crypto-hash, lean-minimizer, bubble,
+  Arcturus) and the Lean FRO's lp-tactic shape the verification tooling; see
+  CITATION.cff and README.md.

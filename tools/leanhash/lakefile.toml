@@ -1,0 +1,13 @@
+name = "humanlean-leanhash"
+requiresModuleSystem = true
+defaultTargets = ["manifest-check"]
+
+# Kim Morrison's lean-crypto-hash (Apache-2.0), pinned by commit. Not vendored.
+[[require]]
+name = "lean-crypto-hash"
+git = "https://github.com/kim-em/lean-crypto-hash.git"
+rev = "4fa361c69f257a05c3203b065bbc65ef1cd63b03"
+
+[[lean_exe]]
+name = "manifest-check"
+root = "ManifestCheck"

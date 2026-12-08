@@ -218,6 +218,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--verdicts", default=None)
     p.add_argument("--offline", action="store_true")
     sub.add_parser("kernel-replay")
+    p = sub.add_parser("kernel-overfull")
+    p.add_argument("--extended", action="store_true")
     p = sub.add_parser("claim-map")
     p.add_argument("--repo", required=True)
     p.add_argument("--history", default=None)
@@ -381,6 +383,14 @@ def main(argv: list[str] | None = None) -> int:
         write_json(ROOT / "provenance" / "kernel-replay.json", report)
         print(json.dumps(report, indent=2)[:2000])
         return 0 if report["status"] == "verified" else 1
+    if args.cmd == "kernel-overfull":
+        from .overfull import overfull_report
+        from .util import write_json
+        report = overfull_report(extended=args.extended)
+        if report["status"] != "skipped":
+            write_json(ROOT / "provenance" / "overfull.json", report)
+        print(json.dumps(report, indent=2)[:3000])
+        return 1 if report["status"] == "failed" else 0
     return 2
 
 

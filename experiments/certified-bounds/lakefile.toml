@@ -1,0 +1,18 @@
+name = "humanlean-certified-bounds"
+defaultTargets = ["CertifiedBounds"]
+
+# Lean FRO's verified LP tactic (leanprover/lp-tactic, Apache-2.0; Kim Morrison's
+# "Verified linear programming" post). No Mathlib. Pinned by commit, not vendored.
+[[require]]
+name = "LPTactic"
+git = "https://github.com/leanprover/lp-tactic"
+rev = "86634295a1fa2b45110a680215e208b16f40cd33"
+
+# Pure-Lean LP backend (leanprover/lp-backend-pure, Apache-2.0): zero native deps.
+[[require]]
+name = "LPBackendPure"
+git = "https://github.com/leanprover/lp-backend-pure"
+rev = "f63491f067dc8cf090bc73d64dbca4ddf13363e6"
+
+[[lean_lib]]
+name = "CertifiedBounds"

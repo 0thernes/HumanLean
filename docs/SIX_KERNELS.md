@@ -1,4 +1,4 @@
-# Six checks
+# Six checks, and a seventh kernel
 
 These are the six checks the certificate records. Names match `humanlean/kernels.py`.
 
@@ -12,3 +12,36 @@ These are the six checks the certificate records. Names match `humanlean/kernels
 | 6 | Adversarial | Real. Tampered mantissa, swapped Farey pair, trivial cycle, base 5, dropped `hver`, and `2 + 2 ≠ 5` are theorems in the build. |
 
 `sorry` is allowed only in files whose names end with `Challenge.lean`. `native_decide`, `implemented_by`, and `extern` are rejected by `python3 -m humanlean check-banned`.
+
+## 7. Overfull (optional, independent kernel in TeX)
+
+Kim Morrison's [Overfull](https://github.com/kim-em/overfull) is a Lean kernel
+checker written in plain TeX, roughly lean4lean re-expressed as TeX macros. It
+shares no code with the C++ kernel, `leanchecker` or nanoda. `python3 -m humanlean kernel-overfull`
+(`humanlean/overfull.py`) clones it at `b275736e035f6128f2237b22aab21e411f55be97`
+into a cache (the repository publishes no licence, so nothing is copied here),
+exports each target with the toolchain's `leanexport` (lean4export format 3.1.0),
+runs `check.py`, and writes `provenance/overfull.json`. It is skipped, not
+failed, when `tex` is not on PATH.
+
+Which exported declarations it checks. `leanexport PalomarSolution -- <decl>`
+emits the declaration and its entire dependency closure, and Overfull
+re-typechecks all of it. Measured on the box on 2026-12-08 (UTC+8):
+
+| Declaration | Export lines | Result | Time |
+| --- | --- | --- | --- |
+| `HumanLean.Challenge.at_bound` | 368 | ACCEPT | 18 s |
+| `HumanLean.Challenge.two_plus_two` | 2,248 | ACCEPT | 180 s |
+| `HumanLean.Challenge.pigeon` | 8,004 | ACCEPT (`--extended`) | 898 s |
+| `HumanLean.Challenge.pigeon_fun` | 11,403 | extended target (`--extended`) | see `provenance/overfull.json` |
+| `HumanLean.Challenge.double_add` | 73,466 | not a target: no verdict in 900 s | |
+| Collatz atlas headlines | | not a target: closures far beyond what TeX finishes | |
+
+Control: the `at_bound` export with its theorem's value pointed at the previous
+expression is REJECTed (`REJECT open-value`). The gate requires every target
+ACCEPTed and the control REJECTed.
+
+Limits. Overfull, like any kernel, admits declared axioms; the axiom whitelist
+(check 3) is still required. Upstream reports 165/198 Lean Kernel Arena tests
+passed within 60 s. A pass here is evidence from an independent implementation
+for the listed declarations only.

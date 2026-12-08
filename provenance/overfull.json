@@ -1,0 +1,40 @@
+{
+  "kernel": "overfull",
+  "repository": "https://github.com/kim-em/overfull.git",
+  "commit": "b275736e035f6128f2237b22aab21e411f55be97",
+  "license": "none published (all rights reserved by default); fetched at check time, not redistributed",
+  "author": "Kim Morrison",
+  "tex": "TeX 3.141592653 (TeX Live 2025/dev/Debian)",
+  "targets": [
+    {
+      "module": "PalomarSolution",
+      "declaration": "HumanLean.Challenge.at_bound",
+      "export_exit": 0,
+      "export_lines": 368,
+      "exit": 0,
+      "verdict": "ACCEPT",
+      "output": "ACCEPT",
+      "seconds": 18.9
+    },
+    {
+      "module": "PalomarSolution",
+      "declaration": "HumanLean.Challenge.two_plus_two",
+      "export_exit": 0,
+      "export_lines": 2248,
+      "exit": 0,
+      "verdict": "ACCEPT",
+      "output": "ACCEPT",
+      "seconds": 180.4
+    }
+  ],
+  "tampered_control": {
+    "declaration": "HumanLean.Challenge.at_bound",
+    "mutation": "last theorem value -> previous expression id",
+    "exit": 1,
+    "verdict": "REJECT",
+    "output": "REJECT open-value",
+    "seconds": 17.5
+  },
+  "status": "verified",
+  "note": "ACCEPT means Overfull re-typechecked the exported closure of each declaration. Overfull admits declared axioms; the axiom whitelist is a separate check."
+}

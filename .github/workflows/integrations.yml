@@ -1,0 +1,53 @@
+name: integrations
+# Kim Morrison tool integrations: Lean manifest hashes, the seventh kernel (Overfull),
+# and the experimental lp-tactic bounds. Separate from release.yml; read-only.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  leanhash:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build manifest-check (lean-crypto-hash)
+        run: cd tools/leanhash && lake build manifest-check
+      - name: Python and Lean SHA-256 agree on every file
+        run: |
+          python3 -c 'from humanlean.provenance import render_manifest; import sys; sys.stdout.write(render_manifest())' > "$RUNNER_TEMP/manifest.sha256"
+          tools/leanhash/.lake/build/bin/manifest-check "$PWD" "$RUNNER_TEMP/manifest.sha256"
+
+  overfull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan and TeX
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y texlive-base
+      - name: Seventh kernel (Overfull)
+        run: |
+          lake build
+          python3 -m humanlean kernel-overfull
+
+  certified-bounds:
+    runs-on: ubuntu-latest
+    continue-on-error: true   # experimental
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: lp tactic bounds
+        run: cd experiments/certified-bounds && lake build

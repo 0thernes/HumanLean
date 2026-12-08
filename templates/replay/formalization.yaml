@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "<claim-id>-replay"
+  description: >
+    <Abstract: the statement compared, in words, and that this is a Comparator
+    wrapper around the pinned substantive repository.>
+  authors:
+    - Alexander Stephen Donahue
+  responsible_maintainers:
+    - Alexander Stephen Donahue
+  license: Apache-2.0
+
+repository:
+  role: thin-wrapper
+  substantive_formalization:
+    id: https://github.com/0thernes/<repo>
+    revision: "<40-hex commit>"
+
+sources:
+  - title: "<source title>"
+    id: "<DOI / arXiv / URL>"
+    type: article
+    relationship: formalizes
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11B83"]
+
+automation:
+  methods:
+    - method: agent
+      tool_setup: "<agents and tools used; say which human reviewed what>"
+
+review:
+  status: self-assessed
+  notes: "<who checked the Challenge against the source>"
