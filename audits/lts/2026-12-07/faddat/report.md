@@ -2,6 +2,30 @@
 
 This is an evidence audit of the 3,425 rows in `audits/lts/targets/faddat_2026-12-07.csv` (commit `6de18bc`). It does not open issues or comments on Left to Solve, and it does not say a mathematical statement is proved or disproved unless `tools/check.sh` accepted the file.
 
+## Re-verification for filing (added 4:45 PM PST, Dec 7)
+
+All re-reading was done at LTS commit `40fbd6ad3ef9900e387cde017af9d17c7429d658` (3:35 PM PST). The files are `review_ready.csv`, `review_ready.json`, `deep_dive.md`, and `deep_dive.csv`. Every row was re-read against its source, and each carries exactly one label: vacuous formalization, statement mismatch, degenerate witness, conditional result presented as unconditional, or known result labeled open. A finding is an erratum about a formal statement. It is not a disproof of the claimant's mathematics.
+
+- Filing-ready: 102 claims, 4,651 points.
+  - High confidence: 86 claims, 3,909 points.
+  - Medium confidence: 16 claims, 742 points.
+- By label:
+  - statement mismatch: 66 claims, 3,123 points.
+  - degenerate witness: 12 claims, 666 points.
+  - vacuous formalization: 13 claims, 388 points.
+  - known result labeled open: 11 claims, 474 points.
+  - conditional result presented as unconditional: 0.
+- The 324 fails in the headline below break down as follows:
+  - 54 are top-level. 42 of them hold up on re-reading. The other 12 are excluded: false positives withdrawn, our open review PRs, or already `known` (see `deep_dive.md`).
+  - 270 are LTS reduction steps whose fail came from a duplicate or special-case label. Those are not filing-ready defects, so they are not in `review_ready`.
+- 60 of the filing-ready rows were inconclusive in the headline. They came from the template scan (`deep_dive.md` section b) and were then re-read one by one.
+- Corrections to the Worst 15 list below:
+  - `mo-290324`: the contradictory-bounds tag was wrong, and the row is withdrawn.
+  - `arxiv-1908.10910`: same wrong tag, but the row is kept as a statement mismatch for a different reason.
+- Updated evidence counts: 102 fail (filing-ready), 5 survive, and 3,318 inconclusive or not filing-ready. The inconclusive rows include 16 template-flagged rows that need a human read and 270 step fails with labels only.
+- Kernel coverage is unchanged at 739 files (737 accepted). A rerun of 63 never-run `review_ready` files was in progress at commit time and has no results yet. The box is shared, and four other Lean jobs hold most of its 16 GB. The findings rest on reading each statement against its source, not on a proof failing; LTS CI already kernel-checked every merged file.
+- Not already filed: no row is in `open_review.json` at the pin or on main as of 4:40 PM PST, and none has an open 0thernes review PR.
+
 ## Headline
 
 - Files in the target list: 3425.

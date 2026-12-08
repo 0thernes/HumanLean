@@ -2,6 +2,10 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07 (faddat review_ready and deep dive)
+
+Re-read the faddat candidates at LTS `40fbd6ad`. `audits/lts/2026-12-07/faddat/review_ready.csv` and `review_ready.json` hold 102 filing-ready errata (4,651 points; high 86/3,909, medium 16/742), each carrying one of the five labels, with `open_review.json` entry form and pinned evidence. `deep_dive.md` and `deep_dive.csv` cover the template clusters, the points exposure under `lib/outcome.ts`, a read-only pass over `neon-lean` `ae258388`, and linked papers (none). Four earlier critiques were withdrawn as false positives. Nothing was posted.
+
 ## 2026-12-07 (LTS submissions)
 
 Twenty review branches are on `0thernes/open-math-agents`, each adding one `content/open_review.json` entry on top of LTS main `50a77f85`. Pull requests were not opened: `createPullRequest` returns 403 for the tokens in this environment. The AME(10, 6) step `OpenQuantumProblem35.ame_10_6_open.R1.H2` was not submitted. Open pull requests #224760 and #207154 already add that file, and `tools/check.sh` was not run. The ledger is `submissions/lts/2026-12-07/LEDGER.csv`.
