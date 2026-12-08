@@ -5,8 +5,8 @@
   "does_not_prove": null,
   "doi": "10.5281/zenodo.PENDING",
   "publishing_source_sha256": "91ec83c2e2717354292502fd2f47dad56b865542d0cdb2519e77e05d873aaa2e",
-  "bundle_sha256": "b32522bce94a6f687fee1af064f864ec391c51c3917551f67834f348fba8e9fd",
-  "ipfs_cid_v1": "bafkreifteurlz2kkn5uh73q26bspqzhmheofdq4rovi7m6bu6nepxkhj7u",
+  "bundle_sha256": "3e9c72d0bb8f009ccda87370ff9556e80d5f9e277c292306d1dd3931faedbe7d",
+  "ipfs_cid_v1": "bafkreib6trznbo4pacom3kdtod7zkvxibvpz4j34ferqnuo5hey7v3n6pu",
   "ipfs_pinning": "not done; a pinning token would be required",
   "pdf": {
     "status": "wrote main.pdf",
@@ -22,12 +22,12 @@
   "swh_save": {
     "status": "submitted",
     "http": 200,
-    "body": "{\"id\":2740105,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-08T02:38:48.085872+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"scheduled\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422806788,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-08T02:38:47.974089Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2740105/\"}"
+    "body": "{\"id\":2740163,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-08T02:56:17.524462+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"pending\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422806852,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-08T02:56:17.356095Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2740163/\"}"
   },
   "swhid": {
     "status": "candidate",
-    "anchor": "swh:1:rev:ba7439d94e38881d18f1c67d8fe005f0fecdd21e",
-    "contextual": "swh:1:rev:ba7439d94e38881d18f1c67d8fe005f0fecdd21e;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
+    "anchor": "swh:1:rev:dffc6a5d1e6c4eb9f36ecaa6dd0248538ae23291",
+    "contextual": "swh:1:rev:dffc6a5d1e6c4eb9f36ecaa6dd0248538ae23291;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
     "note": "The anchor uses the git commit id, which Software Heritage adopts as swh:1:rev after ingestion. visit is pending. This is not an archive confirmation."
   },
   "wayback": {
@@ -41,7 +41,7 @@
       "status": "pending",
       "snapshot": null,
       "detail": "A capture is claimed only when the body contains a dated archive.ph snapshot URL. The site homepage does not count.",
-      "excerpt": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta content=\"width=device-width, initial-scale=1, minimal-ui\" name=\"viewport\" />\n<title>archive.ph</title>\n</head>\n<!-- 128.24.161.80 @ AS"
+      "excerpt": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta content=\"width=device-width, initial-scale=1, minimal-ui\" name=\"viewport\" />\n<title>archive.ph</title>\n</head>\n<!-- 9.169.196.164 @ AS"
     }
   },
   "perma_cc": "requires-Alex; not requested",
@@ -87,7 +87,7 @@
     {
       "service": "arXiv API",
       "http": 200,
-      "excerpt": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxiv.org/api/20otSTUCcgTjsRdcXLDBr0Vbmi8</id>\n  <title>arXiv Query: search_query=all:HumanLean AND au:Donahue&amp;id_list=&amp;start=0&amp;max_results=3</title>\n  <updated>2026-12-08T01:52:56Z</updated>\n  <link href=\"https://arxiv.org/api/query?search_query=all:HumanLean+AND+au:Donahue&amp;start=0&amp;"
+      "excerpt": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxiv.org/api/20otSTUCcgTjsRdcXLDBr0Vbmi8</id>\n  <title>arXiv Query: search_query=all:HumanLean AND au:Donahue&amp;id_list=&amp;start=0&amp;max_results=3</title>\n  <updated>2026-12-08T02:56:12Z</updated>\n  <link href=\"https://arxiv.org/api/query?search_query=all:HumanLean+AND+au:Donahue&amp;start=0&amp;"
     },
     {
       "service": "GitHub code search",
