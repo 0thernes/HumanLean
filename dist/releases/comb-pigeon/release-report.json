@@ -5,8 +5,8 @@
   "does_not_prove": null,
   "doi": "10.5281/zenodo.PENDING",
   "publishing_source_sha256": "91ec83c2e2717354292502fd2f47dad56b865542d0cdb2519e77e05d873aaa2e",
-  "bundle_sha256": "16204b55ce33bc1ed9611346015c58bc7429b6c23042fd56e58a01e16fc9296b",
-  "ipfs_cid_v1": "bafkreiawebfvltrtxqpnsyitiyavywf4oqu3nqrqil6vnzmkahqw7sjjnm",
+  "bundle_sha256": "48a6c3dce8cf6c878f3733d7fb9fdb44fd54946921810d261cfb90000f89b581",
+  "ipfs_cid_v1": "bafkreiciu3b5z2gpnsdy6nzt275z7w2e7vkji2jbqegsmhh3saaa7cnvqe",
   "ipfs_pinning": "not done; a pinning token would be required",
   "pdf": {
     "status": "wrote main.pdf",
@@ -16,18 +16,18 @@
   },
   "stamps_of_bundle": {
     "tsa_primary": "http://timestamp.digicert.com",
-    "tsr": "wrote bundle.tar.gz.tsr (5995 bytes)",
+    "tsr": "wrote bundle.tar.gz.tsr (5996 bytes)",
     "ots": "wrote bundle.tar.gz.ots (3 calendar(s))"
   },
   "swh_save": {
     "status": "submitted",
     "http": 200,
-    "body": "{\"id\":2739902,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-08T01:22:23.586079+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"scheduled\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422806571,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-08T01:22:23.229479Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2739902/\"}"
+    "body": "{\"id\":2739931,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-08T01:36:52.614316+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"pending\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422806601,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-08T01:36:52.497577Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2739931/\"}"
   },
   "swhid": {
     "status": "candidate",
-    "anchor": "swh:1:rev:e31a8a18fd003dd142c8d5cedb13dab57060c4f3",
-    "contextual": "swh:1:rev:e31a8a18fd003dd142c8d5cedb13dab57060c4f3;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
+    "anchor": "swh:1:rev:ab4d66fae30858fb4fed340cbfb8e9ab034ec5f8",
+    "contextual": "swh:1:rev:ab4d66fae30858fb4fed340cbfb8e9ab034ec5f8;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
     "note": "The anchor uses the git commit id, which Software Heritage adopts as swh:1:rev after ingestion. visit is pending. This is not an archive confirmation."
   },
   "wayback": {
@@ -41,7 +41,7 @@
       "status": "pending",
       "snapshot": null,
       "detail": "A capture is claimed only when the body contains a dated archive.ph snapshot URL. The site homepage does not count.",
-      "excerpt": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta content=\"width=device-width, initial-scale=1, minimal-ui\" name=\"viewport\" />\n<title>archive.ph</title>\n</head>\n<!-- 172.200.165.153 @ "
+      "excerpt": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta content=\"width=device-width, initial-scale=1, minimal-ui\" name=\"viewport\" />\n<title>archive.ph</title>\n</head>\n<!-- 68.220.59.114 @ AS"
     }
   },
   "perma_cc": "requires-Alex; not requested",
@@ -81,8 +81,8 @@
     },
     {
       "service": "Semantic Scholar search",
-      "http": 200,
-      "excerpt": "{\"total\": 17044, \"offset\": 0, \"next\": 5, \"data\": [{\"paperId\": \"37e52ff4714c7a08900b518127e438a195b84611\", \"title\": \"MelGAN: Generative Adversarial Networks for Conditional Waveform Synthesis\", \"year\": 2019}, {\"paperId\": \"1db6e3078597386ac4222ba6c3f4f61b61f53539\", \"title\": \"Adversarial Feature Learning\", \"year\": 2016}, {\"paperId\": \"b8de958fead0d8a9619b55c7299df3257c624a96\", \"title\": \"DeCAF: A Deep Convolutional Activation Feature for Generic Visual Recognition\", \"year\": 2013}, {\"paperId\": \"f01fc8"
+      "http": 429,
+      "excerpt": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
     },
     {
       "service": "arXiv API",
