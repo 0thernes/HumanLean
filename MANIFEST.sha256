@@ -51,10 +51,10 @@ f93e9c7349655d4650c5518304f31e9269c0eb21fb16576cfa2b73a0fb1f7d3c  audits/lts/202
 02b90cdf749fc13cae436f8520537c1870271195e4154cc155f02e2087b090bc  audits/lts/2026-12-07/faddat/review_ready.csv
 a2d54a7115d217cb8cf7a02b42feadb8057f29c651c5cfa4aa851d34de1e8f50  audits/lts/2026-12-07/faddat/review_ready.json
 bf53a6871eeb6448b32bd2bc1489a9d085b7e2716002682b82077f732ca3994b  audits/lts/2026-12-07/faddat/typecheck.jsonl
-24826b3e33f45200e0af8e3b9b3a2be2b846f986d031cf29a51297580a1017d1  audits/lts/2026-12-07/findings.csv
-20ad78bb4d1638360d6b215c7604f33abde0e0d22dde5e35ccc245fb1c473ebc  audits/lts/2026-12-07/findings.json
+07a1cb76dc2f0a5c1e574951914a43865f2a50a82b4fdf518458e0d0fd82affe  audits/lts/2026-12-07/findings.csv
+c709df7b7271815fe3a052ae471d02c3a83aceb64cf0740b1ea6b4fe8336def0  audits/lts/2026-12-07/findings.json
 e70af6f7e97c76c6f05c85d07f6b6f90771872cd527172ee6d16959f55de8729  audits/lts/2026-12-07/reductions_scan.json
-73d27587d1844427be0d93cd66fcf0dc65f0fc109a16e108f7c630a92820f8a8  audits/lts/2026-12-07/report.md
+42023bd3a96b3b589ad53b33ab052474b62289934000490b20e0da240eb8e20b  audits/lts/2026-12-07/report.md
 f8473976562bfe5927e043e02bc1659cd71113af1dc3a4aad96f585d97b09b7d  audits/lts/2026-12-07/self_multinomial.json
 4bea580e031eefe96b2d6b93815c00ac1631833c883ccb1b8a7b8a10e0b6df4f  audits/lts/2026-12-07/top25_results.csv
 6051c106f0eb832882b0e4f8a2b76a652ef04e83a432c03cad622651231e27d1  audits/lts/2026-12-07/top25_scorecard.md
@@ -125,6 +125,8 @@ cb6701a383cb02df78bd7ce583589e2a1bfd3a308f14c452312a596f367ae58e  dist/ci-releas
 46ae7ce2f3a7d9465bcddd1ba47a39dfe2fc4757149f0aeeadf1399e916deb53  dist/drafts/missing-citation-comb-pigeon.txt
 ff2ee9eb1b6edf3ce9d916d8b784f7aa619e2ac6ef67aefa7fb3d2b9801c472c  dist/drafts/missing-citation-cond-checked.txt
 2f6e6720c39d1336dd86719747abac9c92393c65ea3a545a7abe9f7bc28b99d2  dist/releases/arith-double/bundle.tar.gz
+2cb88a27f494297e0d8dafa0ced47fa2555611be3056ca3109bb2fe8925e04c5  dist/releases/arith-double/bundle.tar.gz.pem
+36c491d7bec4bb22e80d3f76f0e16ef412e6b2dddc5812dd5e4c4774d3ff273c  dist/releases/arith-double/bundle.tar.gz.sig
 b058b292ed5a19bb90160ea8d2b80f2cc305c2081320dbda3a6c9db47c1b494b  dist/releases/arith-double/bundle/.zenodo.json
 f5f527c8e5459f951277d6b0c4559513d99c202e7c3f1fb28c0bf635c07fc646  dist/releases/arith-double/bundle/CITATION.cff
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  dist/releases/arith-double/bundle/LICENSE
@@ -142,6 +144,8 @@ ead243bafdbf5447def756598bc2cc14115fd7c47f5f381b022a15b4c2ac3e04  dist/releases/
 d05bc8f85f5c3d02913fe2fa96d4fbefb97b0f2db150f413cd04c13c1b60e1c2  dist/releases/arith-double/bundle/site/index.html
 b4a7bfb45a9994dceed1eb034f3f5113862796634e4ff7ff27364c3dd5f78719  dist/releases/arith-double/release-report.json
 e4aca80aed5368d7d2a992602305015fa630f73dc6d5e4bdf9266bce0996c70e  dist/releases/collatz-cycle-bound/bundle.tar.gz
+638d1de94f713463c68cbaf55af6abbd15510d0f315457a86f485c797158a48f  dist/releases/collatz-cycle-bound/bundle.tar.gz.pem
+0e59d20fc40b2c010a199ac4083850414d4462cb92171ff8c661e3c502b31440  dist/releases/collatz-cycle-bound/bundle.tar.gz.sig
 b058b292ed5a19bb90160ea8d2b80f2cc305c2081320dbda3a6c9db47c1b494b  dist/releases/collatz-cycle-bound/bundle/.zenodo.json
 f5f527c8e5459f951277d6b0c4559513d99c202e7c3f1fb28c0bf635c07fc646  dist/releases/collatz-cycle-bound/bundle/CITATION.cff
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  dist/releases/collatz-cycle-bound/bundle/LICENSE
@@ -159,6 +163,8 @@ ead243bafdbf5447def756598bc2cc14115fd7c47f5f381b022a15b4c2ac3e04  dist/releases/
 d05bc8f85f5c3d02913fe2fa96d4fbefb97b0f2db150f413cd04c13c1b60e1c2  dist/releases/collatz-cycle-bound/bundle/site/index.html
 cf265949bd28c54fbf12d5a9765f736967579dcc96a1aaa78389cde91279745d  dist/releases/collatz-cycle-bound/release-report.json
 3e9c72d0bb8f009ccda87370ff9556e80d5f9e277c292306d1dd3931faedbe7d  dist/releases/comb-pigeon/bundle.tar.gz
+12fe75ee804897b95aa751e6ba42c58ff00c3ebfcb0c09278fa30f9b677c8bd9  dist/releases/comb-pigeon/bundle.tar.gz.pem
+af8b84321282eea348b2d6c8d0c659693f6991616402f0b09f28553f39bd83cc  dist/releases/comb-pigeon/bundle.tar.gz.sig
 b058b292ed5a19bb90160ea8d2b80f2cc305c2081320dbda3a6c9db47c1b494b  dist/releases/comb-pigeon/bundle/.zenodo.json
 f5f527c8e5459f951277d6b0c4559513d99c202e7c3f1fb28c0bf635c07fc646  dist/releases/comb-pigeon/bundle/CITATION.cff
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  dist/releases/comb-pigeon/bundle/LICENSE
@@ -176,6 +182,8 @@ ead243bafdbf5447def756598bc2cc14115fd7c47f5f381b022a15b4c2ac3e04  dist/releases/
 d05bc8f85f5c3d02913fe2fa96d4fbefb97b0f2db150f413cd04c13c1b60e1c2  dist/releases/comb-pigeon/bundle/site/index.html
 f3f5e676e039ca9ad958a933b8cf1bbe45bc0709974a0886d1c007610156aeb9  dist/releases/comb-pigeon/release-report.json
 c37be33b7972999fb37daa397b9319ca371ac69b407f62e9d456e18966c82553  dist/releases/cond-checked/bundle.tar.gz
+a71d4a4f2a6264b4fae9998bf07e6ec04c3a706075364372edc58e8035026994  dist/releases/cond-checked/bundle.tar.gz.pem
+9b5e8a776cd71cdc12073ba28c72a211fbab391294d84d091620ac1e624911d4  dist/releases/cond-checked/bundle.tar.gz.sig
 b058b292ed5a19bb90160ea8d2b80f2cc305c2081320dbda3a6c9db47c1b494b  dist/releases/cond-checked/bundle/.zenodo.json
 f5f527c8e5459f951277d6b0c4559513d99c202e7c3f1fb28c0bf635c07fc646  dist/releases/cond-checked/bundle/CITATION.cff
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  dist/releases/cond-checked/bundle/LICENSE
