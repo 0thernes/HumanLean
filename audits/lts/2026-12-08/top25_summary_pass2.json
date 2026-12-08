@@ -1,0 +1,475 @@
+{
+ "original_rules": {
+  "AShahver": {
+   "total": 7,
+   "checked": 7,
+   "survives": 7,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "AttaQ": {
+   "total": 18,
+   "checked": 18,
+   "survives": 18,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "CubeJerry": {
+   "total": 31,
+   "checked": 31,
+   "survives": 30,
+   "fails": 0,
+   "inconclusive": 1,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "Denyven": {
+   "total": 8,
+   "checked": 8,
+   "survives": 8,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "HBreitkreutz": {
+   "total": 4,
+   "checked": 4,
+   "survives": 4,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "Ico-NLE": {
+   "total": 3,
+   "checked": 3,
+   "survives": 3,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "KoaOkano": {
+   "total": 83,
+   "checked": 83,
+   "survives": 83,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "Krgrocon": {
+   "total": 11,
+   "checked": 11,
+   "survives": 9,
+   "fails": 0,
+   "inconclusive": 2,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "RiverMint78": {
+   "total": 13,
+   "checked": 13,
+   "survives": 13,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "Sai-yr": {
+   "total": 15,
+   "checked": 15,
+   "survives": 15,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "avivorly": {
+   "total": 69,
+   "checked": 69,
+   "survives": 68,
+   "fails": 1,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "fails"
+  },
+  "cjchaffin": {
+   "total": 8,
+   "checked": 8,
+   "survives": 6,
+   "fails": 2,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "fails"
+  },
+  "coracle-us": {
+   "total": 16,
+   "checked": 16,
+   "survives": 14,
+   "fails": 0,
+   "inconclusive": 2,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "draonbioetl": {
+   "total": 5,
+   "checked": 5,
+   "survives": 3,
+   "fails": 0,
+   "inconclusive": 2,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "dwilfand-sys": {
+   "total": 5,
+   "checked": 5,
+   "survives": 5,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "eliayousf": {
+   "total": 57,
+   "checked": 57,
+   "survives": 55,
+   "fails": 0,
+   "inconclusive": 2,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "jatin6": {
+   "total": 12,
+   "checked": 12,
+   "survives": 12,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "jleguina": {
+   "total": 698,
+   "checked": 227,
+   "survives": 224,
+   "fails": 0,
+   "inconclusive": 3,
+   "unrun": 471,
+   "verdict": "inconclusive"
+  },
+  "marcelopierry": {
+   "total": 12,
+   "checked": 12,
+   "survives": 12,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "physbuzz": {
+   "total": 29,
+   "checked": 29,
+   "survives": 23,
+   "fails": 5,
+   "inconclusive": 1,
+   "unrun": 0,
+   "verdict": "fails"
+  },
+  "ricnov": {
+   "total": 4,
+   "checked": 4,
+   "survives": 4,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "rothsa": {
+   "total": 5,
+   "checked": 5,
+   "survives": 5,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "studer": {
+   "total": 7,
+   "checked": 7,
+   "survives": 7,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "tatashbar": {
+   "total": 6,
+   "checked": 6,
+   "survives": 5,
+   "fails": 0,
+   "inconclusive": 1,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "treybeathard-jpg": {
+   "total": 29,
+   "checked": 29,
+   "survives": 29,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  }
+ },
+ "corrected": {
+  "AShahver": {
+   "total": 7,
+   "checked": 7,
+   "survives": 7,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "AttaQ": {
+   "total": 18,
+   "checked": 18,
+   "survives": 18,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "CubeJerry": {
+   "total": 31,
+   "checked": 31,
+   "survives": 30,
+   "fails": 0,
+   "inconclusive": 1,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "Denyven": {
+   "total": 8,
+   "checked": 8,
+   "survives": 8,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "HBreitkreutz": {
+   "total": 4,
+   "checked": 4,
+   "survives": 4,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "Ico-NLE": {
+   "total": 3,
+   "checked": 3,
+   "survives": 3,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "KoaOkano": {
+   "total": 83,
+   "checked": 83,
+   "survives": 83,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "Krgrocon": {
+   "total": 11,
+   "checked": 11,
+   "survives": 9,
+   "fails": 0,
+   "inconclusive": 2,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "RiverMint78": {
+   "total": 13,
+   "checked": 13,
+   "survives": 13,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "Sai-yr": {
+   "total": 15,
+   "checked": 15,
+   "survives": 15,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "avivorly": {
+   "total": 69,
+   "checked": 69,
+   "survives": 69,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "cjchaffin": {
+   "total": 8,
+   "checked": 8,
+   "survives": 8,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "coracle-us": {
+   "total": 16,
+   "checked": 16,
+   "survives": 14,
+   "fails": 0,
+   "inconclusive": 2,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "draonbioetl": {
+   "total": 5,
+   "checked": 5,
+   "survives": 3,
+   "fails": 0,
+   "inconclusive": 2,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "dwilfand-sys": {
+   "total": 5,
+   "checked": 5,
+   "survives": 5,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "eliayousf": {
+   "total": 57,
+   "checked": 57,
+   "survives": 55,
+   "fails": 0,
+   "inconclusive": 2,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "jatin6": {
+   "total": 12,
+   "checked": 12,
+   "survives": 12,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "jleguina": {
+   "total": 698,
+   "checked": 227,
+   "survives": 224,
+   "fails": 0,
+   "inconclusive": 3,
+   "unrun": 471,
+   "verdict": "inconclusive"
+  },
+  "marcelopierry": {
+   "total": 12,
+   "checked": 12,
+   "survives": 12,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "physbuzz": {
+   "total": 29,
+   "checked": 29,
+   "survives": 28,
+   "fails": 0,
+   "inconclusive": 1,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "ricnov": {
+   "total": 4,
+   "checked": 4,
+   "survives": 4,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "rothsa": {
+   "total": 5,
+   "checked": 5,
+   "survives": 5,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "studer": {
+   "total": 7,
+   "checked": 7,
+   "survives": 7,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  },
+  "tatashbar": {
+   "total": 6,
+   "checked": 6,
+   "survives": 5,
+   "fails": 0,
+   "inconclusive": 1,
+   "unrun": 0,
+   "verdict": "inconclusive"
+  },
+  "treybeathard-jpg": {
+   "total": 29,
+   "checked": 29,
+   "survives": 29,
+   "fails": 0,
+   "inconclusive": 0,
+   "unrun": 0,
+   "verdict": "survives"
+  }
+ },
+ "row_counts": {
+  "original": {
+   "survives": 662,
+   "inconclusive": 14,
+   "fails": 8,
+   "not run": 471
+  },
+  "corrected": {
+   "survives": 670,
+   "inconclusive": 14,
+   "not run": 471
+  },
+  "source": {
+   "pass1": 359,
+   "pass2:reused-shared-run": 317,
+   "unrun": 471,
+   "pass2:checked": 8
+  }
+ }
+}

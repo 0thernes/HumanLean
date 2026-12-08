@@ -2,6 +2,10 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07 (LTS second pass)
+
+Second-pass audit of Left to Solve at `a88cb2ed`: `audits/lts/2026-12-08/second_pass.md`. Ledger 49,791 rows / 1,395,704 points; unreviewed share 54.57% (+0.04 pp since the first pass, +5.67 pp since the Formal Errata Sentinel snapshot); no new confirmations. Top-25: 684 of 1,155 rows checked (corrected 670 survive, 14 inconclusive, 0 fail; 471 jleguina rows unrun because of box load). 533 statements match a vacuity template, 336 with merged proofs (16,703 points), none kernel-confirmed in this pass. Eleven infra findings are pinned by file and line and mapped to the paper's three surfaces. Of 118 review candidates, 114 already had a "Review:" issue on LTS; 4 are new (184 points). Nothing was posted.
+
 ## 2026-12-07 (faddat review_ready and deep dive)
 
 Re-read the faddat candidates at LTS `40fbd6ad`. `audits/lts/2026-12-07/faddat/review_ready.csv` and `review_ready.json` hold 102 filing-ready errata (4,651 points; high 86/3,909, medium 16/742), each carrying one of the five labels, with `open_review.json` entry form and pinned evidence. `deep_dive.md` and `deep_dive.csv` cover the template clusters, the points exposure under `lib/outcome.ts`, a read-only pass over `neon-lean` `ae258388`, and linked papers (none). Four earlier critiques were withdrawn as false positives. Nothing was posted.

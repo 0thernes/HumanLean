@@ -1,0 +1,1210 @@
+{
+ "mse-1141526": [
+  {
+   "c": "2026-12-02T11:40:49Z",
+   "n": 183484,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mse-1141526 \u2014 IsCAT0Group is vacuous (empty X works), so main is trivially true",
+   "u": "huddster2000"
+  }
+ ],
+ "mo-392549": [
+  {
+   "c": "2026-12-06T03:20:30Z",
+   "n": 202915,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-392549 \u2014 the disproof takes V = empty scheme; varieties are nonempty and the statement lacks Nonempty V",
+   "u": "Tachy"
+  }
+ ],
+ "mo-449997": [],
+ "mo-92533": [],
+ "mo-479648": [
+  {
+   "c": "2026-12-06T06:13:24Z",
+   "n": 204266,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-479648 \u2014 Je\u0159\u00e1bek's comment (2024) states exactly that substructure Kripke models are the LEM-for-atoms models, with P(c) \u2228 \u00acP(c) as counterexample",
+   "u": "Tachy"
+  }
+ ],
+ "mo-281476": [
+  {
+   "c": "2026-12-04T03:46:46Z",
+   "n": 189677,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-281476 \u2014 Replaces tighter spherical projection concentration question with trivial Hilbert \u22a5 and \u22a4 norms",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-105854": [
+  {
+   "c": "2026-12-05T03:47:28Z",
+   "n": 195514,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-105854 \u2014 Statement counts commuting pairs instead of characterizing virtual-character words",
+   "u": "CydeWeys"
+  },
+  {
+   "c": "2026-12-07T16:34:44Z",
+   "n": 222988,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-105854 \u2014 known: states the commuting-pairs count k(G)\u00b7|G| (in Mathlib, an example in the question) instead of the characterisation asked",
+   "u": "Dogoo9"
+  }
+ ],
+ "mo-325756": [
+  {
+   "c": "2026-12-05T04:24:17Z",
+   "n": 195705,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-325756 \u2014 Statement substitutes ZFC uniqueness of algebraic closure for ZF spectrum question",
+   "u": "CydeWeys"
+  },
+  {
+   "c": "2026-12-07T16:35:05Z",
+   "n": 222990,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-325756 \u2014 known: uniqueness of algebraic closure under choice, which the question takes as given before asking about ZF",
+   "u": "Dogoo9"
+  }
+ ],
+ "mo-59638": [
+  {
+   "c": "2026-12-05T04:00:56Z",
+   "n": 195589,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-59638 \u2014 Statement proves algebraic countability and Liouville instead of provable rarity",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-68950": [
+  {
+   "c": "2026-12-05T04:49:49Z",
+   "n": 195845,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-68950 \u2014 Statement proves ZFC basis existence instead of ZF choice implication for fixed k",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-80340": [
+  {
+   "c": "2026-12-05T03:47:11Z",
+   "n": 195513,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-80340 \u2014 Statement proves exact Woodbury identity instead of numerical stability considerations",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-39872": [
+  {
+   "c": "2026-12-05T03:54:53Z",
+   "n": 195555,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-39872 \u2014 Statement proves PID implies UFD in Lean instead of ZF equivalence with DC",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-281142": [
+  {
+   "c": "2026-12-05T04:16:53Z",
+   "n": 195669,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-281142 \u2014 mo-281142 states Hahn-Banach extension instead of whether APC implies Hahn-Banach",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-20106": [
+  {
+   "c": "2026-12-05T05:28:34Z",
+   "n": 196024,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-20106 \u2014 Substitutes classical symmetric polynomial fact for diagonal/Dickson asks",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-78556": [
+  {
+   "c": "2026-12-05T03:48:18Z",
+   "n": 195519,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-78556 \u2014 Statement proves commuting probability k(G)/|G| instead of S_n word equation counts",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-155162": [
+  {
+   "c": "2026-12-05T03:49:26Z",
+   "n": 195525,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-155162 \u2014 Statement proves Newton's identities instead of power sums in Jack symmetric functions",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-56144": [
+  {
+   "c": "2026-12-05T04:00:39Z",
+   "n": 195588,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-56144 \u2014 Statement proves Dirichlet's theorem instead of sublinear prime-counting algorithm",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-212623": [
+  {
+   "c": "2026-12-04T05:08:48Z",
+   "n": 190342,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-212623 \u2014 Replaces NP-hardness of urn-cutting problem with an arithmetic check on the worked example",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-181963": [
+  {
+   "c": "2026-12-05T03:50:33Z",
+   "n": 195532,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-181963 \u2014 Statement proves integer Zeckendorf sum instead of real Ostrowski numeration theorem",
+   "u": "CydeWeys"
+  },
+  {
+   "c": "2026-12-05T08:46:03Z",
+   "n": 197207,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-181963 \u2014 main is closed by `simp`; it does not state the source's question",
+   "u": "jakobbb"
+  }
+ ],
+ "mo-311566": [
+  {
+   "c": "2026-12-05T04:21:09Z",
+   "n": 195691,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-311566 \u2014 mo-311566 states classical Newton identities instead of Schur rim-hook reference ask",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-262682": [
+  {
+   "c": "2026-12-05T04:14:35Z",
+   "n": 195656,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-262682 \u2014 Statement substitutes Fermat's x^4+y^4!=z^2 for cohomological descent question",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-182682": [
+  {
+   "c": "2026-12-05T03:50:58Z",
+   "n": 195535,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-182682 \u2014 Statement proves 1D Rolle's theorem instead of vector bundle connection vanishing",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-294006": [
+  {
+   "c": "2026-12-05T04:19:09Z",
+   "n": 195681,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-294006 \u2014 Statement proves absolute pi_2(X) is abelian instead of relative pi_2(M, X) conditions",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-419970": [
+  {
+   "c": "2026-12-05T03:55:27Z",
+   "n": 195557,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-419970 \u2014 Statement proves infinitude of primes 1 mod p^k instead of Linnik exponent bounds",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-383232": [
+  {
+   "c": "2026-12-05T04:30:27Z",
+   "n": 195737,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-383232 \u2014 Statement proves filtered-finite commutation in Type instead of distributivity",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-100776": [
+  {
+   "c": "2026-12-05T03:48:35Z",
+   "n": 195520,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-100776 \u2014 Statement proves Fundamental Theorem of Algebra instead of polynomial root braids",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-263940": [
+  {
+   "c": "2026-12-05T04:15:09Z",
+   "n": 195659,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-263940 \u2014 Statement substitutes general CF convergence for quasiperiodic partial quotients",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-346910": [
+  {
+   "c": "2026-12-04T05:43:18Z",
+   "n": 190641,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-346910 \u2014 one classical example (A\u207f/S\u2099) instead of conditions for X/G to be toric",
+   "u": "tomo3141592653"
+  }
+ ],
+ "mo-357098": [
+  {
+   "c": "2026-12-05T03:54:19Z",
+   "n": 195552,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-357098 \u2014 Statement proves fixed Gauss sum product instead of varying-character sum bound",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-87548": [
+  {
+   "c": "2026-12-05T03:46:03Z",
+   "n": 195505,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-87548 \u2014 Statement counts binary trees instead of relating polynomial matchings and triangulations",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-357570": [
+  {
+   "c": "2026-12-02T07:25:41Z",
+   "n": 181618,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-357570 \u2014 main is the Gaussian integral \u222be^(-x\u00b2) = \u221a\u03c0, a textbook fact from the question's background; the question itself is not formalized",
+   "u": "ChatZL"
+  }
+ ],
+ "mo-301011": [
+  {
+   "c": "2026-12-02T01:48:53Z",
+   "n": 177077,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-301011 \u2014 Lagrange\u2019s existence theorem supplies no running time for a decomposition algorithm",
+   "u": "zxcipo753"
+  }
+ ],
+ "mo-29586": [
+  {
+   "c": "2026-12-05T04:19:44Z",
+   "n": 195684,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-29586 \u2014 Statement proves real graph Laplacian kernel instead of Hermitian Laplacians and manifolds",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-496664": [
+  {
+   "c": "2026-12-05T04:45:36Z",
+   "n": 195823,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-496664 \u2014 Statement proves Bernoulli EGF identity instead of categorifying -1-element sets",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-475124": [
+  {
+   "c": "2026-12-05T04:42:00Z",
+   "n": 195805,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-475124 \u2014 Statement proves 1D Gaussian mean/variance instead of normalized multivariate moments",
+   "u": "CydeWeys"
+  },
+  {
+   "c": "2026-12-05T08:51:42Z",
+   "n": 197248,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-475124 \u2014 main is closed by `simp`; it does not state the source's question",
+   "u": "jakobbb"
+  }
+ ],
+ "mo-53952": [
+  {
+   "c": "2026-12-05T04:48:07Z",
+   "n": 195836,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-53952 \u2014 Statement proves finite-variable Weak Nullstellensatz instead of infinite-variable spectrum",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-496151": [
+  {
+   "c": "2026-12-05T03:59:47Z",
+   "n": 195583,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-496151 \u2014 Statement proves Lean type-theory Cantor theorem instead of predicative set theory",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-265564": [
+  {
+   "c": "2026-12-05T04:15:45Z",
+   "n": 195661,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-265564 \u2014 Statement proves O_K is Dedekind instead of criterion for Z[x]/(m(x))",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-207360": [
+  {
+   "c": "2026-12-05T04:09:42Z",
+   "n": 195633,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-207360 \u2014 Statement only evaluates bernoulli 2 = 1/6 instead of Hecke discriminant ratio",
+   "u": "CydeWeys"
+  },
+  {
+   "c": "2026-12-05T08:46:23Z",
+   "n": 197209,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-207360 \u2014 main is closed by `simp`; it does not state the source's question",
+   "u": "jakobbb"
+  }
+ ],
+ "mo-379170": [
+  {
+   "c": "2026-12-05T04:29:37Z",
+   "n": 195733,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-379170 \u2014 Statement proves Euclidean ball volume instead of expected volume of inscribed tetrahedron",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-42696": [
+  {
+   "c": "2026-12-05T03:55:44Z",
+   "n": 195558,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-42696 \u2014 Statement proves Bernoulli polynomial difference equation instead of polygamma/zeta links",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-414431": [
+  {
+   "c": "2026-12-06T08:45:18Z",
+   "n": 205835,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-414431 \u2014 only Mason\u2013Stothers (Mathlib `Polynomial.abc`), which the question cites as known; the variety attack on abc is not formalized",
+   "u": "Tachy"
+  }
+ ],
+ "mo-473746": [
+  {
+   "c": "2026-12-05T04:41:27Z",
+   "n": 195799,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-473746 \u2014 Statement proves Leibniz pi/4 series instead of Ramanujan x-shifted L-value identity",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-189196": [
+  {
+   "c": "2026-12-05T04:08:18Z",
+   "n": 195625,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-189196 \u2014 Statement proves finite Birkhoff theorem instead of Priestley unique representability",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-434606": [
+  {
+   "c": "2026-12-05T04:35:49Z",
+   "n": 195768,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-434606 \u2014 Statement proves |R|=continuum and aleph0<continuum instead of Vaught's conjecture CHS ask",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-201374": [
+  {
+   "c": "2026-12-05T04:09:26Z",
+   "n": 195632,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-201374 \u2014 Statement proves 2D Thales circle theorem instead of 3D solid-angle level sets",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-498032": [
+  {
+   "c": "2026-12-05T04:45:53Z",
+   "n": 195825,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-498032 \u2014 Statement proves ordinary Yoneda lemma instead of restricted Yoneda hom-sets",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-396240": [
+  {
+   "c": "2026-12-05T04:32:27Z",
+   "n": 195746,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-396240 \u2014 mo-396240 states 1D Gaussian integral instead of nD parallelepiped approximation",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-222116": [
+  {
+   "c": "2026-12-05T04:11:07Z",
+   "n": 195639,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-222116 \u2014 mo-222116 states classical Urysohn lemma instead of C*-algebra compact projections",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-240288": [
+  {
+   "c": "2026-12-05T04:12:15Z",
+   "n": 195645,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-240288 \u2014 mo-240288 states Dirichlet approximation instead of LLL computation range",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-298906": [
+  {
+   "c": "2026-12-05T04:20:01Z",
+   "n": 195685,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-298906 \u2014 Statement proves finiteness of class group instead of fastest algorithms for class number",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-122616": [
+  {
+   "c": "2026-12-05T04:04:35Z",
+   "n": 195606,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-122616 \u2014 Statement proves Bezout's identity instead of whether integer GCD is in NC",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-253707": [
+  {
+   "c": "2026-12-05T04:13:59Z",
+   "n": 195654,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-253707 \u2014 Statement substitutes primitive root existence for Rosser sieve prime-counting question",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-289888": [
+  {
+   "c": "2026-12-05T04:17:44Z",
+   "n": 195673,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-289888 \u2014 mo-289888 states Euclidean Pythagoras instead of divergences breaking triangle inequality",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-460564": [
+  {
+   "c": "2026-12-05T04:40:02Z",
+   "n": 195794,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-460564 \u2014 mo-460564 states finite-var Hilbert basis instead of non-Noetherian algebraic geometry",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-337392": [
+  {
+   "c": "2026-12-05T04:25:42Z",
+   "n": 195711,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-337392 \u2014 Statement proves first-order compactness instead of L_kappa weak compactness consistency",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-294524": [
+  {
+   "c": "2026-12-05T04:19:26Z",
+   "n": 195683,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-294524 \u2014 Statement proves zeta Euler product instead of analytic continuation with weights u_p",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-184890": [
+  {
+   "c": "2026-12-05T03:51:29Z",
+   "n": 195537,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-184890 \u2014 Statement proves abstract HilbertBasis existence instead of Sobolev space frames",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-451506": [
+  {
+   "c": "2026-12-05T04:38:54Z",
+   "n": 195786,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-451506 \u2014 Statement proves rational termination instead of continued fraction arithmetic complexity",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-292152": [
+  {
+   "c": "2026-12-05T04:18:52Z",
+   "n": 195678,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-292152 \u2014 Statement proves 2-variable Sylvester formula instead of 3-variable Tripathi complexity",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-450922": [
+  {
+   "c": "2026-12-05T04:03:11Z",
+   "n": 195599,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-450922 \u2014 mo-450922 states Catalan closed form instead of sl(3, C) weight representations",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-421132": [
+  {
+   "c": "2026-12-05T04:34:25Z",
+   "n": 195759,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-421132 \u2014 Statement proves Hahn-Banach in Lean instead of ZF+HB => Banach limits",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-434832": [
+  {
+   "c": "2026-12-05T04:36:06Z",
+   "n": 195772,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-434832 \u2014 Statement proves orderOf a | phi(n) instead of asymptotics for sum gcd(n, ord)/ord",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-356503": [],
+ "mo-418802": [
+  {
+   "c": "2026-12-05T04:33:52Z",
+   "n": 195754,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-418802 \u2014 Statement proves ultrafilter lemma instead of surreal transfer principle strength",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-411862": [
+  {
+   "c": "2026-12-04T04:58:54Z",
+   "n": 190232,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-411862 \u2014 mo-411862: Replaces noncommutative shuffle-invariant dimension formula with example ring expansion",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-209079": [
+  {
+   "c": "2026-12-05T04:10:16Z",
+   "n": 195636,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-209079 \u2014 Statement proves qualitative Nullstellensatz instead of nilpotency-index bounds",
+   "u": "CydeWeys"
+  },
+  {
+   "c": "2026-12-05T08:46:44Z",
+   "n": 197212,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-209079 \u2014 main is closed by `aesop`; it does not state the source's question",
+   "u": "jakobbb"
+  }
+ ],
+ "mo-336468": [
+  {
+   "c": "2026-12-05T04:25:25Z",
+   "n": 195710,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-336468 \u2014 Statement proves j-invariant invariance instead of arithmetic information determined by j",
+   "u": "CydeWeys"
+  },
+  {
+   "c": "2026-12-05T08:49:15Z",
+   "n": 197230,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-336468 \u2014 main is closed by `simp`; it does not state the source's question",
+   "u": "jakobbb"
+  }
+ ],
+ "mo-309838": [
+  {
+   "c": "2026-12-05T04:20:52Z",
+   "n": 195690,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-309838 \u2014 Statement proves Burnside's lemma instead of combining Polya enumeration variants",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-460002": [
+  {
+   "c": "2026-12-05T04:39:45Z",
+   "n": 195792,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-460002 \u2014 mo-460002 states circulant multiplication instead of GF(p) matrix inversion methods",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-273262": [
+  {
+   "c": "2026-12-05T03:48:02Z",
+   "n": 195517,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-273262 \u2014 Statement proves Sylow counting theorem instead of monoid algebra representation type",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-363250": [
+  {
+   "c": "2026-12-05T04:27:56Z",
+   "n": 195725,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-363250 \u2014 Statement proves convex Minkowski theorem instead of non-convex body techniques",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-345722": [
+  {
+   "c": "2026-12-05T04:02:04Z",
+   "n": 195595,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-345722 \u2014 Statement proves Sylow normalizer index formula instead of when normalizer is maximal",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-323072": [
+  {
+   "c": "2026-12-05T04:23:57Z",
+   "n": 195704,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-323072 \u2014 Statement substitutes Minkowski lower bound for minimum S_d-field discriminant asymptotics",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-322998": [
+  {
+   "c": "2026-12-05T04:23:40Z",
+   "n": 195703,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-322998 \u2014 Statement proves algebraic Schur's lemma instead of Hilbert-space failure",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-315624": [
+  {
+   "c": "2026-12-05T04:22:16Z",
+   "n": 195696,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-315624 \u2014 mo-315624 states Radon-Nikodym on R instead of geometric interpretation ask",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-95638": [
+  {
+   "c": "2026-12-05T03:46:37Z",
+   "n": 195509,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-95638 \u2014 Statement proves Minkowski discriminant bound instead of curve ramification discriminant",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-199898": [
+  {
+   "c": "2026-12-05T03:45:29Z",
+   "n": 195503,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-199898 \u2014 Statement proves Dirichlet L-series Euler product instead of meromorphic transfer",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-134168": [
+  {
+   "c": "2026-12-02T05:14:44Z",
+   "n": 179903,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-134168 \u2014 main is the arithmetic identity 3\u00b3+4\u00b3+5\u00b3=6\u00b3; the studied equations are absent",
+   "u": "jswiergo"
+  }
+ ],
+ "mo-63032": [
+  {
+   "c": "2026-12-02T04:51:18Z",
+   "n": 179556,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-63032 \u2014 the statement is the known background result, not the question asked",
+   "u": "journeyseeker29-dotcom"
+  }
+ ],
+ "mo-452674": [
+  {
+   "c": "2026-12-02T04:51:06Z",
+   "n": 179555,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-452674 \u2014 the statement is the known background result, not the question asked",
+   "u": "journeyseeker29-dotcom"
+  }
+ ],
+ "mo-467642": [
+  {
+   "c": "2026-12-02T05:23:44Z",
+   "n": 180068,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-467642 \u2014 main is the question's own 9-element example (norm_num/decide)",
+   "u": "jswiergo"
+  }
+ ],
+ "mo-402136": [
+  {
+   "c": "2026-12-02T04:52:09Z",
+   "n": 179569,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-402136 \u2014 the statement is the known background result, not the question asked",
+   "u": "journeyseeker29-dotcom"
+  }
+ ],
+ "mo-44466": [
+  {
+   "c": "2026-12-02T01:43:45Z",
+   "n": 177021,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-44466 \u2014 the merged theorem gives the Bertrand bound already supplied in the question",
+   "u": "zxcipo753"
+  }
+ ],
+ "mo-487522": [
+  {
+   "c": "2026-12-06T00:02:01Z",
+   "n": 201504,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-487522 \u2014 statement formalizes the worked example, not the question",
+   "u": "bufoproover"
+  },
+  {
+   "c": "2026-12-02T00:06:43Z",
+   "n": 175882,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-487522 \u2014 main is the asker's example: (1728 \u2212 1729)\u207b\u00b9 = \u22121 is integral",
+   "u": "jswiergo"
+  }
+ ],
+ "mo-273748": [
+  {
+   "c": "2026-12-05T04:16:02Z",
+   "n": 195662,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-273748 \u2014 Statement proves finite abelian classification instead of counting group extensions",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-195174": [
+  {
+   "c": "2026-12-05T04:08:35Z",
+   "n": 195628,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-195174 \u2014 Statement proves Dirichlet's theorem instead of metric torus-interval Diophantine ask",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-487156": [
+  {
+   "c": "2026-12-05T04:44:40Z",
+   "n": 195816,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-487156 \u2014 Statement proves -log(1-x) Taylor series instead of Ramanujan log(p) identities",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-474509": [
+  {
+   "c": "2026-12-05T04:41:44Z",
+   "n": 195800,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-474509 \u2014 Statement proves set Schroder-Bernstein instead of injective Banach space isometry ask",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-500618": [
+  {
+   "c": "2026-12-05T04:46:44Z",
+   "n": 195830,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-500618 \u2014 mo-500618 states bounded maximum modulus instead of meromorphic weak Phragmen-Lindelof",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-515596": [
+  {
+   "c": "2026-12-05T04:47:34Z",
+   "n": 195833,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-515596 \u2014 mo-515596 states halting undecidability instead of Busy Beaver BB(N) and ZFC",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-374305": [
+  {
+   "c": "2026-12-05T04:28:30Z",
+   "n": 195728,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-374305 \u2014 mo-374305 checks (k!)^2+1 for k<=8 instead of prime-boosting methodology",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-380144": [
+  {
+   "c": "2026-12-05T04:29:54Z",
+   "n": 195734,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-380144 \u2014 Statement proves internal Cantor's theorem instead of external injection axioms",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-436751": [
+  {
+   "c": "2026-12-05T04:36:40Z",
+   "n": 195774,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-436751 \u2014 Statement proves Cantor-Bernstein-Schroder instead of WPH => WPH_le in ZF",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-75496": [
+  {
+   "c": "2026-12-05T04:50:06Z",
+   "n": 195847,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-75496 \u2014 Statement proves pointwise real Young's inequality instead of SL(2,R) Banach algebra",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-99679": [],
+ "mo-250094": [
+  {
+   "c": "2026-12-05T04:13:25Z",
+   "n": 195650,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-250094 \u2014 Statement proves finiteness of class group instead of Galois-closure class number link",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-431986": [
+  {
+   "c": "2026-12-06T04:09:59Z",
+   "n": 203518,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-431986 \u2014 main is only the maximum modulus principle; the Shub-Smale \"not a local minimum\" lemma asked about is not stated",
+   "u": "Tachy"
+  }
+ ],
+ "mo-437164": [
+  {
+   "c": "2026-12-05T04:37:31Z",
+   "n": 195778,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-437164 \u2014 Statement proves algebraic Jordan-Chevalley instead of numerical backward stability",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-486049": [
+  {
+   "c": "2026-12-05T16:45:21Z",
+   "n": 198752,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-486049 \u2014 mo-486049 restricts general-J order-reversal count question to finite cases 1 <= J <= 5",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-444702": [
+  {
+   "c": "2026-12-04T05:20:23Z",
+   "n": 190455,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-444702 \u2014 mo-444702 replaces reverse-math strength of PHP over RCA_0 with classical null-union iff",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-437070": [
+  {
+   "c": "2026-12-05T04:37:14Z",
+   "n": 195777,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-437070 \u2014 Statement proves discrete abelian structure instead of profinite abelian groups",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-384150": [
+  {
+   "c": "2026-12-05T04:31:01Z",
+   "n": 195740,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-384150 \u2014 Statement proves 1D Taylor theorem instead of embedded manifold exponential expansion",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-457936": [
+  {
+   "c": "2026-12-05T04:39:11Z",
+   "n": 195789,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-457936 \u2014 Statement proves Catalan count of Dyck words instead of limiting peak distribution",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-265384": [
+  {
+   "c": "2026-12-05T04:01:30Z",
+   "n": 195592,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-265384 \u2014 Statement proves zeta(-k) Bernoulli formula instead of Hurwitz reflection numerical closeness",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-381363": [
+  {
+   "c": "2026-12-05T19:54:54Z",
+   "n": 199569,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-381363 \u2014 mo-381363 circularly asserts Lean's own Classical.em and Classical.choice axioms",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-116686": [
+  {
+   "c": "2026-12-05T04:04:02Z",
+   "n": 195603,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-116686 \u2014 mo-116686 states FOL compactness theorem instead of forcing proof of completeness",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-358502": [
+  {
+   "c": "2026-12-05T04:27:39Z",
+   "n": 195723,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-358502 \u2014 Statement proves polynomial Mason-Stothers instead of integer abc heuristics",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-343476": [
+  {
+   "c": "2026-12-05T04:25:58Z",
+   "n": 195712,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-343476 \u2014 Statement proves classical real DCT instead of L^1 series justification in paper",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-330268": [
+  {
+   "c": "2026-12-05T04:24:51Z",
+   "n": 195707,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-330268 \u2014 Statement proves cyclotomic irreducibility over Q instead of splitting mod p",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-405899": [
+  {
+   "c": "2026-12-04T05:26:39Z",
+   "n": 190505,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-405899 \u2014 mo-405899: Exploits Gamma(n) preamble typo instead of formalizing Pochhammer LCM bound",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-39255": [
+  {
+   "c": "2026-12-04T05:36:33Z",
+   "n": 190595,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-39255 \u2014 mo-39255 replaces explicit Toeplitz+diagonal determinant and continuum limit with Matrix Determinant Lemma",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-459347": [
+  {
+   "c": "2026-12-03T04:00:56Z",
+   "n": 186038,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-459347 \u2014 mo-459347 reduces loop-space cosimplicial join question to a hardcoded Bool contradiction",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-157448": [
+  {
+   "c": "2026-12-03T17:16:58Z",
+   "n": 187054,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-157448 \u2014 Restates definition of Lambda(G) via Axiom-of-Choice Skolemization instead of known group-theoretic objects",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-344406": [
+  {
+   "c": "2026-12-03T06:57:20Z",
+   "n": 186330,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-344406 \u2014 Omits group schemes and Lie algebra functor completely, reducing to a 1-line Mathlib instance that Module.Dual R C is fl",
+   "u": "CydeWeys"
+  }
+ ],
+ "mo-503619": [
+  {
+   "c": "2026-12-02T07:26:27Z",
+   "n": 181630,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-503619 \u2014 main is that 11 and 23 are prime, a textbook fact from the question's background; the question itself is not formalized",
+   "u": "ChatZL"
+  }
+ ],
+ "mo-198419": [
+  {
+   "c": "2026-12-02T04:50:44Z",
+   "n": 179542,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-198419 \u2014 the statement is the known background result, not the question asked",
+   "u": "journeyseeker29-dotcom"
+  }
+ ],
+ "mo-381681": [
+  {
+   "c": "2026-12-02T00:06:53Z",
+   "n": 175883,
+   "pr": false,
+   "s": "open",
+   "t": "Review: mo-381681 \u2014 a history question; main is Euler's theorem, proved by a Mathlib lemma",
+   "u": "jswiergo"
+  }
+ ]
+}

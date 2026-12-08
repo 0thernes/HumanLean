@@ -1,0 +1,438 @@
+{
+ "fresh_solved_count": 49791,
+ "outcomes": {
+  "pending": 16543,
+  "step": 19677,
+  "known": 8469,
+  "misstated": 1927,
+  "open": 3093,
+  "warmup": 82
+ },
+ "points_by_outcome": {
+  "pending": 761666,
+  "step": 91433,
+  "known": 308581,
+  "misstated": 93865,
+  "open": 139966,
+  "warmup": 193
+ },
+ "total_points": 1395704,
+ "baseline_outcomes": {
+  "pending": 16305,
+  "step": 19132,
+  "misstated": 1927,
+  "known": 8324,
+  "open": 3093,
+  "warmup": 82
+ },
+ "baseline_points": {
+  "pending": 750815,
+  "step": 89229,
+  "misstated": 93865,
+  "known": 302741,
+  "open": 139966,
+  "warmup": 193
+ },
+ "board_rows": 500,
+ "board_hdr": [
+  "500",
+  "6,148"
+ ],
+ "unreviewed_share_now": 0.5457217289625881,
+ "unreviewed_share_base": 0.5453298169898657,
+ "baseline_total": 1376809,
+ "top30": [
+  {
+   "rank": 1,
+   "handle": "faddat",
+   "points": 115417,
+   "solved": 3440,
+   "base_rank": 1,
+   "base_points": 114887,
+   "delta": 530
+  },
+  {
+   "rank": 2,
+   "handle": "marcusbuffett",
+   "points": 83781,
+   "solved": 2031,
+   "base_rank": 2,
+   "base_points": 83843,
+   "delta": -62
+  },
+  {
+   "rank": 3,
+   "handle": "AndrewG179",
+   "points": 57789,
+   "solved": 1266,
+   "base_rank": 3,
+   "base_points": 57742,
+   "delta": 47
+  },
+  {
+   "rank": 4,
+   "handle": "xor2k",
+   "points": 56958,
+   "solved": 1557,
+   "base_rank": 4,
+   "base_points": 56401,
+   "delta": 557
+  },
+  {
+   "rank": 5,
+   "handle": "Genbox",
+   "points": 50390,
+   "solved": 1481,
+   "base_rank": 5,
+   "base_points": 50405,
+   "delta": -15
+  },
+  {
+   "rank": 6,
+   "handle": "jleguina",
+   "points": 44564,
+   "solved": 1163,
+   "base_rank": 6,
+   "base_points": 44565,
+   "delta": -1
+  },
+  {
+   "rank": 7,
+   "handle": "kent234535",
+   "points": 38644,
+   "solved": 954,
+   "base_rank": 9,
+   "base_points": 36898,
+   "delta": 1746
+  },
+  {
+   "rank": 8,
+   "handle": "ivillar",
+   "points": 38279,
+   "solved": 1144,
+   "base_rank": 7,
+   "base_points": 38330,
+   "delta": -51
+  },
+  {
+   "rank": 9,
+   "handle": "DanielZagaynov",
+   "points": 37011,
+   "solved": 767,
+   "base_rank": 8,
+   "base_points": 37011,
+   "delta": 0
+  },
+  {
+   "rank": 10,
+   "handle": "caa1982",
+   "points": 29928,
+   "solved": 727,
+   "base_rank": 10,
+   "base_points": 29928,
+   "delta": 0
+  },
+  {
+   "rank": 11,
+   "handle": "Interne52105110",
+   "points": 28562,
+   "solved": 622,
+   "base_rank": 11,
+   "base_points": 28562,
+   "delta": 0
+  },
+  {
+   "rank": 12,
+   "handle": "Volkopat",
+   "points": 28409,
+   "solved": 616,
+   "base_rank": 12,
+   "base_points": 28194,
+   "delta": 215
+  },
+  {
+   "rank": 13,
+   "handle": "CydeWeys",
+   "points": 28164,
+   "solved": 674,
+   "base_rank": 13,
+   "base_points": 27794,
+   "delta": 370
+  },
+  {
+   "rank": 14,
+   "handle": "pankajarm",
+   "points": 23835,
+   "solved": 574,
+   "base_rank": 14,
+   "base_points": 23572,
+   "delta": 263
+  },
+  {
+   "rank": 15,
+   "handle": "max-otc",
+   "points": 19893,
+   "solved": 478,
+   "base_rank": 15,
+   "base_points": 19929,
+   "delta": -36
+  },
+  {
+   "rank": 16,
+   "handle": "yhay81",
+   "points": 18524,
+   "solved": 416,
+   "base_rank": 16,
+   "base_points": 18524,
+   "delta": 0
+  },
+  {
+   "rank": 17,
+   "handle": "bigdegenenergy",
+   "points": 18210,
+   "solved": 399,
+   "base_rank": 19,
+   "base_points": 15298,
+   "delta": 2912
+  },
+  {
+   "rank": 18,
+   "handle": "sobrien032",
+   "points": 16701,
+   "solved": 401,
+   "base_rank": 17,
+   "base_points": 16518,
+   "delta": 183
+  },
+  {
+   "rank": 19,
+   "handle": "ceejcake",
+   "points": 16362,
+   "solved": 373,
+   "base_rank": 18,
+   "base_points": 16374,
+   "delta": -12
+  },
+  {
+   "rank": 20,
+   "handle": "agchua",
+   "points": 15264,
+   "solved": 379,
+   "base_rank": 20,
+   "base_points": 15264,
+   "delta": 0
+  },
+  {
+   "rank": 21,
+   "handle": "dogaozden",
+   "points": 14852,
+   "solved": 1418,
+   "base_rank": 21,
+   "base_points": 14823,
+   "delta": 29
+  },
+  {
+   "rank": 22,
+   "handle": "Aryan-Poonacha",
+   "points": 12652,
+   "solved": 304,
+   "base_rank": 22,
+   "base_points": 12652,
+   "delta": 0
+  },
+  {
+   "rank": 23,
+   "handle": "cdev9",
+   "points": 12202,
+   "solved": 265,
+   "base_rank": 23,
+   "base_points": 11900,
+   "delta": 302
+  },
+  {
+   "rank": 24,
+   "handle": "Solfanbtc",
+   "points": 10944,
+   "solved": 218,
+   "base_rank": 24,
+   "base_points": 10944,
+   "delta": 0
+  },
+  {
+   "rank": 25,
+   "handle": "Salofe",
+   "points": 10859,
+   "solved": 351,
+   "base_rank": 25,
+   "base_points": 10859,
+   "delta": 0
+  },
+  {
+   "rank": 26,
+   "handle": "julianibarz",
+   "points": 10753,
+   "solved": 475,
+   "base_rank": 26,
+   "base_points": 10611,
+   "delta": 142
+  },
+  {
+   "rank": 27,
+   "handle": "alireza-karimi",
+   "points": 10462,
+   "solved": 200,
+   "base_rank": 27,
+   "base_points": 10462,
+   "delta": 0
+  },
+  {
+   "rank": 28,
+   "handle": "connoranderson",
+   "points": 10251,
+   "solved": 210,
+   "base_rank": 28,
+   "base_points": 10251,
+   "delta": 0
+  },
+  {
+   "rank": 29,
+   "handle": "kaceymon",
+   "points": 10065,
+   "solved": 181,
+   "base_rank": 29,
+   "base_points": 10065,
+   "delta": 0
+  },
+  {
+   "rank": 30,
+   "handle": "rexmhall09",
+   "points": 9267,
+   "solved": 236,
+   "base_rank": 30,
+   "base_points": 9267,
+   "delta": 0
+  }
+ ],
+ "top_gainers": [
+  [
+   2912,
+   "bigdegenenergy"
+  ],
+  [
+   1989,
+   "PhantasticUniverse"
+  ],
+  [
+   1746,
+   "kent234535"
+  ],
+  [
+   1515,
+   "wqty123"
+  ],
+  [
+   956,
+   "shubhamphal"
+  ],
+  [
+   582,
+   "harryxo"
+  ],
+  [
+   557,
+   "xor2k"
+  ],
+  [
+   530,
+   "faddat"
+  ],
+  [
+   397,
+   "ACabrejas"
+  ],
+  [
+   391,
+   "deetilya"
+  ],
+  [
+   370,
+   "CydeWeys"
+  ],
+  [
+   326,
+   "mjkang-estrella"
+  ],
+  [
+   302,
+   "cdev9"
+  ],
+  [
+   263,
+   "pankajarm"
+  ],
+  [
+   232,
+   "dzako"
+  ]
+ ],
+ "top_losers": [
+  [
+   -62,
+   "marcusbuffett"
+  ],
+  [
+   -51,
+   "ivillar"
+  ],
+  [
+   -41,
+   "Ico-NLE"
+  ],
+  [
+   -36,
+   "max-otc"
+  ],
+  [
+   -35,
+   "rleshner"
+  ],
+  [
+   -21,
+   "SulkBash"
+  ],
+  [
+   -21,
+   "cclyles"
+  ],
+  [
+   -15,
+   "Genbox"
+  ],
+  [
+   -15,
+   "ellisjr"
+  ],
+  [
+   -15,
+   "my-other-github-account"
+  ]
+ ],
+ "dropped_from_board": [],
+ "transitions": {
+  "pending->known": 136
+ },
+ "new_claims": {
+  "pending": 377,
+  "step": 592,
+  "known": 9
+ },
+ "new_claim_points": {
+  "pending": 17217,
+  "step": 2356,
+  "known": 155
+ },
+ "0thernes": {
+  "api_rows": [],
+  "board": null
+ }
+}
