@@ -20,4 +20,4 @@ review/arxiv-2610.31655,https://github.com/0thernes/open-math-agents/tree/review
 review/arxiv-2411.07564,https://github.com/0thernes/open-math-agents/tree/review/arxiv-2411.07564,review-known,arxiv-2411.07564,not-a-proof-pr,no,,branch-pushed-pr-blocked,4ebe4b2029da41008290dd4b7455fead88b6dbb4,221531
 review/arxiv-2009.04606,https://github.com/0thernes/open-math-agents/tree/review/arxiv-2009.04606,review-known,arxiv-2009.04606,not-a-proof-pr,no,,branch-pushed-pr-blocked,a9f5ef5da39d779346d1ac14af854e651e9020a0,221457
 proof/OpenQuantumProblem35.ame_10_6_open.R1.H2,https://github.com/lefttosolve2/open-math-agents/pull/224760,proof-step,OpenQuantumProblem35.ame_10_6_open.R1.H2,not-run,no,,not-submitted-competing-open-prs,,
-proof/arxiv-2202.11520,https://github.com/lefttosolve2/open-math-agents/pull/225863,proof-shorter-replacement,arxiv-2202.11520,pending,no,0,open,,merged upstream proof
+proof/arxiv-2202.11520,https://github.com/lefttosolve2/open-math-agents/pull/225863,proof-shorter-replacement,arxiv-2202.11520,success,no,0,open-awaiting-merge,,merged upstream proof
