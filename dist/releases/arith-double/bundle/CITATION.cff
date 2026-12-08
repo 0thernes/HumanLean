@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use HumanLean, cite it with this metadata."
 type: software
 title: "HumanLean"
-version: 0.2.11
+version: 0.2.12
 date-released: 2026-12-06
 license: Apache-2.0
 doi: 10.5281/zenodo.PENDING
@@ -17,3 +17,90 @@ keywords:
   - certificates
   - Collatz
   - formal verification
+references:
+  - type: software
+    title: "Overfull: a Lean kernel checker in plain TeX"
+    authors:
+      - family-names: Morrison
+        given-names: Kim
+    repository-code: "https://github.com/kim-em/overfull"
+    commit: b275736e035f6128f2237b22aab21e411f55be97
+    notes: "Seventh independent kernel. No licence published; fetched at check time, not redistributed."
+  - type: software
+    title: "erdos-unit-distance-comparator"
+    authors:
+      - family-names: Morrison
+        given-names: Kim
+    repository-code: "https://github.com/kim-em/erdos-unit-distance-comparator"
+    commit: ea90703b93418edea2cdc7a631b0b4287e47bac4
+    license: Apache-2.0
+    notes: "Model for the independent-replay standard."
+  - type: software
+    title: "sheaf-of-rings: a checked counterexample to a cardinality-restricted Isabelle/HOL sheaf definition"
+    authors:
+      - family-names: Morrison
+        given-names: Kim
+    repository-code: "https://github.com/kim-em/sheaf-of-rings"
+    commit: 7eb40322036df339e7a7ca0528514db98eb43032
+    license: Apache-2.0
+    notes: "Model for the errata format."
+  - type: software
+    title: "sawin-prop3: a counterexample to Proposition 3 of Sawin, formalized in Lean 4"
+    authors:
+      - family-names: Morrison
+        given-names: Kim
+    repository-code: "https://github.com/kim-em/sawin-prop3"
+    commit: 56bc26e15fbf3751b423ef8ee2a8ad13d082ff21
+    license: Apache-2.0
+    notes: "Model for the errata format."
+  - type: software
+    title: "lean-crypto-hash"
+    authors:
+      - family-names: Morrison
+        given-names: Kim
+    repository-code: "https://github.com/kim-em/lean-crypto-hash"
+    commit: 4fa361c69f257a05c3203b065bbc65ef1cd63b03
+    license: Apache-2.0
+    notes: "Lake dependency of tools/leanhash."
+  - type: software
+    title: "Arcturus and ArcturusRoadmap"
+    authors:
+      - family-names: Morrison
+        given-names: Kim
+    repository-code: "https://github.com/kim-em/ArcturusRoadmap"
+    commit: 53c190bef436fa4a4b825b38213639c3c451f0a1
+    license: Apache-2.0
+    notes: "Human-owned roadmap pattern (docs/ROADMAP_PATTERN.md)."
+  - type: software
+    title: "lp-tactic and lp-backend-pure (verified linear programming)"
+    authors:
+      - name: "Lean FRO"
+      - family-names: Morrison
+        given-names: Kim
+    repository-code: "https://github.com/leanprover/lp-tactic"
+    commit: 86634295a1fa2b45110a680215e208b16f40cd33
+    license: Apache-2.0
+    notes: "Experimental certified bounds; lp-backend-pure at f63491f067dc8cf090bc73d64dbca4ddf13363e6."
+  - type: software
+    title: "lean-minimizer"
+    authors:
+      - family-names: Morrison
+        given-names: Kim
+    repository-code: "https://github.com/kim-em/lean-minimizer"
+    commit: 93bad50053c63d92f2faca8bec7b6aaf73236f33
+    notes: "Used by tools/minimize.sh. No licence published; fetched at run time, not redistributed."
+  - type: software
+    title: "bubble: containerized Lean 4 development environments"
+    authors:
+      - family-names: Morrison
+        given-names: Kim
+    repository-code: "https://github.com/kim-em/bubble"
+    commit: f3ca00c2c1f95be7775925bfd63c0517db33503a
+    license: Apache-2.0
+    notes: "Reproducible-environment recipe."
+  - type: website
+    title: "Palomar Registry"
+    authors:
+      - name: "Lean FRO and ICARM"
+    url: "https://palomar-registry.org"
+    notes: "Registration metadata prepared in formalization.yaml; not submitted."

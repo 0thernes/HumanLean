@@ -5,8 +5,8 @@
   "does_not_prove": null,
   "doi": "10.5281/zenodo.PENDING",
   "publishing_source_sha256": "91ec83c2e2717354292502fd2f47dad56b865542d0cdb2519e77e05d873aaa2e",
-  "bundle_sha256": "72dc61671965effe289f5932b4d6fec8380ea3586cfcb6cdb1d1e575bb0aae0f",
-  "ipfs_cid_v1": "bafkreids3rqwoglf577crh2zgk2nn7wihahkgwdm7s3m3mor4v23wcvob4",
+  "bundle_sha256": "7737115f08a43f449c4f532661107d506de492edf70129ec3d9f6749c1602962",
+  "ipfs_cid_v1": "bafkreidxg4iv6cfeh5cjyt2tezqra7kqnxsjf3pxaeu6ypm7m5e4cybjmi",
   "ipfs_pinning": "not done; a pinning token would be required",
   "pdf": {
     "status": "wrote main.pdf",
@@ -22,12 +22,12 @@
   "swh_save": {
     "status": "submitted",
     "http": 200,
-    "body": "{\"id\":2739930,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-08T01:36:39.310124+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"pending\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422806600,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-08T01:36:39.134078Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2739930/\"}"
+    "body": "{\"id\":2739965,\"origin_url\":\"https://github.com/0thernes/HumanLean\",\"visit_type\":\"git\",\"save_request_date\":\"2026-12-08T01:52:53.570780+00:00\",\"save_request_status\":\"accepted\",\"save_task_status\":\"pending\",\"visit_status\":null,\"visit_date\":null,\"loading_task_id\":422806637,\"note\":\"\",\"from_webhook\":false,\"webhook_origin\":\"\",\"snapshot_swhid\":null,\"next_run\":\"2026-12-08T01:52:53.349913Z\",\"request_url\":\"https://archive.softwareheritage.org/api/1/origin/save/2739965/\"}"
   },
   "swhid": {
     "status": "candidate",
-    "anchor": "swh:1:rev:ab4d66fae30858fb4fed340cbfb8e9ab034ec5f8",
-    "contextual": "swh:1:rev:ab4d66fae30858fb4fed340cbfb8e9ab034ec5f8;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
+    "anchor": "swh:1:rev:32aaabb9218b62a0a921a497979fa1803130ffc8",
+    "contextual": "swh:1:rev:32aaabb9218b62a0a921a497979fa1803130ffc8;origin=https://github.com/0thernes/HumanLean;visit=swh:1:snp:pending;lines=1-40",
     "note": "The anchor uses the git commit id, which Software Heritage adopts as swh:1:rev after ingestion. visit is pending. This is not an archive confirmation."
   },
   "wayback": {
@@ -41,7 +41,7 @@
       "status": "pending",
       "snapshot": null,
       "detail": "A capture is claimed only when the body contains a dated archive.ph snapshot URL. The site homepage does not count.",
-      "excerpt": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta content=\"width=device-width, initial-scale=1, minimal-ui\" name=\"viewport\" />\n<title>archive.ph</title>\n</head>\n<!-- 68.220.59.114 @ AS"
+      "excerpt": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html;charset=utf-8\" />\n<meta content=\"width=device-width, initial-scale=1, minimal-ui\" name=\"viewport\" />\n<title>archive.ph</title>\n</head>\n<!-- 3.42.157.126 @ AS1"
     }
   },
   "perma_cc": "requires-Alex; not requested",
@@ -81,18 +81,18 @@
     },
     {
       "service": "Semantic Scholar search",
-      "http": 429,
-      "excerpt": "{\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+      "http": 200,
+      "excerpt": "{\"total\": 17044, \"offset\": 0, \"next\": 5, \"data\": [{\"paperId\": \"37e52ff4714c7a08900b518127e438a195b84611\", \"title\": \"MelGAN: Generative Adversarial Networks for Conditional Waveform Synthesis\", \"year\": 2019}, {\"paperId\": \"1db6e3078597386ac4222ba6c3f4f61b61f53539\", \"title\": \"Adversarial Feature Learning\", \"year\": 2016}, {\"paperId\": \"b8de958fead0d8a9619b55c7299df3257c624a96\", \"title\": \"DeCAF: A Deep Convolutional Activation Feature for Generic Visual Recognition\", \"year\": 2013}, {\"paperId\": \"f01fc8"
     },
     {
       "service": "arXiv API",
       "http": 200,
-      "excerpt": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxiv.org/api/20otSTUCcgTjsRdcXLDBr0Vbmi8</id>\n  <title>arXiv Query: search_query=all:HumanLean AND au:Donahue&amp;id_list=&amp;start=0&amp;max_results=3</title>\n  <updated>2026-12-08T00:44:53Z</updated>\n  <link href=\"https://arxiv.org/api/query?search_query=all:HumanLean+AND+au:Donahue&amp;start=0&amp;"
+      "excerpt": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxiv.org/api/20otSTUCcgTjsRdcXLDBr0Vbmi8</id>\n  <title>arXiv Query: search_query=all:HumanLean AND au:Donahue&amp;id_list=&amp;start=0&amp;max_results=3</title>\n  <updated>2026-12-08T01:52:56Z</updated>\n  <link href=\"https://arxiv.org/api/query?search_query=all:HumanLean+AND+au:Donahue&amp;start=0&amp;"
     },
     {
       "service": "GitHub code search",
-      "http": 401,
-      "excerpt": "{\r\n  \"message\": \"Requires authentication\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}"
+      "http": 403,
+      "excerpt": "{\"message\":\"API rate limit exceeded for 3.42.157.126. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n"
     }
   ],
   "email": "draft written; not sent",

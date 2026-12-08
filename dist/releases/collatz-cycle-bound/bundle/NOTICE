@@ -13,3 +13,14 @@ The spelling is CC BY 4.0. CCNY 4.0 is not a license.
 Files under vendor/collatz-contfrac/ keep the MIT notices in those files.
 
 Palomar, in this repository, is the Lean Challenge/Solution comparator format. It is not PhilPapers.
+
+Third-party tools by Kim Morrison and the Lean FRO are used by reference, not copied:
+- Lake dependencies pinned by commit (Apache-2.0): kim-em/lean-crypto-hash (tools/leanhash),
+  leanprover/lp-tactic and leanprover/lp-backend-pure (experiments/certified-bounds).
+- Fetched at run time into a local cache and never redistributed, because their repositories
+  publish no licence: kim-em/overfull (humanlean/overfull.py), kim-em/lean-minimizer (tools/minimize.sh).
+- Used as models for documentation and templates written for HumanLean (Apache-2.0 upstreams):
+  kim-em/erdos-unit-distance-comparator, kim-em/sheaf-of-rings, kim-em/sawin-prop3,
+  kim-em/Arcturus, kim-em/ArcturusRoadmap, kim-em/bubble.
+templates/replay/verify.sh follows the structure of erdos-unit-distance-comparator's verify.sh
+(Copyright 2026 Kim Morrison, Apache-2.0).
