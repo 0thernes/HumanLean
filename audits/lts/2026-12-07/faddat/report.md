@@ -26,6 +26,34 @@ All re-reading was done at LTS commit `40fbd6ad3ef9900e387cde017af9d17c7429d658`
 - Kernel coverage is unchanged at 739 files (737 accepted). A rerun of 63 never-run `review_ready` files was in progress at commit time and has no results yet. The box is shared, and four other Lean jobs hold most of its 16 GB. The findings rest on reading each statement against its source, not on a proof failing; LTS CI already kernel-checked every merged file.
 - Not already filed: no row is in `open_review.json` at the pin or on main as of 4:40 PM PST, and none has an open 0thernes review PR.
 
+## Status after dedupe, and Lessons (added 5:30 PM PST, Dec 7)
+
+The 102 `review_ready` entries were checked against open "Review:" issues and PRs on lefttosolve2/open-math-agents, with one GitHub search per id (query `in:title "<id>" Review`). The search covered issues and PRs. Titles that name a different id beginning with the same characters were dropped.
+
+| Status | Entries | Points |
+| --- | ---: | ---: |
+| duplicate-existing-issue | 95 | 4,315 |
+| filed (by Faddat War Room / MOGGGING: #225650, #225677, #225685) | 3 | 141 |
+| rejected-not-a-flaw (mo-487358, mo-413049, mo-406790) | 3 | 139 |
+| unverifiable (arxiv-1810.02015) | 1 | 56 |
+| pending | 0 | 0 |
+
+Genuinely new (filed or pending): 3 entries, 141 points. No new pending candidate remains, so `candidates_from_humanlean.csv` in the war-room folder holds only its header.
+
+**arxiv-1908.10910, re-check against the paper.** The statement-mismatch finding stands.
+- The LTS problem text and the paper's abstract both pose the long-standing open question: is there a regular Landsberg metric that is not Berwaldian?
+- The formal statement is two scalar spray identities for the explicit Q(s) = p·√(1 − s²) + q·s on −1 < s < 1. The file's own header says they come from the proof of Theorem 4.11.
+- Theorem 4.11 gives the Finsler metric metrizing a spray. It is a result in the paper's non-regular (singular) setting and does not settle the regular-unicorn question.
+- CydeWeys's open review issue #197160 says the same thing: "Formalizes proved Theorem 4.11 spray derivative identities".
+- The objection HumanLean knows about is to the earlier static `contradictory_bounds` tag, which was already withdrawn. The row's reason does not rely on that tag.
+- The entry's status is `duplicate-existing-issue (#197160)`.
+
+### Lessons
+
+- Always dedupe against existing open "Review: <id>" issues and review PRs, not only against `content/open_review.json`. At the time of writing, the entries sat in review issues but had not yet landed in `open_review.json`. 95 of the 102 entries already had an open Review issue.
+- Record the existing issue or PR number in a status column before handing anything to a filing bot.
+- `gh search` shares the account's search rate limit with other agents on the box. A cached per-id review index, such as `/workspace/r2s/audit/work/review_issues.json`, is a good cross-check, but confirm its results with a live search.
+
 ## Headline
 
 - Files in the target list: 3425.

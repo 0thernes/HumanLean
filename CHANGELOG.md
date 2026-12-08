@@ -2,6 +2,16 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07 (faddat review_ready status)
+
+Added status columns to `audits/lts/2026-12-07/faddat/review_ready.csv`, and a `review_ready_status` field in `review_ready.json`. The statuses come from a live per-id GitHub search for open "Review: <id>" issues and PRs:
+- 95 duplicate-existing-issue (with issue numbers).
+- 3 filed (#225650, #225677, #225685).
+- 3 rejected-not-a-flaw.
+- 1 unverifiable.
+
+The `report.md` note records the status table, the arxiv-1908.10910 re-check against the paper, and a Lessons item: dedupe against existing Review issues.
+
 ## 2026-12-07 (LTS second pass)
 
 Second-pass audit of Left to Solve at `a88cb2ed`: `audits/lts/2026-12-08/second_pass.md`. Ledger 49,791 rows / 1,395,704 points; unreviewed share 54.57% (+0.04 pp since the first pass, +5.67 pp since the Formal Errata Sentinel snapshot); no new confirmations. Top-25: 684 of 1,155 rows checked (corrected 670 survive, 14 inconclusive, 0 fail; 471 jleguina rows unrun because of box load). 533 statements match a vacuity template, 336 with merged proofs (16,703 points), none kernel-confirmed in this pass. Eleven infra findings are pinned by file and line and mapped to the paper's three surfaces. Of 118 review candidates, 114 already had a "Review:" issue on LTS; 4 are new (184 points). Nothing was posted.

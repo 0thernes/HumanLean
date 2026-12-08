@@ -1,0 +1,1034 @@
+{
+ "wpc-final-state-conjecture": [
+  {
+   "number": 204345,
+   "state": "open",
+   "pr": false,
+   "author": "Tachy",
+   "created": "2026-12-06T06:22:47Z",
+   "title": "Review: wpc-final-state-conjecture \u2014 PhysicalModel is arbitrary data; the disproof sets evolvesTo := False, which refutes only the encoding, not the conjecture"
+  }
+ ],
+ "arxiv-2503.08975": [
+  {
+   "number": 199019,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T17:55:17Z",
+   "title": "Review: arxiv-2503.08975 \u2014 Omits modular curve quintic-point problem for hardcoded Finset difference"
+  }
+ ],
+ "arxiv-2002.03957": [
+  {
+   "number": 196711,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T07:18:17Z",
+   "title": "Review: arxiv-2002.03957 \u2014 Formalizes trivial finite lattice-point count from proved Theorem 7.4"
+  },
+  {
+   "number": 197202,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:45:21Z",
+   "title": "Review: arxiv-2002.03957 \u2014 main is closed by `decide`; it does not state the source's question"
+  }
+ ],
+ "arxiv-2003.13651": [
+  {
+   "number": 197194,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T08:44:26Z",
+   "title": "Review: arxiv-2003.13651 \u2014 Formalizes standard free-variable coincidence lemma instead of QRC_1 completeness conjecture"
+  }
+ ],
+ "arxiv-2010.03340": [
+  {
+   "number": 197254,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T08:52:40Z",
+   "title": "Review: arxiv-2010.03340 \u2014 Formalizes deterministic subsequence averaging lemma instead of open BRWRE tightness"
+  }
+ ],
+ "arxiv-2205.09213": [
+  {
+   "number": 196205,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T06:00:15Z",
+   "title": "Review: arxiv-2205.09213 \u2014 Mis-stated PosDef conclusion for B^+ - B is false at N = 1, B = I_1 (gives zero matrix)"
+  }
+ ],
+ "arxiv-1810.02015": [],
+ "arxiv-1908.10910": [
+  {
+   "number": 197160,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T08:37:25Z",
+   "title": "Review: arxiv-1908.10910 \u2014 Formalizes proved Theorem 4.11 spray derivative identities in arXiv:1908.10910"
+  }
+ ],
+ "arxiv-1909.06707": [
+  {
+   "number": 223018,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T16:37:29Z",
+   "title": "Review: arxiv-1909.06707 \u2014 Formalizes only concrete zero-set computations of three polynomials (Example 4.11) instead of the paper's open pr"
+  }
+ ],
+ "mo-140147": [
+  {
+   "number": 204347,
+   "state": "open",
+   "pr": false,
+   "author": "Tachy",
+   "created": "2026-12-06T06:22:51Z",
+   "title": "Review: mo-140147 \u2014 main restates the question's own premises (prime norms \u2261 1 mod 4, (a/b)^2 \u2261 -1); the algorithmic question is absent"
+  }
+ ],
+ "mo-172342": [
+  {
+   "number": 190746,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T05:56:08Z",
+   "title": "Review: mo-172342 \u2014 mo-172342: classical Taylor coefficients 0, 1, gamma, gamma^2/2 - pi^2/12 of 1/Gamma(z)"
+  }
+ ],
+ "mo-230428": [
+  {
+   "number": 197215,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:47:05Z",
+   "title": "Review: mo-230428 \u2014 main is closed by `decide`; it does not state the source's question"
+  },
+  {
+   "number": 195541,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T03:52:20Z",
+   "title": "Review: mo-230428 \u2014 Statement checks worked example {3,4} x {2,5,5} instead of factorization complexity"
+  }
+ ],
+ "mo-25052": [
+  {
+   "number": 195652,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T04:13:42Z",
+   "title": "Review: mo-25052 \u2014 Statement proves non-constructive Caratheodory theorem instead of algorithm question"
+  }
+ ],
+ "mo-382088": [
+  {
+   "number": 189085,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T02:26:19Z",
+   "title": "Review: mo-382088 \u2014 mo-382088 replaces SRG(69,48,32,36) automorphism-group question with parameter arithmetic"
+  }
+ ],
+ "mo-53075": [
+  {
+   "number": 213280,
+   "state": "open",
+   "pr": false,
+   "author": "PhantasticUniverse",
+   "created": "2026-12-06T16:41:07Z",
+   "title": "Review: mo-53075 \u2014 formalizes Stickelberger's classical 1890 congruence for Gauss sums"
+  }
+ ],
+ "mo-102700": [
+  {
+   "number": 222940,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T16:30:02Z",
+   "title": "Review: mo-102700 \u2014 mo-102700: IsANR requires total map r : Y -> X instead of r : U -> X, failing on Empty"
+  }
+ ],
+ "mo-106989": [
+  {
+   "number": 223845,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T17:54:17Z",
+   "title": "Review: mo-106989 \u2014 ABC implies Fermat-Catalan finiteness is standard classical prior art"
+  }
+ ],
+ "mo-109820": [
+  {
+   "number": 223754,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T17:46:22Z",
+   "title": "Review: mo-109820 \u2014 Reduces Freiman-morphism categorification question to 14-line identity/composition closure"
+  }
+ ],
+ "mo-151171": [
+  {
+   "number": 203945,
+   "state": "open",
+   "pr": false,
+   "author": "Tachy",
+   "created": "2026-12-06T05:30:41Z",
+   "title": "Review: mo-151171 \u2014 the disproof only uses order k = 1 (B = \u2115), where the count is \u2264 2; the Erd\u0151s conjecture concerns k \u2265 2 and remains untouched"
+  }
+ ],
+ "mo-166303": [
+  {
+   "number": 225650,
+   "state": "open",
+   "pr": true,
+   "author": "0thernes",
+   "created": "2026-12-08T00:55:07Z",
+   "title": "Review: mo-166303"
+  }
+ ],
+ "mo-202553": [
+  {
+   "number": 196830,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T07:41:05Z",
+   "title": "Review: mo-202553 \u2014 Asserts false unconditional closure equality on open-ended conditions question"
+  }
+ ],
+ "mo-203850": [
+  {
+   "number": 189887,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T04:15:41Z",
+   "title": "Review: mo-203850 \u2014 mo-203850 trivializes polynomial splitting-field asymptotics to counting 8 height-1 quadratics"
+  }
+ ],
+ "mo-207929": [
+  {
+   "number": 190000,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T04:30:32Z",
+   "title": "Review: mo-207929 \u2014 Drops 3-AP sparsifier size lower bound on |D| for single ZMod 5 arithmetic check"
+  }
+ ],
+ "mo-219194": [
+  {
+   "number": 189537,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T03:26:24Z",
+   "title": "Review: mo-219194 \u2014 mo-219194 swaps large-n random LDPC construction algorithms for checking one 5x10 toy matrix"
+  }
+ ],
+ "mo-242219": [
+  {
+   "number": 189154,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T02:39:37Z",
+   "title": "Review: mo-242219 \u2014 Counts n = 2 monotone Boolean functions instead of DTIME(2^{O(n)}) effective enumeration"
+  }
+ ],
+ "mo-244450": [
+  {
+   "number": 195648,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T04:12:51Z",
+   "title": "Review: mo-244450 \u2014 Statement checks 196883 = 47*59*71 arithmetic instead of Monster group construction"
+  }
+ ],
+ "mo-248720": [
+  {
+   "number": 211472,
+   "state": "open",
+   "pr": false,
+   "author": "Tachy",
+   "created": "2026-12-06T15:32:14Z",
+   "title": "Review: mo-248720 \u2014 the disproof uses only M = \u2205 (empty space, charted over every \u211d^q), where dimension is undefined; the question presupposes nonempty M"
+  }
+ ],
+ "mo-27083": [
+  {
+   "number": 223270,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T16:57:22Z",
+   "title": "Review: mo-27083 \u2014 mo-27083: omits truncated icosahedron and no-backtracking constraints, solved by U-turn doubling"
+  }
+ ],
+ "mo-281382": [
+  {
+   "number": 196144,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T05:48:57Z",
+   "title": "Review: mo-281382 \u2014 Checks only lattice counts in prompt's 7-row brute-force table, omitting min radius"
+  }
+ ],
+ "mo-301361": [
+  {
+   "number": 189061,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T02:24:01Z",
+   "title": "Review: mo-301361 \u2014 Replaces general det(d2^T d2) = m^2 * k(G) theorem with single triangle matrix check"
+  }
+ ],
+ "mo-302098": [
+  {
+   "number": 197223,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:48:10Z",
+   "title": "Review: mo-302098 \u2014 main is closed by `decide`; it does not state the source's question"
+  },
+  {
+   "number": 195686,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T04:20:18Z",
+   "title": "Review: mo-302098 \u2014 Statement checks worked example [1,2,1,3,1,2] instead of counting surjections by complexity"
+  }
+ ],
+ "mo-320543": [
+  {
+   "number": 223315,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T17:03:08Z",
+   "title": "Review: mo-320543 \u2014 mo-320543: IsConnectedRing omits Nontrivial A, allowing degenerate zero-ring PUnit disproof"
+  }
+ ],
+ "mo-328622": [
+  {
+   "number": 201194,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T23:13:40Z",
+   "title": "Review: mo-328622 \u2014 mo-328622: already answered on MO via sum W_1/sqrt(n) bound and Gaussian variance obstruction"
+  }
+ ],
+ "mo-331641": [
+  {
+   "number": 207135,
+   "state": "open",
+   "pr": false,
+   "author": "Tachy",
+   "created": "2026-12-06T10:45:59Z",
+   "title": "Review: mo-331641 \u2014 irrationality of \u03c0, \u03c0\u00b2 and \u03b6(2) is classical (Lambert, Legendre); answer 331642 cites Beukers (1979) for \u03b6(2)"
+  }
+ ],
+ "mo-332753": [
+  {
+   "number": 190146,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T04:49:58Z",
+   "title": "Review: mo-332753 \u2014 Specializes general-n asymptotic graph-automorphism subgroup counts to n = 3"
+  }
+ ],
+ "mo-338026": [
+  {
+   "number": 223329,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T17:04:54Z",
+   "title": "Review: mo-338026 \u2014 MO 338026 already answered negatively (subquotient was a separate follow-up)"
+  }
+ ],
+ "mo-342703": [
+  {
+   "number": 199116,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T18:18:20Z",
+   "title": "Review: mo-342703 \u2014 States known ZFC cardinalities only, omitting ZF intermediate-cardinality question"
+  }
+ ],
+ "mo-357778": [
+  {
+   "number": 223639,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T17:34:25Z",
+   "title": "Review: mo-357778 \u2014 turns Sard-Smale survey question into false claim for non-separable 0-manifolds"
+  }
+ ],
+ "mo-376639": [
+  {
+   "number": 196510,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T06:40:41Z",
+   "title": "Review: mo-376639 \u2014 Computes E6 Cartan charpoly instead of Lie eigenvalue significance ask"
+  }
+ ],
+ "mo-377728": [
+  {
+   "number": 201817,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-06T00:45:10Z",
+   "title": "Review: mo-377728 \u2014 Missing negation asserts false umbilic isolation, refuted by flat plane"
+  }
+ ],
+ "mo-381772": [
+  {
+   "number": 223675,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T17:38:13Z",
+   "title": "Review: mo-381772 \u2014 Omits Gromov-Witten invariants and Grassmannian cohomology, reducing to a 1-line polynomial ring identity"
+  }
+ ],
+ "mo-403540": [
+  {
+   "number": 199087,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T18:11:49Z",
+   "title": "Review: mo-403540 \u2014 Formalizes known unital projection equivalence instead of C*-algebra question"
+  }
+ ],
+ "mo-404007": [
+  {
+   "number": 224209,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T18:33:58Z",
+   "title": "Review: mo-404007 \u2014 Formalizes standard basis-extension and open-determinant argument already in MO comments"
+  }
+ ],
+ "mo-406684": [
+  {
+   "number": 195752,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T04:33:18Z",
+   "title": "Review: mo-406684 \u2014 mo-406684 states 1D Rademacher theorem instead of rising sun proof on R^n"
+  }
+ ],
+ "mo-406790": [],
+ "mo-412889": [
+  {
+   "number": 223359,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T17:08:18Z",
+   "title": "Review: mo-412889 \u2014 Skips Navier-Stokes ask; formalizes background identity already cited as proved"
+  }
+ ],
+ "mo-413049": [],
+ "mo-424839": [
+  {
+   "number": 201291,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T23:28:47Z",
+   "title": "Review: mo-424839 \u2014 mo-424839: formalizes only the Frobenius counterexample already stated in the MO prompt"
+  }
+ ],
+ "mo-429681": [
+  {
+   "number": 190507,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T05:26:56Z",
+   "title": "Review: mo-429681 \u2014 Review: mo-429681 \u2014 replaces rational-weight modularity question with degree-2 polynomial congruence"
+  }
+ ],
+ "mo-433348": [
+  {
+   "number": 225685,
+   "state": "open",
+   "pr": true,
+   "author": "0thernes",
+   "created": "2026-12-08T01:07:03Z",
+   "title": "Review: mo-433348"
+  }
+ ],
+ "mo-437994": [
+  {
+   "number": 199015,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T17:54:27Z",
+   "title": "Review: mo-437994 \u2014 truncates preliminary Klein quartic q-series to 60 terms, omits septics"
+  }
+ ],
+ "mo-454369": [
+  {
+   "number": 198765,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T16:47:20Z",
+   "title": "Review: mo-454369 \u2014 Omits theta-ratio polynomial pattern ask, checks only n=1 entry Q_1"
+  }
+ ],
+ "mo-456823": [
+  {
+   "number": 202026,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-06T01:15:33Z",
+   "title": "Review: mo-456823 \u2014 MO 456823 Webb's counterexample already given verbatim in MO answer and Oudot"
+  }
+ ],
+ "mo-459343": [
+  {
+   "number": 196624,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T07:00:18Z",
+   "title": "Review: mo-459343 \u2014 mo-459343: drops N^theta size bound, leaving trivial unbounded LDE divisor existence"
+  }
+ ],
+ "mo-464445": [
+  {
+   "number": 225677,
+   "state": "open",
+   "pr": true,
+   "author": "0thernes",
+   "created": "2026-12-08T01:01:45Z",
+   "title": "Review: mo-464445"
+  }
+ ],
+ "mo-467091": [
+  {
+   "number": 189329,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T03:02:36Z",
+   "title": "Review: mo-467091 \u2014 mo-467091 replaces Chevalley-Solomon vs Weyl character formula question with S_3 inversion counts"
+  }
+ ],
+ "mo-498188": [
+  {
+   "number": 195585,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T04:00:04Z",
+   "title": "Review: mo-498188 \u2014 Statement proves Mobius inversion mu*zeta=1 instead of primorial sawtooth bound"
+  },
+  {
+   "number": 197250,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:52:03Z",
+   "title": "Review: mo-498188 \u2014 main is closed by `simp`; it does not state the source's question"
+  }
+ ],
+ "mo-85957": [
+  {
+   "number": 223581,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T17:30:08Z",
+   "title": "Review: mo-85957 \u2014 mo-85957: omits algorithm efficiency comparison and time complexity question"
+  }
+ ],
+ "mo-172071": [
+  {
+   "number": 190552,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T05:32:06Z",
+   "title": "Review: mo-172071 \u2014 Specializes general discriminantal polynomial Q(z) question to hardcoded P = X^2 - X check"
+  }
+ ],
+ "mo-210286": [
+  {
+   "number": 198404,
+   "state": "open",
+   "pr": false,
+   "author": "asefal",
+   "created": "2026-12-05T14:35:29Z",
+   "title": "Review: mo-210286 \u2014 statement checks the asserted identity for n \u2264 20 only; the question asks for references"
+  }
+ ],
+ "mo-211522": [
+  {
+   "number": 199179,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T18:32:34Z",
+   "title": "Review: mo-211522 \u2014 Allows m = 0 empty relators and unattached graph edges, refuted by a self-loop"
+  }
+ ],
+ "mo-218929": [
+  {
+   "number": 190010,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T04:31:45Z",
+   "title": "Review: mo-218929 \u2014 Replaces finite-field Jacobi character sums and zeta functions with a ZMod 5 point count"
+  }
+ ],
+ "mo-249475": [
+  {
+   "number": 190086,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T04:42:56Z",
+   "title": "Review: mo-249475 \u2014 Replaces CYBE Lie superalgebra tensor brackets with 2x2 matrix AB+BA \u2260 AB-BA"
+  }
+ ],
+ "mo-279406": [
+  {
+   "number": 195664,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T04:16:19Z",
+   "title": "Review: mo-279406 \u2014 Statement omits U_n/V_n degrees and x(nP) link on elliptic curve"
+  }
+ ],
+ "mo-290603": [
+  {
+   "number": 195676,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T04:18:17Z",
+   "title": "Review: mo-290603 \u2014 Statement computes !5 = 44 instead of decomposing derangements representation V_n"
+  },
+  {
+   "number": 197219,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:47:49Z",
+   "title": "Review: mo-290603 \u2014 main is closed by `intros; rfl`; it does not state the source's question"
+  }
+ ],
+ "mo-307176": [
+  {
+   "number": 197225,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:48:31Z",
+   "title": "Review: mo-307176 \u2014 main is closed by `decide`; it does not state the source's question"
+  }
+ ],
+ "mo-343127": [
+  {
+   "number": 189751,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T03:57:31Z",
+   "title": "Review: mo-343127 \u2014 mo-343127 omits group schemes and etaleness for (ZMod 2)^2 linear map check"
+  }
+ ],
+ "mo-346952": [
+  {
+   "number": 192970,
+   "state": "open",
+   "pr": false,
+   "author": "Toolbloxindex",
+   "created": "2026-12-04T17:54:29Z",
+   "title": "Review: mo-346952 \u2014 the empty manifold refutes main for a reason the question does not intend"
+  }
+ ],
+ "mo-362150": [
+  {
+   "number": 189748,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T03:56:57Z",
+   "title": "Review: mo-362150 \u2014 mo-362150: Replaces symmetric-matrix operator-norm ball volume for general n with 1D interval lengths"
+  }
+ ],
+ "mo-368780": [
+  {
+   "number": 189212,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T02:46:42Z",
+   "title": "Review: mo-368780 \u2014 mo-368780 replaces iterative optimization convergence rate with scalar arithmetic at A = 0"
+  }
+ ],
+ "mo-369438": [
+  {
+   "number": 201798,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-06T00:43:14Z",
+   "title": "Review: mo-369438 \u2014 Missing negation asserts every linear map has trivial cokernel isomorphism (0 ~= Z)"
+  }
+ ],
+ "mo-376719": [
+  {
+   "number": 189220,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T02:48:06Z",
+   "title": "Review: mo-376719 \u2014 Replaces Lie-group de Rham tri-complex and metric question with 2x2 sl\u2082 bracket check"
+  }
+ ],
+ "mo-382643": [
+  {
+   "number": 179905,
+   "state": "open",
+   "pr": false,
+   "author": "jswiergo",
+   "created": "2026-12-02T05:14:51Z",
+   "title": "Review: mo-382643 \u2014 main is the classical identity \u03a3(\u03b6(n)\u22121) = 1 that the post starts from; the question is absent"
+  }
+ ],
+ "mo-385665": [
+  {
+   "number": 198808,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T17:01:17Z",
+   "title": "Review: mo-385665 \u2014 Replaces general edge-deletion graph energy question with 6 hardcoded K_4 matrix checks"
+  }
+ ],
+ "mo-385917": [
+  {
+   "number": 220337,
+   "state": "open",
+   "pr": false,
+   "author": "Tachy",
+   "created": "2026-12-07T08:41:59Z",
+   "title": "Review: mo-385917 \u2014 main only checks the premise that the curve is singular at 0; genus and local coordinates are not stated"
+  }
+ ],
+ "mo-387216": [
+  {
+   "number": 198810,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T17:03:05Z",
+   "title": "Review: mo-387216 \u2014 Replaces general n-qubit Pauli phase question with 3 concrete 8x8 checks"
+  }
+ ],
+ "mo-424671": [
+  {
+   "number": 189262,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T02:53:11Z",
+   "title": "Review: mo-424671 \u2014 Omits classifying spaces and pi_1(BM) cohomology action, checking only 2x2 O(2) matrix conjugation"
+  }
+ ],
+ "mo-427342": [
+  {
+   "number": 195760,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T04:34:42Z",
+   "title": "Review: mo-427342 \u2014 Statement only evaluates bernoulli 2 = 1/6 instead of higher chromatic layers"
+  },
+  {
+   "number": 197237,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:50:18Z",
+   "title": "Review: mo-427342 \u2014 main is closed by `simp`; it does not state the source's question"
+  }
+ ],
+ "mo-447826": [
+  {
+   "number": 179190,
+   "state": "open",
+   "pr": false,
+   "author": "jswiergo",
+   "created": "2026-12-02T04:25:33Z",
+   "title": "Review: mo-447826 \u2014 main checks n < 40 of recurrences the source claims for all n"
+  }
+ ],
+ "mo-462677": [
+  {
+   "number": 224216,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T18:34:48Z",
+   "title": "Review: mo-462677 \u2014 Formalizes textbook Kolmogorov/RKHS kernel factorization for an answered MO 462677 reference request"
+  }
+ ],
+ "mo-463338": [
+  {
+   "number": 189317,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T03:00:53Z",
+   "title": "Review: mo-463338 \u2014 mo-463338 replaces uniform cone sampling algorithm with zero ambient Lebesgue measure lemma"
+  }
+ ],
+ "mo-469808": [
+  {
+   "number": 179908,
+   "state": "open",
+   "pr": false,
+   "author": "jswiergo",
+   "created": "2026-12-02T05:14:58Z",
+   "title": "Review: mo-469808 \u2014 main checks the explicit Machin-type formulas quoted as background; the asked bounds are absent"
+  }
+ ],
+ "mo-470850": [
+  {
+   "number": 177787,
+   "state": "open",
+   "pr": false,
+   "author": "jswiergo",
+   "created": "2026-12-02T02:49:31Z",
+   "title": "Review: mo-470850 \u2014 main re-evaluates the 15 values printed in the post; the asked correction to A099398 is absent"
+  }
+ ],
+ "mo-476199": [
+  {
+   "number": 196006,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T05:25:26Z",
+   "title": "Review: mo-476199 \u2014 Formalizes poster's trivial mod-24 warm-up remark instead of Diophantine system"
+  }
+ ],
+ "mo-487358": [],
+ "mo-492698": [
+  {
+   "number": 198878,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-05T17:22:22Z",
+   "title": "Review: mo-492698 \u2014 mo-492698 formalizes already-proved V(xyz-1)=0 example instead of N(n,3) question"
+  }
+ ],
+ "mo-492915": [
+  {
+   "number": 220500,
+   "state": "open",
+   "pr": false,
+   "author": "Tachy",
+   "created": "2026-12-07T09:16:43Z",
+   "title": "Review: mo-492915 \u2014 IsIndecomposable admits the zero object, so uniqueness fails in every category with a zero object"
+  }
+ ],
+ "mo-91850": [
+  {
+   "number": 189326,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-04T03:02:01Z",
+   "title": "Review: mo-91850 \u2014 mo-91850 replaces prime interval generator density with finite mod-7 enumeration"
+  }
+ ],
+ "oeis-a178841": [
+  {
+   "number": 197259,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:53:06Z",
+   "title": "Review: oeis-a178841 \u2014 main is closed by `decide`; it does not state the source's question"
+  }
+ ],
+ "oeis-a276817": [
+  {
+   "number": 179920,
+   "state": "open",
+   "pr": false,
+   "author": "jswiergo",
+   "created": "2026-12-02T05:15:41Z",
+   "title": "Review: oeis-a276817 \u2014 a is the hard-coded data list and main reads four entries back"
+  }
+ ],
+ "oeis-a005846": [
+  {
+   "number": 223595,
+   "state": "open",
+   "pr": false,
+   "author": "CydeWeys",
+   "created": "2026-12-07T17:31:16Z",
+   "title": "Review: oeis-a005846 \u2014 formalizes Mollin's Theorem 2.1 (1997) already cited on the OEIS page"
+  }
+ ],
+ "oeis-a171111": [
+  {
+   "number": 197256,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:52:45Z",
+   "title": "Review: oeis-a171111 \u2014 main is closed by `decide`; it does not state the source's question"
+  }
+ ],
+ "oeis-a211865": [
+  {
+   "number": 197264,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:53:48Z",
+   "title": "Review: oeis-a211865 \u2014 main is closed by `intros; rfl`; it does not state the source's question"
+  }
+ ],
+ "oeis-a272688": [
+  {
+   "number": 197271,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:54:30Z",
+   "title": "Review: oeis-a272688 \u2014 main is closed by `intros; rfl`; it does not state the source's question"
+  }
+ ],
+ "oeis-a275918": [
+  {
+   "number": 197274,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:54:51Z",
+   "title": "Review: oeis-a275918 \u2014 main is closed by `decide`; it does not state the source's question"
+  }
+ ],
+ "oeis-a347186": [
+  {
+   "number": 197296,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:57:19Z",
+   "title": "Review: oeis-a347186 \u2014 main is closed by `decide`; it does not state the source's question"
+  }
+ ],
+ "oeis-a352337": [
+  {
+   "number": 208155,
+   "state": "open",
+   "pr": false,
+   "author": "Tachy",
+   "created": "2026-12-06T12:22:17Z",
+   "title": "Review: oeis-a352337 \u2014 the entry's own comment states exactly this implication from the 2m - \u03c3(m) = 1 conjecture"
+  }
+ ],
+ "oeis-a369686": [
+  {
+   "number": 197298,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:57:40Z",
+   "title": "Review: oeis-a369686 \u2014 main is closed by `intros; rfl`; it does not state the source's question"
+  }
+ ],
+ "oeis-a101348": [
+  {
+   "number": 188738,
+   "state": "open",
+   "pr": false,
+   "author": "tomo3141592653",
+   "created": "2026-12-04T01:23:35Z",
+   "title": "Review: oeis-a101348 \u2014 a is defined by the conjectured recurrence, so main (the g.f.) holds by algebra, not by floretion transform"
+  }
+ ],
+ "oeis-a185726": [
+  {
+   "number": 218127,
+   "state": "open",
+   "pr": false,
+   "author": "moopmopper",
+   "created": "2026-12-06T23:41:23Z",
+   "title": "Review: oeis-a185726 \u2014 disproof only exploits a misprint: \"(1 - x^4) as numerator\" contradicts every printed row; with signature (4,-6,4,-1) it means denominator (1-x)^4, which all rows satisfy"
+  }
+ ],
+ "oeis-a335411": [
+  {
+   "number": 188743,
+   "state": "open",
+   "pr": false,
+   "author": "tomo3141592653",
+   "created": "2026-12-04T01:24:02Z",
+   "title": "Review: oeis-a335411 \u2014 a is defined by the conjectured recurrence, so main (the g.f.) holds by algebra, not by vertices of the angle n-section"
+  }
+ ],
+ "oeis-a160487": [
+  {
+   "number": 197253,
+   "state": "open",
+   "pr": false,
+   "author": "jakobbb",
+   "created": "2026-12-05T08:52:24Z",
+   "title": "Review: oeis-a160487 \u2014 main is closed by `decide`; it does not state the source's question"
+  }
+ ]
+}
