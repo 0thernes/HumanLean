@@ -78,6 +78,8 @@ HumanLean builds on tools and write-ups by Kim Morrison (Lean FRO; Mathlib maint
 
 `tools/check.sh` runs the whole gate: builds, banned tokens, tests, kernel replay, the Lean manifest check, and Overfull when TeX is present.
 
+`python3 -m humanlean lts-precheck <file.lean> <problem-id> [--lts-repo PATH] [--json]` is the pre-PR gate for Left to Solve submissions. It is documented in `docs/LTS_PRECHECK.md`. A PASS is not a claim the problem is proved.
+
 Text in `docs/` is CC BY 4.0. Code is Apache-2.0. `NOTICE` carries the legal name, ORCID, title, and the pending DOI.
 
 `python3 -m humanlean release <claim>` builds the release bundle, the PDF, stamps it can get without an account, and the read-only index checks. It does not submit a paper, send mail, or mint a DOI. `docs/PUBLISHING_PIPELINE.md` is the status of every layer in the publishing note.

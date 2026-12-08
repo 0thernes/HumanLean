@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .util import ROOT, strip_lean_comments
 
-SKIP_DIRS = {".lake", ".git", "__pycache__", "build"}
+SKIP_DIRS = {".lake", ".git", "__pycache__", "build", "fixtures"}
 # Palomar Challenge files are the statements. Their bodies are sorry on purpose.
 CHALLENGE_NAMES = {"Challenge.lean", "PalomarChallenge.lean"}
 PATTERNS = (

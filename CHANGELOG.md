@@ -2,6 +2,10 @@
 
 Dates are America/Los_Angeles.
 
+## 2026-12-07 (LTS pre-PR checker)
+
+`python3 -m humanlean lts-precheck <file.lean> <problem-id> [--lts-repo PATH] [--json]` is the gate to run before an LTS pull request. It checks statement fidelity against LTS main (unified diff on mismatch; vacuous hypotheses fail), banned tokens with comments and strings ignored, `#print axioms` of the solution theorem (only `propext`, `Classical.choice`, `Quot.sound`), LTS `tools/check.sh` when a clone and formal-conjectures `9097e2f9` are available (otherwise it says the check was not run), and open PRs or Review issues that mention the problem id. Documentation: `docs/LTS_PRECHECK.md`. Tests: `tests/test_lts_precheck.py`.
+
 ## 2026-12-07 (Kim Morrison's Lean tools, HUM-6)
 
 Adopted tools and write-ups by Kim Morrison (github.com/kim-em) and the Lean FRO. Each upstream's licence was read first; nothing is vendored. Licensed repositories are pinned by commit; overfull and lean-minimizer publish no licence, so they are fetched into a local cache at run time and never redistributed. Credits are in `CITATION.cff` (`references:`), `README.md`, and `NOTICE`.

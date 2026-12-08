@@ -237,6 +237,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--out", required=True)
     p.add_argument("--workers", type=int, default=4)
     p.add_argument("--sample", type=int, default=40)
+    p = sub.add_parser("lts-precheck")
+    p.add_argument("file")
+    p.add_argument("problem_id")
+    p.add_argument("--lts-repo", default=None)
+    p.add_argument("--json", action="store_true")
     args = parser.parse_args(argv)
     if args.cmd == "verify":
         return cmd_verify(run_lake=not args.skip_lake)
@@ -376,6 +381,14 @@ def main(argv: list[str] | None = None) -> int:
         )
         print(json.dumps(stats, indent=2))
         return 0
+    if args.cmd == "lts-precheck":
+        from .lts_precheck import cmd as lts_precheck
+        argv = [args.file, args.problem_id]
+        if args.lts_repo:
+            argv.extend(["--lts-repo", args.lts_repo])
+        if args.json:
+            argv.append("--json")
+        return lts_precheck(argv)
     if args.cmd == "kernel-replay":
         from .kernels import replay_report
         from .util import write_json
